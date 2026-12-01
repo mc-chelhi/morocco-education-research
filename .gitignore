@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research data and local documents
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/data/external/*
+!/data/external/.gitkeep
+/policy/primary_sources/*
+!/policy/primary_sources/.gitkeep
+*.sav
+*.sas7bdat
+*.dta
+*.parquet
+*.zip
+.Rhistory
+.RData
+.Rproj.user/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
+.DS_Store

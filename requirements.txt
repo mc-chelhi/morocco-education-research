@@ -1,0 +1,7 @@
+# Initial inspection environment; lock tested versions before empirical analysis.
+# Python 3.11 or later for hashlib.file_digest.
+pyreadstat
+pandas
+numpy
+matplotlib
+jupyter

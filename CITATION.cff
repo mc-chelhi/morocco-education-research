@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite this work. It is an unpublished project in development."
+title: "The Political Economy of Education in Morocco"
+authors:
+  - family-names: Chelhi
+    given-names: Simo
+type: software
+version: 0.1.0
+repository-code: "https://github.com/mc-chelhi/morocco-education-research"
+abstract: "Independent mixed-methods research on historical institutions, education policy, diplomacy, language and educational inequality in Morocco."
+keywords:
+  - Morocco
+  - education policy
+  - political economy
+  - PISA
+  - educational inequality
