@@ -1,0 +1,135 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,booktabs,tabularx,array,enumitem,xcolor,hyperref,fancyhdr,microtype}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\definecolor{navy}{HTML}{203C52}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\textsc{Morocco education research}}\fancyhead[R]{\small Protocol v0.1}\fancyfoot[L]{\small Research design draft | 1 December 2026}\fancyfoot[R]{\thepage}\setlength{\headheight}{15pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlist{nosep,leftmargin=*}
+\newcommand{\sect}[1]{\section*{\color{navy}#1}}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\begin{document}
+\thispagestyle{fancy}
+{\small\color{navy}\textsc{Independent research project | Research protocol | Version 0.1}}\\[12pt]
+{\LARGE\bfseries The Political Economy of Education in Morocco}\\[7pt]
+{\large Language Policy, Socioeconomic Inequality, and Educational Outcomes: A Historical-Institutional Analysis and Evidence from PISA 2018--2025}\\[10pt]
+Simo Chelhi \hfill 1 December 2026\\
+\textit{Proposed study; not a completed or peer-reviewed manuscript.}
+\hrule\vspace{5pt}
+\sect{1. Research problem and objectives}
+Morocco's education system is shaped by successive political settlements, national identity formation, resource constraints, linguistic choices, and international cooperation. The proposed study investigates how these institutions evolved and how contemporary learning outcomes are distributed across students and schools. It draws inspiration from the author's 2025 personal essay, \textit{The Legacy of Education in Morocco}, but treats its claims as questions rather than evidence of national patterns. The historical inquiry spans 1912--2026; the primary empirical analysis concerns PISA 2018, 2022 and 2025.
+
+\textbf{Main research question.} How have domestic political priorities, colonial institutional inheritance and international educational cooperation shaped language-in-education policy, and what associations between socioeconomic background, language-related measures and student achievement are observable in contemporary Morocco?
+
+\textbf{Specific questions.}
+\begin{enumerate}
+\item Which institutional and linguistic arrangements were retained, replaced or reintroduced after independence, and through what documented mechanisms?
+\item How do Moroccan policy objectives and external cooperation agreements align or diverge, particularly in science instruction and equity?
+\item How large are the socioeconomic achievement gradients in Moroccan PISA samples, and how do these vary across cycles?
+\item Is home--assessment language mismatch associated with science proficiency after adjustment for selected background variables, where a valid measure is available?
+\end{enumerate}
+\textbf{Contribution.} Integrate a bounded analysis of policy formation with reproducible survey-weighted estimates of educational inequality. Novelty is provisional until the literature search is complete. Neither component alone establishes the causal effect of colonialism, language reform or foreign funding on test scores.
+\newpage
+\sect{2. Historical and policy framework}
+The study will use historical institutionalism (institutional continuity and change), political economy (distributional interests), and policy transfer (international cooperation). These are explanatory lenses, not predetermined conclusions. National actors must be treated as agents rather than passive recipients of external influence. The historical account should include pre-protectorate education where relevant, the Spanish protectorate and regional differences, Arabic, Amazigh and French, and the distinction between formal law and implementation.
+
+\begin{tabularx}{\textwidth}{@{}p{30mm}X@{}}\toprule
+Period & Questions and documents to investigate \\\midrule
+1912--1956 & Protectorate institutions; Treaty of Fez; colonial educational reports, access, and language arrangements. \\
+1956--1999 & State-building, Arabization, staffing constraints, foreign technical cooperation and higher education language continuity. \\
+1999--2019 & National charter; 2011 Constitution; Strategic Vision 2015--2030; emergence of linguistic alternation; Framework Law 51.17. \\
+2019--2026 & Implementation of Law 51.17; 2022--2026 roadmap; bilateral and multilateral financing; policy monitoring. \\\bottomrule\end{tabularx}
+
+\textbf{Bounded diplomatic case.} Examine the relationship between the domestic education roadmap and the AFD cooperation program. On 18 March 2024, Morocco's Ministry of Economy and Finance reported agreements involving a EUR 130 million credit and EUR 4.7 million grant [7]. The AFD program description places the project within Franco-Moroccan education cooperation [8]. Investigate dates, negotiated objectives, implementation responsibilities, indicators, and evidence of influence or domestic agenda-setting. A financing announcement is not evidence of disbursement, implementation success, or foreign control.
+
+\textbf{Document selection and coding.} Include laws, official strategies, signed agreements or official summaries, evaluations, and scholarly accounts with identifiable provenance. Record title, issuer, date, language, document type, source URL, page or article, quotation or paraphrase, policy objective, actors, funding type, implementation stage, and competing explanations. Keep a log of excluded records and translated passages. Seek contradictory evidence and triangulate official claims with independent research. Use primary documents to establish chronology, and secondary scholarship to interpret context.
+
+\textbf{Analytical boundary.} The qualitative component may support a plausible mechanism linking diplomacy and policy formulation; the survey component estimates contemporary associations. Connecting them requires explicit evidence, not simply placing historical narrative and regressions in the same paper.
+\newpage
+\sect{3. Data sources and operational definitions}
+\begin{tabularx}{\textwidth}{@{}p{32mm}X p{29mm}@{}}\toprule
+Source & Intended use & Status \\\midrule
+OECD PISA 2025 [1] & Student and school questionnaire files, proficiency estimates, sampling weights. & Public files listed \\
+OECD PISA 2022 [2] & Replication and comparison; codebooks, questionnaires, creative thinking as optional extension. & Public files listed \\
+OECD PISA 2018 [3] & Earlier comparison; harmonize measures before use. & Public files listed \\
+OECD methodology [4] & Survey inference, plausible values, design and replication. & Available; check cycle-specific documentation \\
+HCP / UIS & Enrollment, census, geography, literacy and access context. & Candidate; audit required \\
+Moroccan ministry / CSEFRS & Legal texts, national evaluations, implementation indicators. & Official sources identified; microdata unconfirmed \\\bottomrule\end{tabularx}
+
+\textbf{Target population.} PISA-eligible 15-year-old students enrolled in the education system, as defined for each cycle. The results do not represent all Moroccan children or university students. The 2025 country note reports 6,978 students in 179 schools, representing approximately 535,800 adolescents (87\% of the total age cohort) [5].
+
+\begin{tabularx}{\textwidth}{@{}p{33mm}X@{}}\toprule
+Construct & Proposed operationalization (confirm in each codebook) \\\midrule
+Science achievement & All supplied science plausible values; mathematics and reading secondary. \\
+Socioeconomic status & ESCS index; nationally weighted quartiles for distributional contrasts; verify cross-cycle comparability. \\
+Language mismatch & Home language same/different from assessment language; 2022 variable ST022Q01TA [6]. Not a measure of French-medium instruction or French competence. \\
+Controls & Gender, grade, school sector and location if available and comparable; distinguish potential confounders from mediators. \\
+School context & School ID and available school questionnaire measures; merge using documented cycle-specific keys. \\
+Design & Final student weight, replicate weights, plausible values; school IDs and cycle indicators. \\\bottomrule\end{tabularx}
+
+\textbf{Data audit gate.} Download original archives and questionnaires; record dates and file hashes; retain only Morocco; verify keys, missing codes, coverage, weights and valid subgroup sizes. Do not infer geographic detail unavailable in the public files. Raw files remain unchanged; sharing is subject to applicable terms. If language mismatch is sparse or not comparable, restrict the analysis to a supported cycle or omit the corresponding test.
+\newpage
+\sect{4. Hypotheses and statistical analysis plan}
+\textbf{H1 (primary).} Higher ESCS is associated with higher science proficiency. Estimate the gradient in each cycle, with confidence intervals, and compare harmonized estimates when supported.\par
+\textbf{H2 (secondary).} Science proficiency differs by home--assessment language match after adjustment for measured socioeconomic and demographic factors. Direction is not prespecified because the indicator is an imperfect proxy for complex multilingual circumstances.\par
+\textbf{H3 (secondary).} School-context and socioeconomic gradients vary across cycles. Test interactions only for comparable variables and adequate sample sizes. Additional analyses will be labeled exploratory.
+
+\textbf{Descriptive analysis.} Reproduce official weighted means, Level 2 attainment, and the national ESCS top--bottom quartile gap before fitting independent models. Report unweighted sample counts alongside weighted estimates. For plausible value $m$ and student weights $w_i$,
+\begin{equation}\widehat{\mu}_m=\frac{\sum_i w_iY_{im}}{\sum_iw_i}.\end{equation}
+\textbf{Regression.} For student $i$ in cycle $t$, fit a survey-weighted linear model separately for each plausible value:
+\begin{equation}Y_{itm}=\alpha_t+\beta_t E_{it}+\gamma_t L_{it}+\boldsymbol{\delta}_t^\top\mathbf X_{it}+\varepsilon_{itm}.\end{equation}
+$E$ denotes ESCS; $L$ denotes verified language mismatch; $\mathbf X$ denotes prespecified controls. Report unadjusted and adjusted gradients, score-point contrasts, and uncertainty. Estimate interactions between cycle and ESCS only with harmonized measures and a documented pooled-survey variance strategy. Do not treat repeated cross-sections as a panel.
+
+\textbf{Uncertainty.} Use the OECD's cycle-specific replicate-weight procedures for sampling variance. For $M$ plausible values, pool the estimates and variances using the prescribed multiple-imputation approach:
+\begin{equation}\bar\theta=\frac{1}{M}\sum_m\widehat\theta_m,\qquad T=\bar U+\left(1+\frac{1}{M}\right)B,\end{equation}
+where $\bar U$ is the mean design-based sampling variance and $B$ is the between-plausible-value variance. Follow the actual cycle documentation for replicate factors and inference. Do not average individual plausible values into an ordinary test score.
+
+\textbf{Robustness.} Report missingness and complete-case exclusions; compare minimally adjusted and extended models; examine nonlinear ESCS specifications and sparse categories. Use confidence intervals, effect sizes and a documented multiplicity approach for secondary tests. Avoid causal interpretation of observational coefficients. A multilevel model is optional only after validating the survey weighting approach.
+\newpage
+\sect{5. Preliminary benchmark and interpretation}
+The following published values are validation targets, not new results from the proposed study. The 2025 OECD country note reports that 23\% of Moroccan students reached at least Level 2 in science, compared with 74\% across OECD countries [5]. The country note also reports a science proficiency gap of 55 points between the top and bottom national ESCS quartiles. These estimates will be independently reproduced from public-use microdata.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}\toprule
+2025 minimum proficiency & Morocco & OECD average \\\midrule
+Science & 23\% & 74\% \\
+Mathematics & 16\% & 65\% \\
+Reading & 13\% & 69\% \\\bottomrule\end{tabular}
+\end{center}
+\textit{Source: OECD (2026), Morocco PISA 2025 country note, Figure 4 [5]. Rounded published percentages; confidence intervals not included here.}
+
+\textbf{Interpretive safeguards.} OECD reports that the population eligible for PISA in Morocco expanded by more than 30\% between 2018 and 2025 [5]. Assess coverage and grade composition before interpreting trends. A decline in mean test scores may coexist with increased inclusion. PISA cycles alone cannot credibly identify a causal impact of the 2019 law or 2024 funding. A causal policy evaluation would require measured exposure, appropriate comparison groups or adequate time-series data and defensible identification assumptions.
+
+\sect{6. Reproducibility, ethics and limitations}
+Use an online Git repository, Zotero bibliography, R or Python notebooks and an Overleaf manuscript. Store a research protocol, data provenance manifest, codebook, cleaning scripts, survey analysis scripts, generated figures and a README documenting replication. Register a dated analysis plan before substantive exploratory modeling and disclose deviations. Public-use data are anonymized; do not attempt re-identification or linkage to individuals. Check applicable research ethics rules, data terms and institutional requirements before dissemination. No affiliation, peer-review status or fieldwork will be claimed without verification.
+
+\textbf{Limitations.} Observational confounding; selection into school and PISA eligibility; imperfect language proxies; changing survey measures; limited cycles; inaccessible historical records; and possible source bias. Findings will distinguish descriptive evidence, adjusted associations and historical interpretation. Use Arabic and French originals where accessible and preserve translations with citations. Seek feedback from an education-policy or survey-statistics specialist before submitting a manuscript.
+\newpage
+\sect{7. Implementation and initial bibliography}
+\begin{tabularx}{\textwidth}{@{}p{23mm}X@{}}\toprule
+Stage & Completion criterion \\\midrule
+1. Protocol & Confirm scope and hypotheses; create versioned research workspace. \\
+2. Evidence & Collect and log core policy documents and academic literature. \\
+3. Data audit & Download and inventory student/school datasets and codebooks; confirm usable variables. \\
+4. Replication & Reproduce OECD benchmarks using survey design and plausible values; explain discrepancies. \\
+5. Analysis & Freeze specifications, estimate models, generate figures and perform sensitivity checks. \\
+6. Synthesis & Integrate document findings and quantitative results; draft limitations and policy implications. \\
+7. Review & Independent feedback, reproducibility check, transparent dissemination. \\\bottomrule\end{tabularx}
+\textbf{Initial source register (accessed 1 December 2026).} These are starting sources; complete a systematic literature review and verify metadata before final manuscript submission.
+\begin{enumerate}[label={[\arabic*]},leftmargin=8mm,itemsep=3pt]
+\item OECD. \src{https://www.oecd.org/en/data/datasets/pisa-2025-database.html}{PISA 2025 Database} (public-use files).
+\item OECD. \src{https://www.oecd.org/en/data/datasets/pisa-2022-database.html}{PISA 2022 Database}.
+\item OECD. \src{https://www.oecd.org/en/about/programmes/pisa/pisa-data.html}{PISA data and methodology} (2018 archive and technical reports).
+\item OECD. \src{https://www.oecd.org/en/about/programmes/pisa/how-to-prepare-and-analyse-the-pisa-database.html}{How to prepare and analyse the PISA database}.
+\item OECD (2026). \src{https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/morocco_fb14138e-en.html}{PISA 2025 Results, Volume I: Morocco country note}.
+\item OECD (2023). \src{https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en/full-report/the-construction-of-reporting-scales-and-of-indices-from-the-student-context-questionnaire_92d898ed.html}{PISA 2022: Construction of reporting scales and indices}.
+\item Morocco, Ministry of Economy and Finance (18 March 2024). \src{https://www.finances.gov.ma/En/Pages/detail-actualite.aspx?fiche=6825}{Signing of education roadmap financing agreements}.
+\item AFD. \src{https://www.afd.fr/fr/projets/soutien-la-feuille-de-route-education-2022-2026}{Soutien \`a la Feuille de route \`education 2022--2026}.
+\item Morocco, Ministry of Education. \src{https://www.men.gov.ma/fr/r\%C3\%A9f\%C3\%A9rentiels-strat\%C3\%A9giques}{R\'ef\'erentiels strat\'egiques}; \src{https://www.men.gov.ma/index.php/node/1030}{Framework Law 51.17}.
+\item \src{https://doi.org/10.12828/113485}{Language and Diplomacy: How French Language Was Maintained in Moroccan Public Schools (1960--1990)}.
+\item \src{https://doi.org/10.1007/s10993-015-9398-3}{French neo-colonial influence on Moroccan language education policy}.
+\item \src{https://doi.org/10.3390/languages10060135}{Paradoxes of Language Policy in Morocco} (2025).
+\end{enumerate}
+\end{document}
