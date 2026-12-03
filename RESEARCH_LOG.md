@@ -142,5 +142,10 @@
 - 81 aggregate estimates, zero errors. Restricted Arabic cognitive/questionnaire home-code2−code1 science D 13.462/10.140/22.714; all candidate intervals positive; B reproduces Notebook10. Weighted coverage 97.48/78.26/47.73%, not same populations. 2022 crosswalk supports cognitive match in observed categories; 2025 French group no code1, national mapping unresolved. No causal or full H2 conclusion.
 - Added Notebook16 for official 2018–22 rescaled ESCS and relative rank sensitivity all cycles, three conditional 2018–22 contrasts with Holm adjustment, no formal 2025 comparisons or official trend inference. Retain G03/G04/G06 limitations. No new execution, no raw data copied, protocol unchanged.
 
+## 2026-12-03 — Notebook 16 executed; integrated empirical synthesis
+- Reviewed all seven outputs: 25 gradient estimates, 3 conditional tests, 0 errors; historical ESCS merge 6814/6814, zero unmatched/unused, 83 missing. Common-scale 2018–22 D contrast +2.550 raw p .0444, Holm .1331; none of three adjusted tests reject. Rank patterns descriptive through 2025 only. H3 inconclusive.
+- Visually verified OECD 2022 Technical Report revised May 2025 pp198 and226 formulas 10.9,11.11–12; implementation agrees. Other cycles and exact estimand SEs pending. 2025 database page lacks located rescaled text, not proof no resource exists.
+- Added integrated empirical synthesis and gate status matrix, preserving earlier outputs/protocol and noting H1 descriptive support, H2 restricted, H3 inconclusive. No new regressions or notebook; next targeted coding/validation and manuscript drafting, not indefinite model expansion.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
