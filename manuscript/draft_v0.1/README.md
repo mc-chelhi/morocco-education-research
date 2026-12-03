@@ -34,3 +34,5 @@ R04 NB18 executed and reviewed (234 rows, zero errors, four complete Holm famili
 R05: T01 and F01–F04 sources integrated; 142 T03–T08 numeric values checked at printed precision (coverage from prior audit). Native vector plots read full-precision CSV. Figure-inclusive build pending. See FIGURE_TRACEABILITY_v0.1.md.
 
 R05 figure-inclusive PDF compiled, 31 pages; four figures visually reviewed, zero overfull boxes after forest-width correction. T02/supplement and editorial audit outstanding. See R05_BUILD_AUDIT.md.
+
+Author-directed revision before R06: NB19 frozen conditional rank/coverage sensitivity; language mechanism, Education 2026 contract/matrix and integration follow. No new results yet. See analysis/validation/AUTHOR_DIRECTED_REVISION_PLAN_2026-12-03.md.

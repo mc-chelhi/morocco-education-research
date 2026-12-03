@@ -208,5 +208,8 @@
 ## 2026-12-03 — Author and bibliography URL correction
 - At author request, updated manuscript author to Mohamed Chelhi and removed three ChatGPT referral tracking parameters from bibliography URLs, retaining source destinations and page anchors. Rebuilt and checked PDF; no substantive research changes.
 
+## 2026-12-03 — Author-directed substantive revision before R06
+- Preserved five author priorities. Prepared NB19 conditional 2025 rank-gradient comparisons (four-test Holm family) and coverage selection/performance sensitivities; frozen after prior exploration, before execution. OECD whole-age top-quarter approach corroborated; no common 2025 ESCS scale or slope linking certification. No new regression run or PDF rebuild. H2 mechanism and contract/matrix acquisition next, followed by integration and editorial revision.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
