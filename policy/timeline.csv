@@ -25,3 +25,4 @@ event_id,date,event,actor,category,source_id,verification_status,notes
 "EV024","2008","National PNEA assessment conducted","INE and Centre National des Examens","assessment","DOC010","reported by evaluation pp.108,175","Original report and design pending"
 "EV025","2009","Emergency Programme revises Charter retention target dates","Moroccan education authorities","policy revision","DOC010","reported by evaluation p.85","Targets not observed outcomes"
 "EV026","2014-12","Charter implementation evaluation dated in existing bibliography","INE / CSEFRS","evaluation","DOC010","local PDF examined; date from bibliography","PDF metadata creation April 2015; verify exact publication chronology"
+"EV027","2015","Strategic Vision 2015–2030 published","CSEFRS","strategic policy","DOC011","local French PDF inspected","Year per document and bibliography; precise publication date not verified"
