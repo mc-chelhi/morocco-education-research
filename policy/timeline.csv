@@ -1,1 +1,12 @@
 event_id,date,event,actor,category,source_id,verification_status,notes
+"EV001","2003-07-25","Cultural and development partnership convention signed","Morocco and France","agreement","DOC002","official publication metadata","Article 21 relevant to shared educational pathways"
+"EV002","2010-03-26","2003 convention enters into force","Morocco and France","entry into force","DOC002","official decree note","Do not confuse signature and publication"
+"EV003","2013-04-04","Joint declaration referenced in later BIOF agreement","Moroccan and French heads of state","declared antecedent","DOC001","referenced in official preamble","Original joint declaration not inspected"
+"EV004","2013-09","Six-lycée BIOF pilot begins","Moroccan authorities","pilot","DOC001","official retrospective statement","2013–14; actual school-level records pending"
+"EV005","2014-02-18","BIOF assistance agreement signed","Morocco and France","agreement","DOC001","official text","Technical assistance and joint governance"
+"EV006","2014-09","Expansion to regional academies","Moroccan authorities","reported implementation","DOC003","parliamentary report","Agreement art.1/2 intended expansion; report says at least one public lycée per academy"
+"EV007","2015-03-11","BIOF agreement enters into force","Morocco and France","entry into force","DOC001","official decree note","Implementation pilot predates entry into force"
+"EV008","2015-06-28","BIOF agreement published in French official gazette","France","publication","DOC001","official metadata","Decree dated 2015-06-26"
+"EV009","2016-03-02","Senate report deposited; 200 French-option, 2 Spanish-option, 2 English-option sections reported","French Senate","reported implementation","DOC003","report inspected","Sections not pupils or schools; exact observation date not specified"
+"EV010","2017-11-16","Bilateral education framework agreement signed","Morocco and France","agreement","DOC004","official publication title","Full content review pending"
+"EV011","2019-05-22","2017 agreement published in French official gazette","France","publication","DOC004","official publication metadata","Decree dated 2019-05-20"
