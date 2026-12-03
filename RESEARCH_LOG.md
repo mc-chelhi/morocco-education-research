@@ -60,5 +60,9 @@
 - Targeted review of official Ministry of Justice and education ministry PDF extracts for laws 59.21/59.24; coded NEW01–NEW20, updated DOC017, added DOC018 and EV038–EV039. Gazette direct reopening and screenshots failed; extracted official text used, no new visual verification claimed.
 - Distinguished language experimentation, sector and treaty-school arrangements, higher education oversight, research structures and separate transitional clocks. Both laws postdate PISA 2025. No confirmed 2.21.448 regulation or actual implementation claimed. Next: Roadmap 2022–2026, then March 2024 AFD financing. Original protocol, bibliography and main unchanged.
 
+## 2026-12-03 — Primary-source investigation 09
+- Targeted official Roadmap review (p.7 screenshot verified; pp.13/15 failed), ministry programme page and dated World Bank feature. INE evaluation and methodology indexed excerpts only, full PDFs inaccessible; Ibrahim et al. working paper abstract only. Added DOC019–DOC024, EV040–EV046, 14 evidence records and 45 quantitative observations. Distinguish targets, conformity, coverage and reported learning estimates; no PISA linkage or final target evaluation.
+- Next: March 2024 AFD Roadmap financing, then primary-source synthesis and empirical validation. Protocol, bibliography and main unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
