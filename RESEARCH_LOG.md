@@ -51,5 +51,10 @@
 - Extracted both Law 51.17 editions from Zotero, visually read key Arabic gazette pages and checked official French text. Added DOC012–DOC015, EV028–EV031, 16 evidence records and 8 statutory-target rows. Distinguish whole-subject/module authorization, Arabic principal medium, multilingual staff, free public education, and Articles 31/58/59 timing. No assertion of an exact implementation deadline or legal violation.
 - Located Council opinions on draft language-engineering decree; full PDFs and final regulatory status pending; indexed summaries are not enacted text. Next: examine opinions and implementing regulations, then Roadmap. Protocol, bibliography and main unchanged.
 
+## 2026-12-03 — Primary-source investigation 07
+- Official Council metadata and BO 7351 annual-report excerpts corroborate referral chronology and criticism of draft linguistic-engineering decree 2.21.448. Standalone opinions inaccessible; report screenshots failed. Historical unissued status recorded, current enactment not verified.
+- Registered DOC016–DOC017, updated DOC014–DOC015, EV032–EV037 and 11 bounded evidence records. Verified 2026 Law 59.21 articles 74–75 on original gazette page; no causal link to earlier PISA. Law 59.24 located in same BO; substantive review pending.
+- Next: targeted 2026 legislation analysis, then Roadmap and 2024 funding. Original protocol, bibliography and main unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
