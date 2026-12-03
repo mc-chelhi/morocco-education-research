@@ -72,5 +72,9 @@
 - Consolidated ten saved documentary notes, 31 document/edition rows, 150 existing structured records plus four narrative-derived companion BIOF rows, 202 quantitative/target records, and 53 chronologically sorted timeline entries. Added nine mechanisms, 17 audit discrepancies, nine acquisition priorities. Unique IDs and registered references checked; overlap flagged; original underlying sources not independently revalidated.
 - Prioritize independent OECD PISA release/provenance verification before manuscript claims; 2025 remains provisional. Historical 1957/1972 and colonial originals pending. No new empirical model or protocol/bibliography/main changes; original source notes, inventory and timeline preserved. Synthesis in `policy/synthesis/`.
 
+## 2026-12-03 — Independent empirical validation 01
+- OECD release FAQ/database and 2025 Morocco country note independently corroborate release on 8 September 2026; final technical report expected 2027. All nine stored rounded achievement means and sample counts corroborated by OECD. Direct PUF gateway/draft technical ZIP failed; country-note screenshots failed. No fresh official archive comparison or exact release revision.
+- Read private manifests and aggregate benchmark file. Independently rehashed six processed Parquet files and three raw school ZIPs: all nine matched manifest, all school ZIP members passed integrity. Raw student archive sizes match recorded inventory; their hashes not rechecked. Parquet reader absent, so no fresh microdata or uncertainty estimates. Registered 12 file rows and audit/benchmark comparison under analysis/validation. Preserve all cycles conditionally, and verify final method, language codes, ESCS and link error in Colab. No protocol, bibliography or main changes.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
