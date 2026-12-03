@@ -39,5 +39,9 @@
 - Targeted coding of 1999 Charter and 2011 Constitution (Arabic reproduction and official French translation). Added DOC007–DOC009, EV019–EV023, 18 provision-level records and 12 target/baseline rows. Article 114 anticipates science-language alignment and Arabic-medium university options; article 5 recognizes Amazigh as official language. Distinguish domestic policy antecedent from implementation and diplomatic causation.
 - Charter local PDF extraction garbled, HCP link and web screenshots failed; alternate dated institutional PDF text used. Arabic original gazette scan not independently inspected. French constitutional pp.1904/1908 visually checked. Next: 2014 Charter evaluation and 2015–2030 Strategic Vision. Protocol, bibliography and main unchanged.
 
+## 2026-12-03 — Primary-source investigation 04
+- Targeted review of the 184-page INE Charter evaluation from Zotero; 16 evidence records and 92 quantitative rows, DOC010 and EV024–EV026. Table 24 visually checked; preserve synthetic on-time cohort estimates, distinct inequality metrics and PNEA coverage discrepancy. Report date per bibliography; PDF metadata April 2015. No exhaustive review or external statistical validation claimed.
+- Next: Strategic Vision 2015–2030; acquire original PNEA/IEA evidence and methodological sources. Original protocol, bibliography and main unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
