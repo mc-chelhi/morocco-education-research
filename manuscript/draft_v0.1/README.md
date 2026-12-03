@@ -36,3 +36,5 @@ R05: T01 and F01–F04 sources integrated; 142 T03–T08 numeric values checked 
 R05 figure-inclusive PDF compiled, 31 pages; four figures visually reviewed, zero overfull boxes after forest-width correction. T02/supplement and editorial audit outstanding. See R05_BUILD_AUDIT.md.
 
 Author-directed revision before R06: NB19 frozen conditional rank/coverage sensitivity; language mechanism, Education 2026 contract/matrix and integration follow. No new results yet. See analysis/validation/AUTHOR_DIRECTED_REVISION_PLAN_2026-12-03.md.
+
+NB19 reviewed: 1/4 conditional rank contrasts rejects (2025–2018 grade/school FE); coverage sensitivity substantial, top age-cohort quarter threshold relatively stable. NB20 household measurement audit prepared, not executed. No manuscript results rewrite or PDF rebuild yet.

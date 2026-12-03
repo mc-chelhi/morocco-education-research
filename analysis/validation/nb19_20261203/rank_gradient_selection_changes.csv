@@ -1,0 +1,13 @@
+cycle,scenario,model,comparison,estimate,sampling_variance,imputation_variance,se_candidate,lower95,upper95
+2018,retain_higher_ESCS,A,scenario_minus_full; paired descriptive different populations,0.0,0.0,0.0,0.0,0.0,0.0
+2018,retain_higher_ESCS,D,scenario_minus_full; paired descriptive different populations,0.0,0.0,0.0,0.0,0.0,0.0
+2018,retain_lower_ESCS,A,scenario_minus_full; paired descriptive different populations,0.0,0.0,0.0,0.0,0.0,0.0
+2018,retain_lower_ESCS,D,scenario_minus_full; paired descriptive different populations,0.0,0.0,0.0,0.0,0.0,0.0
+2022,retain_higher_ESCS,A,scenario_minus_full; paired descriptive different populations,1.0037067595278821,0.14013964826316738,0.017051432254261187,0.3964733036629687,0.22661908434846356,1.7807944347073006
+2022,retain_higher_ESCS,D,scenario_minus_full; paired descriptive different populations,0.5784794069760402,0.051281997065677,0.02970608691352675,0.28458405433053297,0.02069466048819557,1.1362641534638849
+2022,retain_lower_ESCS,A,scenario_minus_full; paired descriptive different populations,-3.6216163890677437,0.33172750184574085,0.015248084326412347,0.5890463361843049,-4.7761472079889815,-2.467085570146506
+2022,retain_lower_ESCS,D,scenario_minus_full; paired descriptive different populations,-1.0721030627795756,0.051791826582349085,0.016369935474098974,0.26107807655268195,-1.5838160928228322,-0.5603900327363189
+2025,retain_higher_ESCS,A,scenario_minus_full; paired descriptive different populations,2.85797748117185,0.24422966137839675,0.011877446918171075,0.5060702602372202,1.8660797711068984,3.8498751912368014
+2025,retain_higher_ESCS,D,scenario_minus_full; paired descriptive different populations,1.2233173187990145,0.11627366739176084,0.017143772465311756,0.3652635211146503,0.5074008174142999,1.9392338201837291
+2025,retain_lower_ESCS,A,scenario_minus_full; paired descriptive different populations,-4.006420550748497,0.45655564429610485,0.04113845378979579,0.705474378050614,-5.3891503317277,-2.6236907697692935
+2025,retain_lower_ESCS,D,scenario_minus_full; paired descriptive different populations,-1.8672555461849711,0.11160704584952316,0.06258751702527826,0.4173662215306857,-2.6852933403851154,-1.0492177519848271

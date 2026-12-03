@@ -214,5 +214,8 @@
 ## 2026-12-03 — Parallel documentary acquisition (author priority 4)
 - NB19 expected output path not found. Targeted Education2026 search recovered original French approval decree text and 2023 budget report programme amount; screenshots failed. Located third-party technical-note lead listing eleven purported indicators and transfers; quarantined as unauthenticated, no manuscript promotion. Prepared French transparency request draft; not sent. Signed agreement and matrix remain outstanding.
 
+## 2026-12-03 — NB19 review and household mechanism audit handoff
+- Reviewed all eight NB19 outputs, zero errors; 1/4 conditional rank contrasts rejects Holm (2025–2018 D). Directional coverage sensitivity substantial; top age-cohort quarter threshold relatively stable under lower-score noncoverage assumption. Preserved five aggregate CSVs, updated synthesis and gates; no official trend or identified coverage effect. NB20 Phase A candidate household resource audit prepared; no outcome regressions or PDF rebuild.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

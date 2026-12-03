@@ -1,0 +1,10 @@
+cycle,scenario,n_positive_weight,schools_positive_weight,weighted_share_full_survey,approx_age_cohort_share,retained_fraction_complete,rank_definition
+2018,full,6731,179,0.987080226544841,0.6346925856683328,1.0,full ESCS-complete weighted midrank; recomputed each replicate
+2018,retain_higher_ESCS,6731,179,0.987080226544841,0.6346925856683328,1.0,full ESCS-complete weighted midrank; recomputed each replicate
+2018,retain_lower_ESCS,6731,179,0.987080226544841,0.6346925856683328,1.0,full ESCS-complete weighted midrank; recomputed each replicate
+2022,full,6836,178,0.9956421045751711,0.7566879994771301,1.0,full ESCS-complete weighted midrank; recomputed each replicate
+2022,retain_higher_ESCS,5722,178,0.8351218232477988,0.6346925856683271,0.8387771262487294,full ESCS-complete weighted midrank; recomputed each replicate
+2022,retain_lower_ESCS,5797,178,0.8351218232477943,0.6346925856683236,0.8387771262487247,full ESCS-complete weighted midrank; recomputed each replicate
+2025,full,6360,179,0.9215955912287311,0.801788164368996,1.0,full ESCS-complete weighted midrank; recomputed each replicate
+2025,retain_higher_ESCS,4977,179,0.7295317076647496,0.6346925856683321,0.7915963515972234,full ESCS-complete weighted midrank; recomputed each replicate
+2025,retain_lower_ESCS,5152,178,0.7295317076647504,0.6346925856683329,0.7915963515972243,full ESCS-complete weighted midrank; recomputed each replicate
