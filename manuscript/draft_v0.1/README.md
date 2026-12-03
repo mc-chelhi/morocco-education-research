@@ -6,3 +6,5 @@ Pass II: Section 4 historical background now drafted (1914 approximate words; 43
 Pass III: Section 5 drafted (approx. 1323 words including table source/labels, 5673 cumulative across sections 1–5). Includes Table T02 and diplomacy citation map. Next Section 6: data and statistical methods using executed notebooks and current validation register. No compilation or new empirical work.
 
 Pass IV: Section 6 drafted (approx. 1563 whitespace-counted words including mathematical/table material; 7236 cumulative). Sample table T03 and METHODS_TRACEABILITY_v0.1.csv added. Next Section 7 provisional results, using existing executed aggregates and validation boundaries. No compilation or new regression.
+
+Pass V: Section 7 drafted (approx. 1650 whitespace-counted words including LaTeX/table material; 8886 cumulative). Includes provisional T04–T08 and RESULTS_TRACEABILITY_v0.1.csv. F03/F04 deferred to final reproducible figure/layout pass. Next draft Section 8 and 9 with limitations, then reconcile validations, compile, and revise. No new analysis.

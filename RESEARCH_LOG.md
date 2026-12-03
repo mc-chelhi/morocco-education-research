@@ -163,5 +163,8 @@
 ## 2026-12-03 — Manuscript drafting pass IV: data and statistical methods
 - Added Section 6 with T03 sample table, PV/BRR-Fay equations, H1/H2/H3 specifications, school-grade exploratory contrasts, relative rank and response reweighting. Reopened executed-code specifications and validation records; 14 traceability groups. Explicit candidate variance and outstanding coding/benchmark/sector checks. 5 documentation entries (69 total), 64 cited keys resolve statically. No new model execution, source retrieval or TeX compilation; original protocol, prior results and main branch unchanged. Next Section 7 provisional results.
 
+## 2026-12-03 — Manuscript drafting pass V: provisional empirical results
+- Added Section 7 and working T04–T08: national benchmarks, H1 specification sensitivity, restricted H2, conditional H3 and exploratory assessment-language contrasts. Reopened repository saved-output reviews and earlier preliminary register; no new computation or raw output export. H1 provisional descriptive support; H2 restricted; H3 inconclusive after Holm. Ten traceability groups; F03/F04 deferred to final display pass, T08 included provisionally in main. 69 bibliography entries, 64 cited keys and all LaTeX reference labels resolve statically. No compilation or final gate clearance; protocol, previous outputs and main branch unchanged. Next discussion, limitations/conclusion, then targeted final validation and revision.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

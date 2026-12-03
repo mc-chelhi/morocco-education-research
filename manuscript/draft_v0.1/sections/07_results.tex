@@ -1,0 +1,147 @@
+\section{Results}
+\label{sec:results}
+\textit{Working results: the following estimates reproduce the saved aggregate outputs of the executed notebooks. Intervals and cross-cycle tests retain the validation qualifications specified in Section~\ref{sec:methods}.}
+
+\subsection{National achievement and socioeconomic inequality}
+Table~\ref{tab:national_benchmarks} presents the science benchmarks. The estimated mean declines from 376.60 in 2018 to 365.40 in 2022 and 357.98 in 2025, while the estimated share reaching Level~2 declines from 30.55\% to 22.85\%. The nine domain-by-cycle means and nine proficiency shares agree with the rounded published references. Exact 2025 proficiency boundaries and some variance conventions remain outstanding. The OECD's 2025 country note does not establish a statistically significant decline in science between 2022 and 2025 \parencite{oecd_morocco_2025_2026}. The numerical changes in Table~\ref{tab:national_benchmarks} should not be read as independently tested trends. Age-cohort coverage expanded substantially over the period (Table~\ref{tab:pisa_sample}); the composition of the represented population may have changed.
+
+\begin{table}[htbp]
+\centering\small
+\caption{National science benchmarks (working estimates; T04)}
+\label{tab:national_benchmarks}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Measure & 2018 & 2022 & 2025 \\
+\midrule
+Mean science score & 376.60 & 365.40 & 357.98 \\
+Candidate standard error & 3.00 & 3.38 & 3.33 \\
+Level~2 or above (\%) & 30.55 & 24.55 & 22.85 \\
+Top--bottom ESCS quartile gap & 43.54 & 36.66 & 53.88 \\
+Candidate gap SE, recomputed cuts & 5.37 & 8.30 & 7.89 \\
+Candidate gap SE, fixed cuts & 4.59 & 6.29 & 6.14 \\
+ESCS-associated $R^2$ (\%) & 6.40 & 5.40 & 9.02 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}
+\footnotesize Source: Notebooks 12--13. Science mean SE in 2018 agrees with the published estimate at its reported precision. Other cycle SEs and the precise 2025 Level~2 boundary remain provisional. Quartiles use finite ESCS cases and the candidate weighted cutpoint rule. The 2025 published science quartile gap is 55 points, not 53.88; exact OECD conventions and revisions remain to be reconciled.
+\end{minipage}
+\end{table}
+
+The national science association with socioeconomic background is positive in every cycle (Table~\ref{tab:escs_models}). The unadjusted original-unit slope is 11.96, 11.53 and 17.91 respectively, with candidate intervals excluding zero. On each cycle's weighted standard-deviation scale the corresponding estimates are 16.95, 15.58 and 22.57 points. The 2018 original-unit estimate rounds to the 12-point gradient reported by the national evaluation \parencite[pp.~39--41]{ine_pisa_2018_report_2022}. This is a reproduction of a rounded benchmark from the same underlying survey, not independent corroboration from a new population.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Science socioeconomic gradients under alternative specifications (T05)}
+\label{tab:escs_models}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Specification & 2018 & 2022 & 2025 \\
+\midrule
+A: unadjusted & 11.96 & 11.53 & 17.91 \\
+Candidate 95\% CI & [9.50, 14.43] & [7.83, 15.23] & [13.97, 21.84] \\
+A-common & 11.96 & 11.53 & 17.91 \\
+B: grade & 2.36 & 5.85 & 12.35 \\
+C: school FE & 0.89 & 2.84 & 7.40 \\
+D: grade + school FE & 0.77 & 3.22 & 7.15 \\
+Candidate 95\% CI (D) & [$-1.16$, 2.70] & [1.68, 4.75] & [4.88, 9.42] \\
+\midrule
+Students (all models) & 6,731 & 6,836 & 6,360 \\
+Schools & 179 & 178 & 179 \\
+Weighted full-survey share (\%) & 98.71 & 99.56 & 92.16 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}
+\footnotesize Source: Notebooks 13--14. Coefficients are science points per original ESCS unit; those units are not assumed equivalent across cycles. A and A-common have identical samples within each cycle. FE = fixed effects. Candidate intervals are marginal, not adjusted for multiplicity.
+\end{minipage}
+\end{table}
+
+Grade and school adjustment substantially attenuate the national socioeconomic slopes, with the combined specification yielding 0.77, 3.22 and 7.15 points per original ESCS unit. The 2018 interval includes zero, whereas those for 2022 and 2025 do not under the implemented variance procedure. Because the analytical samples are identical across these specifications within each cycle, the changes are not attributable to case deletion between models. They nevertheless do not constitute causal decompositions: grade and school membership may themselves reflect socioeconomic sorting and prior learning opportunities. The small conditional 2018 estimate is numerically close to the 0.785 coefficient reported by \textcite[Table~3]{bijou_achievement_2026}, although the model structures and adjustment sets differ. H1 therefore receives provisional descriptive support, without implying that its magnitude is constant across specifications or has changed significantly over time.
+
+\subsection{Reported home-language associations}
+Among students receiving both the Arabic cognitive assessment and Arabic questionnaire, the reported other-language category is positively associated with science performance in all three cycles (Table~\ref{tab:home_contrasts}). The unadjusted differences are substantial and become smaller after adjusting for ESCS and grade. The additional school and gender adjustments do not reverse their direction. The fully adjusted candidate intervals exclude zero.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Reported other-language minus test-language contrast in science (T06)}
+\label{tab:home_contrasts}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Specification & 2018 & 2022 & 2025 \\
+\midrule
+A: unadjusted & 47.66 & 35.31 & 46.52 \\
+A-common & 47.62 & 35.34 & 46.47 \\
+B: ESCS + grade & 17.24 & 11.19 & 25.03 \\
+C: additional gender & 17.10 & 11.27 & 25.12 \\
+D: additional school FE & 13.46 & 10.14 & 22.71 \\
+Candidate 95\% CI (D) & [6.69, 20.23] & [4.15, 16.13] & [16.17, 29.26] \\
+\midrule
+Students (common sample) & 6,648 & 5,436 & 3,575 \\
+Schools & 179 & 148 & 124 \\
+Mixed-category schools & 159 & 131 & 105 \\
+Weighted full-survey share (\%) & 97.48 & 78.26 & 47.73 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}
+\footnotesize Source: Notebook 15. Code~2 minus code~1 of ST022Q01TA, restricted to Arabic cognitive assessment and Arabic questionnaire. A uses the eligible response sample; A-common through D use the common complete-case sample. Sample sizes and weighted shares refer to the latter. Marginal candidate intervals; national category mapping remains incomplete.
+\end{minipage}
+\end{table}
+
+The positive contrast challenges a universal home--test language mismatch penalty. The indicator, however, groups heterogeneous home languages, and does not measure proficiency or instructional exposure. In particular, released categories distinguish generic Arabic from Moroccan Arabic in 2025; a respondent in code~2 need not be a non-Arabic speaker. The restricted analytical population represents 97.48\% of the weighted 2018 survey but only 47.73\% in 2025. Its changing composition precludes straightforward temporal interpretation, and the French-assessed 2025 group lacks an observed valid matching category. H2 thus receives restricted operational support rather than a definitive national test. Secondary mathematics and reading estimates are also positive across the three cycles in the fully adjusted specification, without multiplicity-adjusted inference.
+
+\subsection{Cross-cycle variation}
+The harmonised 2018--2022 analysis yields an unadjusted gradient of 11.91 in 2018 and 11.53 in 2022, with grade-and-school-adjusted gradients of 0.67 and 3.22. The latter difference is nominally distinguishable from zero under the conditional unadjusted test, but not after accounting for the three comparisons (Table~\ref{tab:trend_contrasts}). None of the three Holm-adjusted tests rejects at the 5\% level. Non-rejection does not establish equality, and the conditional inference does not fully incorporate scale-linking and recalibration uncertainty.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Conditional 2022 minus 2018 contrasts on the 2022-reference ESCS scale (T07)}
+\label{tab:trend_contrasts}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Contrast & Difference & Candidate SE & Raw $p$ & Holm $p$ \\
+\midrule
+A: unadjusted gradient & $-0.385$ & 2.288 & .8662 & .9997 \\
+D: grade + school FE & 2.550 & 1.268 & .0444 & .1331 \\
+E: D minus grade model & $-1.041$ & 1.543 & .4998 & .9997 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}
+\footnotesize Source: Notebook 16. Samples: 6,731 (2018) and 6,836 (2022). Marginal candidate 95\% intervals respectively [$-4.869$, 4.098], [0.064, 5.035] and [$-4.065$, 1.983]. Conditional on independent cycle estimates and comparable measurement; three-test Holm family specified after initial exploration. No formal 2025 comparison.
+\end{minipage}
+\end{table}
+
+On the alternative relative-rank scale, the unadjusted slopes per ten percentile points are 5.52, 4.78 and 7.11, and the grade-and-school-adjusted slopes are 0.18, 1.29 and 2.56. This descriptive pattern is not restricted to the original ESCS units, but relative ranks represent different enrolled populations, not constant absolute socioeconomic circumstances. H3 remains inconclusive; the school fixed-effects sensitivity does not substitute for formal analysis of measured school-context interactions.
+
+\subsection{Exploratory cognitive assessment-language contrasts}
+The French cognitive-assessment share rises from 20.65\% in 2022 to 46.68\% in 2025. Within the respective national grade-adjusted interaction models, French assessment is associated with lower science scores at the cycle-specific ESCS reference point (Table~\ref{tab:assessment_contrasts}). The same-school--grade estimates are smaller in magnitude, especially in 2022, but describe restricted populations with common support in assessment language. Differences between these models therefore combine changes in adjustment and sample composition. They are not causal estimates of the effects of instruction.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Exploratory French minus Arabic cognitive assessment associations (T08)}
+\label{tab:assessment_contrasts}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Measure & 2022 & 2025 \\
+\midrule
+Weighted French assessment share (\%) & 20.65 & 46.68 \\
+National contrast at reference ESCS & $-32.71$ & $-52.55$ \\
+Candidate 95\% CI & [$-42.19$, $-23.23$] & [$-59.08$, $-46.02$] \\
+Same-school--grade contrast & $-5.21$ & $-33.59$ \\
+Candidate 95\% CI & [$-16.98$, 6.57] & [$-43.90$, $-23.27$] \\
+Within-cell ESCS slope difference & 15.72 & 15.59 \\
+Candidate 95\% CI & [5.46, 25.99] & [8.20, 22.97] \\
+Within-cell weighted coverage (\%) & 19.10 & 20.87 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}
+\footnotesize Source: Notebooks 09--10. National model includes grade and assessment-language--ESCS interaction. Within-cell estimates use school--grade fixed effects and at least one student per assessment language per cell. The slope difference is per within-cycle ESCS SD; contrasts evaluated at the full complete-case ESCS reference point. Coverage is relative to the weighted full survey. These exploratory intervals are not multiplicity-adjusted.
+\end{minipage}
+\end{table}
+
+The 2025 missing-ESCS group has a science mean approximately 34.50 points lower than the finite-ESCS group (candidate interval [$-41.82$, $-27.19$]). The response-cell reweighting sensitivity changes the national 2025 assessment-language contrast from $-52.55$ to $-52.32$, a paired difference of 0.23 points (candidate interval [$-0.53$, 0.99]). This limited change is conditional on the response-cell construction and does not resolve selection on unobserved socioeconomic characteristics.
+
+Taken together, the results establish provisional evidence of socioeconomic and language-related stratification among observed students. They do not identify the consequences of a particular language of instruction, demonstrate a significant increase in socioeconomic inequality across all cycles, or attribute achievement differences to bilateral financing. The remaining measurement, variance and robustness checks limit the status of these estimates as publication-level findings.
