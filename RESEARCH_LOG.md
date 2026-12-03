@@ -166,5 +166,8 @@
 ## 2026-12-03 — Manuscript drafting pass V: provisional empirical results
 - Added Section 7 and working T04–T08: national benchmarks, H1 specification sensitivity, restricted H2, conditional H3 and exploratory assessment-language contrasts. Reopened repository saved-output reviews and earlier preliminary register; no new computation or raw output export. H1 provisional descriptive support; H2 restricted; H3 inconclusive after Holm. Ten traceability groups; F03/F04 deferred to final display pass, T08 included provisionally in main. 69 bibliography entries, 64 cited keys and all LaTeX reference labels resolve statically. No compilation or final gate clearance; protocol, previous outputs and main branch unchanged. Next discussion, limitations/conclusion, then targeted final validation and revision.
 
+## 2026-12-03 — Manuscript drafting pass VI: discussion and policy implications
+- Added Section 8 (approx. 920 words) and eight discussion claim/implication traceability groups. Reopened proposition assessment, mechanism matrix, empirical synthesis and Section 7; distinguished P1/P2 from H1–H3 and qualified historical interpretation, socioeconomic sorting, language measures and population coverage. Three policy priorities (joint access/learning monitoring, direct language/implementation evaluation, transparent financing governance) are proposals, not causal remedies. No new data or references; 64 cited keys and cross-reference labels resolve statically. No compilation or gate clearance. Original protocol and results preserved. Next limitations and conclusion, provisional abstract, revision and validation.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

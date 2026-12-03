@@ -8,3 +8,5 @@ Pass III: Section 5 drafted (approx. 1323 words including table source/labels, 5
 Pass IV: Section 6 drafted (approx. 1563 whitespace-counted words including mathematical/table material; 7236 cumulative). Sample table T03 and METHODS_TRACEABILITY_v0.1.csv added. Next Section 7 provisional results, using existing executed aggregates and validation boundaries. No compilation or new regression.
 
 Pass V: Section 7 drafted (approx. 1650 whitespace-counted words including LaTeX/table material; 8886 cumulative). Includes provisional T04–T08 and RESULTS_TRACEABILITY_v0.1.csv. F03/F04 deferred to final reproducible figure/layout pass. Next draft Section 8 and 9 with limitations, then reconcile validations, compile, and revise. No new analysis.
+
+Pass VI: Section 8 drafted (approx. 920 words; 9806 cumulative whitespace count). Includes DISCUSSION_TRACEABILITY_v0.1.csv, explicit interpretation boundaries and conditional policy-evaluation priorities. Next Section 9, provisional abstract and full-draft revision plan. No new regression or compilation.
