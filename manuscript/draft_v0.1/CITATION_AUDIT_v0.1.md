@@ -1,0 +1,13 @@
+# Citation audit — manuscript draft v0.1 (3 December 2026)
+Original literature/references.bib preserved. Versioned copy contains 37 entries, 17 additions, 28 distinct cited keys, zero unresolved citation keys in sections 1–3 (static check). Corrected Abou Haidar issue year to 2012, online publication 1 June 2023, stable key retained; publisher https://publications-prairial.fr/celec/index.php?id=87 confirms. Removed tracking parameter. Not a Zotero synchronization. Not all retained entries are cited.
+## Access distinctions
+- Pierson 2000: Cambridge abstract and metadata, JSTOR DOI; Mahoney/Thelen: chapter summary and metadata; Dolowitz/Marsh: publisher abstract and pages 5–23 (repository discrepancy 5–24); Lucas: publisher abstract, pp1642–1690. Bourdieu: existing book-description register, not full book reread. Theoretical uses are bounded, further full-text review needed.
+- Segalla, Aron, Castagnos, Zakhir/O'Brien, Chakrani/Ziad/Lachkar: existing critical literature notes; shared-source dependence retained. Abou Haidar publisher text rechecked.
+- Taif: abstract only, paywalled full text, explicit in draft. Angrist/Lavy: previously third-party extracted text; no authenticated page images; no quantitative estimates in draft. 
+- Zhang/Jin/Fan: publisher HTML reopened; previous PDF screenshot failure; Bijou et al.: prior official extracted PDF, fresh DOI open failed; no original table image verified. National PISA report: previous official extracted text, original page screenshots failed. No independent author-code replication.
+- Policy citations from document inventory and historical synthesis; legal articles and source dates bounded. New treaty/decree entries descriptive titles where exact formal wording not verified; original source-language titles to finalize. 
+- OECD references are existing documented sources; 2025 technical report and exact benchmark/measurement issues remain open. No new analysis performed.
+## Next citation work
+Primary historical sources (especially DOC032/035/036), 1984 treaty, primary circulars, original agreements, national Arabic versions, additional literature and remaining targeted source checks; add only verified metadata in subsequent version. Bibliography is a working consolidation, not comprehensive.
+## Build
+Open manuscript/draft_v0.1/main.tex in Overleaf, choose XeLaTeX (or LuaLaTeX), bibliography Biber. Original manuscript/main.tex unchanged. Static citation resolution only, no TeX compilation performed. Original Arabic entries remain in bibliography but are not cited in first sections; appropriate script/font support may be needed if cited later. Sections 4–9 explicitly unfinished; abstract deferred.

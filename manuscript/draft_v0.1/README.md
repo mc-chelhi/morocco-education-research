@@ -1,0 +1,2 @@
+# Manuscript v0.1 — first drafting pass
+Draft sections 1–3: introduction, literature/framework and research design. Maintains protocol question and science-primary design. See CITATION_AUDIT_v0.1.md. Build from this directory with XeLaTeX → Biber → XeLaTeX twice. No compilation attempted, no final empirical tables or causal claims. Original manuscript/main.tex, protocol and bibliography unchanged. Next draft sections 4–5 from integrated historical synthesis and documentary records, with precise article/page citations and qualifications.

@@ -151,5 +151,8 @@
 - Reopened saved 2025 SPSS metadata and original 2022 SAS formats. Verified 2022 Darija/Amazigh/Hassani/other codes 897–900 and 2025 released Arabic/Moroccan Arabic/Tamazight/other labels; 687 labelled Judeo-Yemeni Arabic, national semantics unresolved. ST022Q01TA binary labels verified for both; 2018 catalog not decoded. Verified 2022 school sector/location format and 2025 school metadata/master questionnaire; actual support and 2018 exact recodes pending. No rare counts copied.
 - 2018 NCES guide corroborates 80 Fay .5 and ten PVs; 2025 official science threshold rounded410, exact cutoff/variance pending. PDF screenshots and official national questionnaire/codebook/recoding archive retrieval failed. Registered M01–16, official acquisition links and bounded final robustness decisions. No new regression, protocol change or final release; next acquire national questionnaires and prepare manuscript with remaining targeted validation.
 
+## 2026-12-03 — Manuscript drafting pass I
+- Created manuscript/draft_v0.1 with modular LaTeX sections 1–3, separate bibliography and citation audit. Approximate section word counts 657/1240/539. 37 unique bibliography keys including 17 additions, 28 distinct cited keys, all resolved statically. Abou Haidar 2012 issue / 2023 online corrected in copy only. Rechecked selected theory metadata and Zhang publisher HTML; Bijou DOI re-open unavailable, prior extracted text used. No final abstract, empirical tables or causal conclusions; no TeX compilation. Original main, bibliography, protocol and main branch unchanged. Next draft historical and diplomacy sections with primary-source citations.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
