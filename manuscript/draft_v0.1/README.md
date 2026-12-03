@@ -20,3 +20,5 @@ R02 pass 1: all 64 cited entries inventoried; targeted source verification begun
 R02 pass 2: primary legal/finance/2025 country-note evidence advanced; 22/64 unique references attempted. Prior PDF not rebuilt. See v0.3 register.
 
 R02 pass 3: 29/65 citations attempted, 2022 mean SE benchmark match in all three domains. G03 remains partial; see updated gate and benchmark files. Prior PDF not rebuilt.
+
+R02 pass 4: academic literature and INE report reviewed; 43/65 unique citation attempts. INE edition year corrected to 2021. Remaining policy/administrative citations and unresolved source access bounded in register v0.5. PDF not rebuilt.

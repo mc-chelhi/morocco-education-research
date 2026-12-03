@@ -184,5 +184,8 @@
 ## 2026-12-03 — R02 historical/technical verification pass 3
 - Recovered 1972 UN treaty arts24/46; rechecked WB1982/1991 and OECD2022 formula pages. All three published 2022 mean SEs match saved NB12 estimates at reported precision (6/9 cumulative); updated G03 partial status, benchmark CSV and T04 note, added OECD Volume I citation. 29/65 citations attempted, 28 accessed, 1919 unresolved, 36 pending. No new regression or PDF rebuild.
 
+## 2026-12-03 — R02 academic literature verification pass 4
+- Reviewed 17 references, 14 new attempts (43/65 cumulative; 42 accessed). INE report date corrected to Dec2021, 2022 presentation distinguished; rounded science quartile gap clarified. Recovered Chafiqi chronology and Bijou Table3 extracted text; no page-image verification. Retained abstract-only limitations and noncausal interpretation. Added register v0.5 and report. No new regression or PDF build. Next bounded remaining policy-source checks.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

@@ -41,3 +41,6 @@ See CITATION_VERIFICATION_REGISTER_v0.2.csv and CITATION_VERIFICATION_PASS_01.md
 
 ## R02 pass 3
 Recovered 1972 treaty text, rechecked World Bank reports and technical evidence; 2022 mean SEs match in all three domains. 29/65 cited keys attempted; 28 accessed at differing depth. Added OECD Volume I citation and updated T04 benchmark note. See pass03 and register v0.4; no new build or final clearance.
+
+## R02 pass 4
+17 academic and national-report entries reviewed (14 new attempts); 43/65 attempted, 42 accessed at varying depth. Corrected INE report edition date to December 2021, enriched Angrist/Lavy and Bourdieu metadata, clarified derived rounded quartile gap. Chafiqi chronology and Bijou Table3 extracted text corroborated; screenshot failures and abstract-only access remain. See register v0.5 and pass04. No new computation or rebuild.
