@@ -85,5 +85,9 @@
 - Located Moroccan BO 2451 ratifying 1957 convention and protocols, UNTS 857 no.12292 authentic 1972 convention and remuneration protocol, and French bill 300 (2007) explanation of 1984 succession. Targeted extracted text; screenshots failed. Reopened DOC002 arts.27 and relevant protocols. Added DOC032–DOC034, EV054–EV063, 13 evidence records. Distinguish May initialling and October signature, public-school staff and treaty institutions, legal succession and actual implementation. Original 1984 text and actual financial/property records pending.
 - Contemporary synthesis v0.1 remains dated snapshot; protocol, bibliography, prior results and main unchanged. Next: bounded colonial primary-source acquisition and 1984 original, or Notebook 12 outputs if available.
 
+## 2026-12-03 — Historical primary-source investigation 02
+- Located original 1934 CAM French plan and BO 345 (1919) curriculum/exam orders; targeted extracted text inspected, screenshots failed. Added DOC035–DOC039, EV064–EV070 and 14 bounded records, including catalog-only/contents-only leads and contemporary BESM review distinct from original Bilan. No uncertain OCR timetable values or graph-derived counts entered. CAM advocacy numbers not validated enrollment rates. Distinguish national agency, colonial differentiation, exam language and classroom practice.
+- Full 1920 Hardy article, DIP 1931 report and original 1945–50 Bilan pending. Arabic CAM edition and Spanish-zone sources not examined. Next: bounded original acquisition and independence transition; Notebook 12 remains pending unless outputs supplied. Contemporary synthesis unchanged, no protocol/bibliography/data/main changes.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
