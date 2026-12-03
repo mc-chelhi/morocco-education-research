@@ -2,3 +2,5 @@
 Draft sections 1–3: introduction, literature/framework and research design. Maintains protocol question and science-primary design. See CITATION_AUDIT_v0.1.md. Build from this directory with XeLaTeX → Biber → XeLaTeX twice. No compilation attempted, no final empirical tables or causal claims. Original manuscript/main.tex, protocol and bibliography unchanged. Next draft sections 4–5 from integrated historical synthesis and documentary records, with precise article/page citations and qualifications.
 
 Pass II: Section 4 historical background now drafted (1914 approximate words; 4350 across sections 1–4). Historical citation map accompanies this pass. Next draft Section 5 on BIOF, ASTRE and Education 2026 financing. No new empirical work or TeX compilation.
+
+Pass III: Section 5 drafted (approx. 1323 words including table source/labels, 5673 cumulative across sections 1–5). Includes Table T02 and diplomacy citation map. Next Section 6: data and statistical methods using executed notebooks and current validation register. No compilation or new empirical work.

@@ -157,5 +157,8 @@
 ## 2026-12-03 — Manuscript drafting pass II: historical background
 - Added Section 4 (approx. 1914 words) on colonial differentiation, independence, cooperation, Arabization, multilateral finance, domestic reform and 2026 legislation. Reopened historical source notes and document inventory; linked 14 claim groups to evidence IDs and article/page locators. Added 19 bibliography entries (56 total); 50 cited keys resolve statically. Corrected Charter link in draft copy only. No new original-document access or page checks, no TeX compilation, no new empirical inference. 1984 treaty and other archival limitations retained. Original protocol, literature bibliography and main branch unchanged. Next Section 5, bounded diplomatic financing case.
 
+## 2026-12-03 — Manuscript drafting pass III: diplomacy and public policy
+- Added Section 5 (approx. 1323 words including financing table) from previously reviewed BIOF, ASTRE and Education 2026 evidence. Table T02 separates original/amended allocations, EUR134.7m combined commitment and reported EUR1m discrepancy; no audited disbursement or specific language-linked tranche condition inferred. Added 8 bibliography entries (64 total); 58 cited keys resolve statically. Added 12 traceable diplomatic claim groups and corrected five historical map labels against original claim register. No new source retrieval, statistics or compilation. Original protocol, literature bibliography and main branch unchanged. Next data and methods draft.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
