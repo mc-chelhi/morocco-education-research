@@ -24,3 +24,5 @@ R02 pass 3: 29/65 citations attempted, 2022 mean SE benchmark match in all three
 R02 pass 4: academic literature and INE report reviewed; 43/65 unique citation attempts. INE edition year corrected to 2021. Remaining policy/administrative citations and unresolved source access bounded in register v0.5. PDF not rebuilt.
 
 R02 bounded citation audit complete (65/65 attempted, 62 with some fresh evidence; not full claim clearance). See register v0.6 and pass05. R03 measurement validation next. PDF remains earlier snapshot.
+
+R03 pass 1: 2018 master school questionnaire visually verified; Notebook17 prepared for observed-value/context/support audit, not executed. See measurement_register_v0.4.csv; no new gate clearance or PDF rebuild.

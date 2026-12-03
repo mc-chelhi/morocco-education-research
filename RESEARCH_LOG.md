@@ -190,5 +190,8 @@
 ## 2026-12-03 — R02 bounded final citation pass
 - Attempted remaining22 cited entries; 65/65 cumulative, 62 with fresh evidence at varying depth, three inaccessible. Roadmap p7 visually verified; other extraction/metadata limits retained. Updated Constitution link and budget grant locator pp82–85 in draft and map. R02 attempt audit complete, not final source clearance; R03 next. No statistical change or PDF rebuild.
 
+## 2026-12-03 — R03 measurement validation pass 1
+- Verified 2018 master school questionnaire pp3–4 visually; five location categories vs later six, governance classification. Added NB17 targeted processed-code/context audit, optional catalog decode, 7-Zip and documentation acquisition. Updated measurement register and gates without clearance. Local dependencies unavailable; notebook not executed. Review saved aggregates before R04. No regressions or rebuild.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
