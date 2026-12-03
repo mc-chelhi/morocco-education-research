@@ -35,5 +35,9 @@
 - Distinguished original EUR 80.5m allocation from amended reported components totaling EUR 81.5m despite unchanged headline; no silent correction. Evaluation reports budget 100%, investment <5%, assistance 99% disbursement and limited sector contribution. Preserve grant non-objection vs loan indicators, domestic financing and implementation counterevidence.
 - Original signed finance contracts, amendment no.2, full matrix/evaluation, Moroccan gazette and actual closure remain pending. No causal effect or policy control claim. Next: 1999 Charter and 2011 Constitution; protocol and bibliography unchanged.
 
+## 2026-12-03 — Primary-source investigation 03
+- Targeted coding of 1999 Charter and 2011 Constitution (Arabic reproduction and official French translation). Added DOC007–DOC009, EV019–EV023, 18 provision-level records and 12 target/baseline rows. Article 114 anticipates science-language alignment and Arabic-medium university options; article 5 recognizes Amazigh as official language. Distinguish domestic policy antecedent from implementation and diplomatic causation.
+- Charter local PDF extraction garbled, HCP link and web screenshots failed; alternate dated institutional PDF text used. Arabic original gazette scan not independently inspected. French constitutional pp.1904/1908 visually checked. Next: 2014 Charter evaluation and 2015–2030 Strategic Vision. Protocol, bibliography and main unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
