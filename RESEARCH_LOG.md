@@ -211,5 +211,8 @@
 ## 2026-12-03 — Author-directed substantive revision before R06
 - Preserved five author priorities. Prepared NB19 conditional 2025 rank-gradient comparisons (four-test Holm family) and coverage selection/performance sensitivities; frozen after prior exploration, before execution. OECD whole-age top-quarter approach corroborated; no common 2025 ESCS scale or slope linking certification. No new regression run or PDF rebuild. H2 mechanism and contract/matrix acquisition next, followed by integration and editorial revision.
 
+## 2026-12-03 — Parallel documentary acquisition (author priority 4)
+- NB19 expected output path not found. Targeted Education2026 search recovered original French approval decree text and 2023 budget report programme amount; screenshots failed. Located third-party technical-note lead listing eleven purported indicators and transfers; quarantined as unauthenticated, no manuscript promotion. Prepared French transparency request draft; not sent. Signed agreement and matrix remain outstanding.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
