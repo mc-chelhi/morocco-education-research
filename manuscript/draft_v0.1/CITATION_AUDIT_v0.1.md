@@ -32,3 +32,6 @@ Added Section 9, provisional abstract, keywords and revision plan. Reopened Sect
 
 ## First compilation
 XeLaTeX/Biber succeeded after font and line-breaking fixes. No unresolved citation or reference warnings in final log, no Biber warnings; this verifies typesetting and citation resolution, not bibliographic accuracy. See BUILD_AUDIT_v0.1.md.
+
+## R02 pass 1
+See CITATION_VERIFICATION_REGISTER_v0.2.csv and CITATION_VERIFICATION_PASS_01.md. All 64 used keys inventoried, 13 targeted attempts, ten successful at varying depth, three reopening failures, 51 pending fresh checks. Two decree dates corrected. No full citation clearance or rebuild.

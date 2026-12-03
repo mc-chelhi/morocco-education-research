@@ -14,3 +14,5 @@ Pass VI: Section 8 drafted (approx. 920 words; 9806 cumulative whitespace count)
 Pass VII: All nine sections drafted; provisional abstract and keywords added. Approximate body whitespace count 10385 (including table and equation material), abstract 224 words. See REVISION_AND_VALIDATION_PLAN_v0.1.md for the next sequence. Complete working text does not mean final validation or publication readiness. LaTeX build not yet performed.
 
 First complete build (R01): XeLaTeX/Biber via latexmk, 28 pages. Preamble font fallback, xurl and emergency stretch added; manuscript body unchanged. See BUILD_AUDIT_v0.1.md for build commands, warnings, checksum and remaining gates.
+
+R02 pass 1: all 64 cited entries inventoried; targeted source verification begun and two decree dates corrected. R02 remains partial. Existing PDF is pre-correction.

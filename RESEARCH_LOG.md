@@ -175,5 +175,8 @@
 ## 2026-12-03 — First complete manuscript PDF (R01)
 - Retrieved and hash-verified eleven pinned sources; direct network access unavailable, project Drive source snapshot used for transport. Built XeLaTeX/Biber PDF, 28 pages; font fallback, xurl and emergency stretch resolve initial error/overfull boxes. One minor underfull box; no unresolved citations or Biber warnings. Rendered and inspected layout. Recorded build and PDF checksum. No substantive text, data, empirical, or protocol changes; PDF delivered in chat only. Next R02 source/citation audit; remaining validation and review required.
 
+## 2026-12-03 — R02 citation verification pass 1
+- Inventoried 64 cited keys by section; 13 targeted source attempts, ten successful at varying depth, three direct reopening failures. Corrected dates of French publication decrees 2015-746 and 2010-857, distinguishing publication from signature. Recorded full register and residual claim checks. No statistical changes or rebuild; R02 partial.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
