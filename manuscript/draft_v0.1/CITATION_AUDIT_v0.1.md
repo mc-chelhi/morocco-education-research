@@ -44,3 +44,6 @@ Recovered 1972 treaty text, rechecked World Bank reports and technical evidence;
 
 ## R02 pass 4
 17 academic and national-report entries reviewed (14 new attempts); 43/65 attempted, 42 accessed at varying depth. Corrected INE report edition date to December 2021, enriched Angrist/Lavy and Bourdieu metadata, clarified derived rounded quartile gap. Chafiqi chronology and Bijou Table3 extracted text corroborated; screenshot failures and abstract-only access remain. See register v0.5 and pass04. No new computation or rebuild.
+
+## R02 pass 5 — bounded audit complete
+All 65 cited entries attempted; 62 with some fresh evidence at varying depth, three unsuccessful. Full claim clearance not achieved. Updated Constitution link and budget grant locator. Remaining access/claim limits in register v0.6 and pass05. Next R03. No regression or rebuild.
