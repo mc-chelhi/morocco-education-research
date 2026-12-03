@@ -205,5 +205,8 @@
 ## 2026-12-03 — R05 figure-inclusive manuscript build
 - Verified 18 pinned source hashes; compiled 31-page PDF; visually reviewed four figure layouts and corrected F04 width. Final zero overfull boxes, one minor underfull warning. Saved build audit/checksum; PDF delivered in chat, not committed. Next editorial revision, supplementary and remaining traceability checks, independent specialist review.
 
+## 2026-12-03 — Author and bibliography URL correction
+- At author request, updated manuscript author to Mohamed Chelhi and removed three ChatGPT referral tracking parameters from bibliography URLs, retaining source destinations and page anchors. Rebuilt and checked PDF; no substantive research changes.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
