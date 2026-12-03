@@ -93,5 +93,9 @@
 - Reopened DOC039, added DOC040–DOC047 and EV071–EV080, 16 bounded evidence records and 30 quantitative records. Original published 1959 gazette laws, contemporary press/chronicles and 1963 legal reproductions inspected as text; all screenshot attempts failed. 1957 conference report and Benhima original speech inaccessible. Preserved 1967 primary-language chronology conflict and recruitment arithmetic mismatch. Compulsory school law phased by region; no inference of uniform coverage.
 - Extended endpoint to 1967 to distinguish doctrine and reported implementation. Notebook 12 output folder absent on Drive check; no new statistical results. Next: bounded 1970s–1990s Arabization and higher-education transition; 1984 treaty acquisition if accessible, then historical synthesis. Protocol, bibliography, prior synthesis and main unchanged.
 
+## 2026-12-03 — Historical investigation 04
+- Examined selected extracted text of AAN 1978, Chafiqi/Alagui 2011, World Bank 1982 proposal and 1991 completion report, 1997 country assistance review; all PDF screenshots failed. Original 1984 treaty inaccessible, indexed archival description only. Added DOC048–DOC053, EV081–EV090, 17 evidence records and 24 quantitative records. Distinguish Moroccanization from Arabization, general secondary science from originel exceptions, 1990 cohort milestone from uniform rollout; compare intended and reported training outputs and multilateral policy finance. Preserve 1989 loan reduction date conflict and differing target denominators.
+- Notebook 12 folder absent; no new PISA calculations. Next integrate historical and contemporary evidence, audit limitations, then manuscript outline and remaining empirical validation. Protocol, bibliography, prior synthesis and main unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
