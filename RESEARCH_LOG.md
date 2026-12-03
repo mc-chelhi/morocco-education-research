@@ -154,5 +154,8 @@
 ## 2026-12-03 — Manuscript drafting pass I
 - Created manuscript/draft_v0.1 with modular LaTeX sections 1–3, separate bibliography and citation audit. Approximate section word counts 657/1240/539. 37 unique bibliography keys including 17 additions, 28 distinct cited keys, all resolved statically. Abou Haidar 2012 issue / 2023 online corrected in copy only. Rechecked selected theory metadata and Zhang publisher HTML; Bijou DOI re-open unavailable, prior extracted text used. No final abstract, empirical tables or causal conclusions; no TeX compilation. Original main, bibliography, protocol and main branch unchanged. Next draft historical and diplomacy sections with primary-source citations.
 
+## 2026-12-03 — Manuscript drafting pass II: historical background
+- Added Section 4 (approx. 1914 words) on colonial differentiation, independence, cooperation, Arabization, multilateral finance, domestic reform and 2026 legislation. Reopened historical source notes and document inventory; linked 14 claim groups to evidence IDs and article/page locators. Added 19 bibliography entries (56 total); 50 cited keys resolve statically. Corrected Charter link in draft copy only. No new original-document access or page checks, no TeX compilation, no new empirical inference. 1984 treaty and other archival limitations retained. Original protocol, literature bibliography and main branch unchanged. Next Section 5, bounded diplomatic financing case.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
