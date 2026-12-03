@@ -35,3 +35,6 @@ XeLaTeX/Biber succeeded after font and line-breaking fixes. No unresolved citati
 
 ## R02 pass 1
 See CITATION_VERIFICATION_REGISTER_v0.2.csv and CITATION_VERIFICATION_PASS_01.md. All 64 used keys inventoried, 13 targeted attempts, ten successful at varying depth, three reopening failures, 51 pending fresh checks. Two decree dates corrected. No full citation clearance or rebuild.
+
+## R02 pass 2
+13 targeted entries; 11 accessed at differing depth, two failed; 22 unique entries attempted cumulatively. Official 2026 gazette and ASTRE page images inspected. Updated links and BIOF title; no full citation clearance. See CITATION_VERIFICATION_REGISTER_v0.3.csv and CITATION_VERIFICATION_PASS_02.md.

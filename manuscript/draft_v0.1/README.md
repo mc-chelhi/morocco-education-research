@@ -16,3 +16,5 @@ Pass VII: All nine sections drafted; provisional abstract and keywords added. Ap
 First complete build (R01): XeLaTeX/Biber via latexmk, 28 pages. Preamble font fallback, xurl and emergency stretch added; manuscript body unchanged. See BUILD_AUDIT_v0.1.md for build commands, warnings, checksum and remaining gates.
 
 R02 pass 1: all 64 cited entries inventoried; targeted source verification begun and two decree dates corrected. R02 remains partial. Existing PDF is pre-correction.
+
+R02 pass 2: primary legal/finance/2025 country-note evidence advanced; 22/64 unique references attempted. Prior PDF not rebuilt. See v0.3 register.

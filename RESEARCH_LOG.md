@@ -178,5 +178,8 @@
 ## 2026-12-03 — R02 citation verification pass 1
 - Inventoried 64 cited keys by section; 13 targeted source attempts, ten successful at varying depth, three direct reopening failures. Corrected dates of French publication decrees 2015-746 and 2010-857, distinguishing publication from signature. Recorded full register and residual claim checks. No statistical changes or rebuild; R02 partial.
 
+## 2026-12-03 — R02 primary-source verification pass 2
+- 13 targeted reference entries, 11 accessed at differing depth, two failed. Cumulative 22/64 attempted, 20 accessed. Visually verified BO7485 provisions and both ASTRE evaluation pages; recovered MEF/AFD and 2025 OECD evidence; CAM/World Bank extracted passages corroborated, screenshots failed. 1919 and 1972 archives inaccessible. Updated selected source links/title in draft bibliography; no regression or rebuild. R02 partial.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
