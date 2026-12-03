@@ -17,3 +17,8 @@ event_id,date,event,actor,category,source_id,verification_status,notes
 "EV016","2020","Financing amendment no.2","Morocco and AFD","reported financing amendment","DOC006","evaluation summary p.1","Original amendment not inspected; component sum differs from headline"
 "EV017","2023-05-26","ASTRE evaluation dated","Adelante / AFD","evaluation","DOC006","two-page summary inspected","Reports outputs, disbursement and limited sector contribution; full report pending"
 "EV018","2023-12-31","Completion date stated in evaluation summary","AFD","stated completion date","DOC006","evaluation summary p.1","Later than evaluation date; actual closure unverified"
+"EV019","1999-10","National Charter dated","Commission spéciale éducation-formation","policy","DOC007","dated institutional edition","Article 114 domestic science-language alignment"
+"EV020","2000–2009","National education and training decade","Moroccan authorities","declared reform period","DOC007","art.20","Planned period, not implementation outcome"
+"EV021","2011-07-01","Constitution adopted by referendum","Moroccan electorate","constitutional referendum","DOC008","dahir text","Separate from promulgation"
+"EV022","2011-07-29","Constitution promulgated by Dahir 1-11-91","Kingdom of Morocco","promulgation","DOC008","official translation and Arabic reproduction","Amazigh official recognition and educational rights"
+"EV023","2011-07-30","Constitution published in BO 5964 bis","Kingdom of Morocco","publication","DOC008","official translation metadata","Arabic reproduction DOC009 references same publication"
