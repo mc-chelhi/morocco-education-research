@@ -169,5 +169,8 @@
 ## 2026-12-03 — Manuscript drafting pass VI: discussion and policy implications
 - Added Section 8 (approx. 920 words) and eight discussion claim/implication traceability groups. Reopened proposition assessment, mechanism matrix, empirical synthesis and Section 7; distinguished P1/P2 from H1–H3 and qualified historical interpretation, socioeconomic sorting, language measures and population coverage. Three policy priorities (joint access/learning monitoring, direct language/implementation evaluation, transparent financing governance) are proposals, not causal remedies. No new data or references; 64 cited keys and cross-reference labels resolve statically. No compilation or gate clearance. Original protocol and results preserved. Next limitations and conclusion, provisional abstract, revision and validation.
 
+## 2026-12-03 — Manuscript drafting pass VII: complete working text
+- Added Section 9 (579 approximate words), provisional abstract (224 words), keywords and seven-stage revision/validation plan. All nine sections drafted, 10385 cumulative approximate body words including LaTeX/table material. Reopened original protocol, Sections 1–8 and validation records. 69 bibliography entries, 64 cited keys and all cross-reference labels resolve statically. No new regressions, references, compilation or gate clearance. Original protocol, previous output files and main branch preserved. Next initial LaTeX build, source audit and targeted final validation; no public release.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
