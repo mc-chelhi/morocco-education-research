@@ -80,5 +80,10 @@
 - Created `analysis/notebooks/12_independent_pisa_validation.ipynb`: 12 file hash/size checks, six raw ZIP CRC checks, optional separately downloaded OECD archive comparisons, fresh Parquet shape/ID/join and weight/PV checks, nine national mean and candidate SE estimates, raw language code frequencies and targeted metadata extraction. Unique timestamped aggregate-only output directory. 2018 science official rounded SE 3.0 independently located; other SE references deliberately blank pending source tables.
 - Verified committed notebook JSON and empty outputs. Three analytic unit tests of the estimator function passed on synthetic arrays in local Python (not the full Colab notebook). Full execution on private PISA data pending; no new empirical results claimed. Candidate Fay=.5 remains subject to cycle-specific validation; no cross-cycle significance tests or raw-to-processed regeneration. Await aggregate audit files from Colab before interpreting. Protocol, bibliography, prior results and main unchanged.
 
+## 2026-12-03 — Historical primary-source investigation 01
+- Notebook 12 output directory absent on Drive; local Parquet dependency remains unavailable. Continued parallel historical work without claiming empirical validation.
+- Located Moroccan BO 2451 ratifying 1957 convention and protocols, UNTS 857 no.12292 authentic 1972 convention and remuneration protocol, and French bill 300 (2007) explanation of 1984 succession. Targeted extracted text; screenshots failed. Reopened DOC002 arts.27 and relevant protocols. Added DOC032–DOC034, EV054–EV063, 13 evidence records. Distinguish May initialling and October signature, public-school staff and treaty institutions, legal succession and actual implementation. Original 1984 text and actual financial/property records pending.
+- Contemporary synthesis v0.1 remains dated snapshot; protocol, bibliography, prior results and main unchanged. Next: bounded colonial primary-source acquisition and 1984 original, or Notebook 12 outputs if available.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
