@@ -22,3 +22,6 @@ event_id,date,event,actor,category,source_id,verification_status,notes
 "EV021","2011-07-01","Constitution adopted by referendum","Moroccan electorate","constitutional referendum","DOC008","dahir text","Separate from promulgation"
 "EV022","2011-07-29","Constitution promulgated by Dahir 1-11-91","Kingdom of Morocco","promulgation","DOC008","official translation and Arabic reproduction","Amazigh official recognition and educational rights"
 "EV023","2011-07-30","Constitution published in BO 5964 bis","Kingdom of Morocco","publication","DOC008","official translation metadata","Arabic reproduction DOC009 references same publication"
+"EV024","2008","National PNEA assessment conducted","INE and Centre National des Examens","assessment","DOC010","reported by evaluation pp.108,175","Original report and design pending"
+"EV025","2009","Emergency Programme revises Charter retention target dates","Moroccan education authorities","policy revision","DOC010","reported by evaluation p.85","Targets not observed outcomes"
+"EV026","2014-12","Charter implementation evaluation dated in existing bibliography","INE / CSEFRS","evaluation","DOC010","local PDF examined; date from bibliography","PDF metadata creation April 2015; verify exact publication chronology"
