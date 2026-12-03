@@ -35,4 +35,6 @@ event_id,date,event,actor,category,source_id,verification_status,notes
 "EV034","2023-03-20","Second referral of linguistic-engineering draft","Government / CSEFRS","advisory referral","DOC016","BO p.7674","Distinct from guidance decree referral"
 "EV035","2024-11-11","2023 Council annual report published","CSEFRS","report publication","DOC016","BO 7351","Historical unissued status of draft recorded"
 "EV036","2026-02-11","School education Law 59.21 promulgated","Kingdom of Morocco","promulgation","DOC017","official BO metadata","Separate from decree"
-"EV037","2026-02-23","Law 59.21 published","Kingdom of Morocco","publication","DOC017","BO 7485; p.1345 visually checked","Effective date/transitional provisions pending; post-PISA 2025"
+"EV037","2026-02-23","Law 59.21 published","Kingdom of Morocco","publication","DOC017","BO 7485; p.1345 visually checked","Art.113 entry on publication; provisions requiring implementing texts deferred; post-PISA 2025"
+"EV038","2026-02-11","Higher education and scientific research Law 59.24 promulgated","Kingdom of Morocco","promulgation","DOC018","official Justice reproduction","Post-PISA 2025"
+"EV039","2026-02-23","Law 59.24 published and enters into force subject to arts.112–113","Kingdom of Morocco","publication / entry into force","DOC018","official reproduction arts.111–113","Law 01.00 repealed; former regulations transitional"
