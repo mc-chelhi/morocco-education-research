@@ -134,5 +134,9 @@
 - Read private aggregate outputs for both timestamped runs. 12/12 hashes, 3/3 structural passes, 9/9 means and weight sums; 2025 raw student compression unsupported by Python, 5/6 full CRC tests. 2018 all three mean SEs agree at published precision. Notebook13 72 estimates, 19/24 comparison rows within rounding; all nine Level2; 2018 math and 2025 science quartile and 2025 R² discrepancies preserved. No official fresh archive identity, 2025 exact threshold, complete variance or linking validation.
 - Actual frequency audit resolves Zhang's 143-count arithmetic with 143 system-missing ST022Q01TA, not verified author code. Separate questionnaire/cognitive language. Added Notebook14 for common-sample ESCS grade/school sensitivity and optional 7-Zip archive metadata recovery; not run here. No new regressions or protocol edits. Prior snapshots and main preserved.
 
+## 2026-12-03 — Notebook 14 run reviewed; H2 sensitivity notebook
+- Read all five aggregate output files (180 rows, no errors). A and A-common identical. Original-scale science gradients A 11.965/11.527/17.906; D grade+school FE .768/3.217/7.150. 2018 conditional interval includes zero; other cycles candidate positive. 2018 D close to Bijou .785 but not exact replication. No causal attenuation interpretation, no cross-cycle significance; exact variance remains pending.
+- Added Notebook15: conservative Arabic cognitive+questionnaire restricted code2−code1 comparison, common sample, ESCS/grade/gender/school adjustment, raw crosswalk with small-cell suppression. OECD 2018/22 definitions checked, 2025 exact national mapping unresolved. No new microdata execution, protocol or bibliography changes; optional 2025 archive check not observed. Next run Notebook15 and inspect diagnostics; verify national coding and remaining G03/G04.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
