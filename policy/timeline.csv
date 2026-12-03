@@ -26,3 +26,7 @@ event_id,date,event,actor,category,source_id,verification_status,notes
 "EV025","2009","Emergency Programme revises Charter retention target dates","Moroccan education authorities","policy revision","DOC010","reported by evaluation p.85","Targets not observed outcomes"
 "EV026","2014-12","Charter implementation evaluation dated in existing bibliography","INE / CSEFRS","evaluation","DOC010","local PDF examined; date from bibliography","PDF metadata creation April 2015; verify exact publication chronology"
 "EV027","2015","Strategic Vision 2015–2030 published","CSEFRS","strategic policy","DOC011","local French PDF inspected","Year per document and bibliography; precise publication date not verified"
+"EV028","2019-08-09","Framework Law 51.17 promulgated by Dahir 1-19-113","Kingdom of Morocco","promulgation","DOC012","gazette metadata and translation","Distinct from publication"
+"EV029","2019-08-19","Framework Law 51.17 published in Arabic BO 6805","Kingdom of Morocco","publication / framework entry into force","DOC012","original gazette and Art.59","Subject to transitional provisions; Art.58 implementation deadlines"
+"EV030","2020-12-17","Official French translation published in BO 6944","Kingdom of Morocco","translation publication","DOC013","official translation inspected","Not adoption date"
+"EV031","2023-06","Council opinion on draft language-engineering decree","CSEFRS","advisory opinion","DOC015","official indexed summary","Full opinion and final regulation pending"
