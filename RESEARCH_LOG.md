@@ -64,5 +64,9 @@
 - Targeted official Roadmap review (p.7 screenshot verified; pp.13/15 failed), ministry programme page and dated World Bank feature. INE evaluation and methodology indexed excerpts only, full PDFs inaccessible; Ibrahim et al. working paper abstract only. Added DOC019–DOC024, EV040–EV046, 14 evidence records and 45 quantitative observations. Distinguish targets, conformity, coverage and reported learning estimates; no PISA linkage or final target evaluation.
 - Next: March 2024 AFD Roadmap financing, then primary-source synthesis and empirical validation. Protocol, bibliography and main unchanged.
 
+## 2026-12-03 — Primary-source investigation 10
+- Verified credit conclusion 15 Dec 2023, decree approval 1 Feb 2024, French gazette publication 15 Feb 2024 and ceremonial March 18 event. Registered DOC025–DOC031, EV047–EV053, 13 evidence records and 13 finance/indicator observations. AFD targets and disbursement matrix description, 2024 budget commitment, bilateral declaration summaries and June 2026 implementation notice coded.
+- Contract annex, actual matrix, tranche data, original declaration and underlying collège study unavailable. Screenshots failed; official extracted decree/budget text and indexed MEF/AFD descriptions used. Preserve differing four/five-year durations. No causal claim, new empirical models or protocol/bibliography/main changes. Next: primary-source synthesis and evidence audit, historical acquisition priorities and PISA provenance/variance verification before manuscript drafting.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
