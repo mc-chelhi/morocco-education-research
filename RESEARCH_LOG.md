@@ -68,5 +68,9 @@
 - Verified credit conclusion 15 Dec 2023, decree approval 1 Feb 2024, French gazette publication 15 Feb 2024 and ceremonial March 18 event. Registered DOC025–DOC031, EV047–EV053, 13 evidence records and 13 finance/indicator observations. AFD targets and disbursement matrix description, 2024 budget commitment, bilateral declaration summaries and June 2026 implementation notice coded.
 - Contract annex, actual matrix, tranche data, original declaration and underlying collège study unavailable. Screenshots failed; official extracted decree/budget text and indexed MEF/AFD descriptions used. Preserve differing four/five-year durations. No causal claim, new empirical models or protocol/bibliography/main changes. Next: primary-source synthesis and evidence audit, historical acquisition priorities and PISA provenance/variance verification before manuscript drafting.
 
+## 2026-12-03 — Contemporary documentary synthesis v0.1
+- Consolidated ten saved documentary notes, 31 document/edition rows, 150 existing structured records plus four narrative-derived companion BIOF rows, 202 quantitative/target records, and 53 chronologically sorted timeline entries. Added nine mechanisms, 17 audit discrepancies, nine acquisition priorities. Unique IDs and registered references checked; overlap flagged; original underlying sources not independently revalidated.
+- Prioritize independent OECD PISA release/provenance verification before manuscript claims; 2025 remains provisional. Historical 1957/1972 and colonial originals pending. No new empirical model or protocol/bibliography/main changes; original source notes, inventory and timeline preserved. Synthesis in `policy/synthesis/`.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
