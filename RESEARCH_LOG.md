@@ -160,5 +160,8 @@
 ## 2026-12-03 — Manuscript drafting pass III: diplomacy and public policy
 - Added Section 5 (approx. 1323 words including financing table) from previously reviewed BIOF, ASTRE and Education 2026 evidence. Table T02 separates original/amended allocations, EUR134.7m combined commitment and reported EUR1m discrepancy; no audited disbursement or specific language-linked tranche condition inferred. Added 8 bibliography entries (64 total); 58 cited keys resolve statically. Added 12 traceable diplomatic claim groups and corrected five historical map labels against original claim register. No new source retrieval, statistics or compilation. Original protocol, literature bibliography and main branch unchanged. Next data and methods draft.
 
+## 2026-12-03 — Manuscript drafting pass IV: data and statistical methods
+- Added Section 6 with T03 sample table, PV/BRR-Fay equations, H1/H2/H3 specifications, school-grade exploratory contrasts, relative rank and response reweighting. Reopened executed-code specifications and validation records; 14 traceability groups. Explicit candidate variance and outstanding coding/benchmark/sector checks. 5 documentation entries (69 total), 64 cited keys resolve statically. No new model execution, source retrieval or TeX compilation; original protocol, prior results and main branch unchanged. Next Section 7 provisional results.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

@@ -1,0 +1,78 @@
+\section{Data and Statistical Methods}
+\label{sec:methods}
+\subsection{Survey population and data preparation}
+The quantitative analysis uses the Moroccan student and school public-use files from PISA 2018, 2022 and 2025 \parencite{oecd_database_2018,oecd_database_2022,oecd_database_2025}. PISA samples eligible enrolled adolescents, ordinarily aged 15 and attending grade seven or above, rather than all adolescents in the country. Students are nested within sampled schools. The cycles are repeated cross-sections, not a panel of students or institutions. Table~\ref{tab:pisa_sample} distinguishes the unweighted achieved sample, its weighted represented population and the proportion of the national age cohort represented by the survey.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Moroccan PISA samples, represented populations and socioeconomic-data availability}
+\label{tab:pisa_sample}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Indicator & 2018 & 2022 & 2025 \\
+\midrule
+Assessed students & 6,814 & 6,867 & 6,978 \\
+Sampled schools in student file & 179 & 178 & 179 \\
+Weighted represented population & 386,408 & 454,986 & 535,789 \\
+Age-cohort coverage (\%) & 64.3 & $\sim$76 & $\sim$87 \\
+Finite original ESCS records & 6,731 & 6,836 & 6,360 \\
+Weighted ESCS missing share (\%) & 1.29 & 0.44 & 7.84 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}
+\footnotesize Sources: author calculations from processed public-use files (Notebooks 12--14); OECD Annex A2, Table I.A2.1 for 2018 and country notes for 2022 and 2025 \parencite{oecd_sampling_2018,oecd_morocco_2022_2023,oecd_morocco_2025_2026}. Weighted totals rounded to persons; school counts are cycle-specific. Age-cohort coverage is not the participation rate or complete-case coverage. ESCS availability reflects the implemented finite-value screen; residual user-defined missing codes require a final audit.
+\end{minipage}
+\end{table}
+
+Country-specific files were constructed and joined using student and school identifiers. Structural checks found no duplicate student identifiers or unmatched school records within the three processed samples. Twelve raw-archive and processed-file SHA-256 hashes matched the recorded local manifests, and five of six raw archives passed full decompression integrity checks. The remaining 2025 student archive uses a compression method unsupported by the Python ZIP reader used in the audit. A matching local hash does not authenticate a file against the current OECD release, and the complete raw-to-processed pipeline has not been independently regenerated. These provenance requirements remain open.
+
+The national 2018 report describes 7,218 selected students in 180 schools, whereas the OECD response-rate table records 7,011 sampled and 6,814 assessed students, with 179 responding schools after replacement \parencite[p.~6]{ine_pisa_2018_report_2022}\parencite[Table I.A2.6]{oecd_sampling_2018}. The international achieved sample is used here. These totals do not permit a complete individual-level reconstruction of the difference between the national and international sampling records.
+
+\subsection{Outcomes and explanatory variables}
+Scientific literacy is the primary outcome; mathematics and reading are secondary. Each domain has ten plausible values, representing draws from the conditional proficiency distribution rather than ten independent test scores. National means and Level~2 attainment are calculated separately for each plausible value using the final student weights. The historical proficiency cutoffs used in the benchmark notebook are 409.54 (science), 420.07 (mathematics) and 407.47 (reading). Their exact applicability to 2025, particularly the revised assessment framework, remains subject to verification. Agreement with rounded published percentages alone cannot establish the exact threshold convention.
+
+Socioeconomic background is measured by the index of economic, social and cultural status (ESCS). The national gradient is estimated using the original index within each cycle. Additional specifications express the coefficient per weighted within-cycle standard deviation, with its full-sample complete-case value held fixed across the corresponding models and replicates. Neither transformation establishes a common absolute socioeconomic metric over time. For 2018--2022, a separate analysis uses the OECD's historical ESCS recomputation to the 2022 reference scale. The historical merge matches all 6,814 student records, with 83 missing rescaled ESCS values. A comparable absolute scale for 2025 has not been established. Relative weighted ESCS midranks, recalculated for each replicate with tied values assigned their common midrank, supply a descriptive alternative across all three cycles.
+
+Language constructs are kept separate: usual home language (\texttt{LANGN}), reported home--test language correspondence (\texttt{ST022Q01TA}), cognitive assessment language (\texttt{LANGTEST\_COG}) and questionnaire language (\texttt{LANGTEST\_QQQ}). These are not measures of actual instructional exposure or linguistic competence. Cognitive assessment is recorded as Arabic in the 2018 Moroccan file and as Arabic or French in 2022 and 2025. The questionnaires are predominantly in Arabic in all three cycles. Released binary home--test labels distinguish code~1 (language of test) from code~2 (other language); the 2022 crosswalk supports correspondence to cognitive assessment in observed Arabic and French categories. The national wording, changing detailed home-language mappings and an anomalous 2025 released label require further verification. The analysis therefore avoids attributing the aggregate code contrast to particular home languages.
+
+Grade is recorded using \texttt{ST001D01T} (observed grades 7--11), and the recorded binary gender variable is included in the extended home-language model. School membership is identified within each cycle. Although school-sector and community-size variables have been examined in the metadata, the proposed harmonised sector/location models have not yet been executed and are not reported as completed analyses.
+
+\subsection{Weighted estimation and survey uncertainty}
+The principal models use weighted least squares with the final student weight \texttt{W\_FSTUWT}; the 80 supplied replicate weights are used for sampling variance. Let $\hat\theta_{m,0}$ denote an estimate using plausible value $m$ and the final weight, and $\hat\theta_{m,r}$ its counterpart using replicate $r$. The procedure used in the notebooks is
+\begin{align}
+\bar\theta &= \frac{1}{M}\sum_{m=1}^{M}\hat\theta_{m,0},\\
+V_m &= \frac{1}{R(1-f)^2}\sum_{r=1}^{R}
+       (\hat\theta_{m,r}-\hat\theta_{m,0})^2,\\
+V(\bar\theta) &= \frac{1}{M}\sum_{m=1}^{M}V_m
+ +\left(1+\frac{1}{M}\right)
+ \frac{\sum_{m=1}^{M}(\hat\theta_{m,0}-\bar\theta)^2}{M-1}.
+\end{align}
+Here $M=10$, $R=80$ and the implemented Fay factor is $f=0.5$, giving a replicate coefficient of $1/20$. The 2022 technical report explicitly supports this sampling and plausible-value pooling procedure \parencite[pp.~198,226, eqs.~10.9,11.11--12]{oecd_technical_2022_2024}. The 2018 national technical guide corroborates the weight and plausible-value design \parencite[sec.~10.1]{nces_pisa2018_technical}. The final 2025 technical report is scheduled for 2027, and its exact estimand-specific conventions are not fully verified here \parencite{oecd_database_2025}. Reported normal-approximation intervals, $\bar\theta\pm1.96\sqrt{V(\bar\theta)}$, are consequently candidate intervals pending complete validation. All plausible values are estimated separately; no student-level mean of plausible values is substituted for proficiency.
+
+For socioeconomic quartiles, the benchmark procedure defines cutpoints using the weighted empirical distribution among records with finite ESCS, retaining tied values together. The bottom group includes observations at or below the first quartile and the top group observations above the third. Top-minus-bottom differences are estimated jointly; fixed full-sample cutpoints and replicate-specific cutpoints are compared as variance sensitivities. The exact OECD quartile conventions remain unresolved.
+
+\subsection{Specifications and interpretation}
+For H1, the national science model for each cycle is
+\begin{equation}
+Y_{ism}=\alpha_m+\beta_m X_{is}+\varepsilon_{ism},
+\end{equation}
+where $X$ is ESCS, $i$ indexes students, $s$ schools and $m$ plausible values. The post-exploration sensitivity sequence compares this model on the common analytical sample with grade indicators, school fixed effects, and both sets of adjustments. Grade ten is the reference category. School fixed effects are implemented by weighted within-school demeaning for each replicate. Coefficient changes are estimated using paired differences of the corresponding plausible-value and replicate estimates, preserving their covariance. These changes do not identify mediation or causal school effects.
+
+For H2, the extended analysis restricts the sample to Arabic cognitive assessment and Arabic questionnaire records with a valid binary reported home-language response. Let $H=1$ denote code~2 and $H=0$ code~1. The fully adjusted specification is
+\begin{equation}
+Y_{ism}=\alpha_{sm}+\delta_m H_{is}+
+\beta_m X_{is}+\boldsymbol{\gamma}_m^\top G_{is}
++\eta_m D_{is}+\varepsilon_{ism},
+\end{equation}
+where $G$ contains grade indicators and $D$ the recorded gender indicator. The contrast $\delta$ compares reported categories, not particular languages. Unadjusted, common-sample, ESCS/grade-adjusted and gender-adjusted models precede this fixed-effects specification. The implemented support rule requires at least 30 students per response category and at least ten mixed-category schools for fixed-effects estimation. The 2025 French-assessed group has no observed valid code~1 category, so a corresponding within-group match contrast is not estimated. These restrictions and support criteria were introduced after initial exploration, not preregistered.
+
+For H3, the 2018 and 2022 reference-scale comparison considers three changes: the unadjusted gradient, the grade-and-school-adjusted gradient, and the difference between the latter and the grade-adjusted gradient. Under the conditional assumption of independent cycle estimates, the variance of a cross-cycle difference is the sum of the two within-cycle variances. Two-sided normal-approximation tests use Holm adjustment over these three comparisons; the family was specified before Notebook~16 was executed, but after initial exploration. The calculations do not fully account for scale-linking and recalibration uncertainty. Relative-rank estimates remain descriptive across all cycles, and no formal 2025 comparison is undertaken. Measured school-context interactions are not yet finalised.
+
+\subsection{Exploratory analyses, missingness and reproducibility}
+The exploratory French--Arabic assessment-language specifications for 2022 and 2025 include ESCS centred and scaled within each cycle, its interaction with assessment language, and grade indicators. Additional models compare students within school--grade cells containing both assessment languages, with support thresholds of one and three observations per language examined separately. Cell restrictions change the target population; the language contrast is evaluated at the ESCS reference point and cannot be interpreted as a policy or classroom-medium effect.
+
+The 2025 response-reweighting sensitivity recalibrates weights of records with finite ESCS to the full sample within cells defined by assessment language, grade and plausible-value-specific science quintiles, collapsing the quintiles within sparse language--grade groups. The implemented sensitivity holds these cell definitions and ESCS standardisation fixed while recalculating response-weight multipliers for every replicate. It is a conditional check of selection on observed variables, not recovery of unobserved socioeconomic information. Declared user-missing ranges, nonlinear socioeconomic specifications and harmonised sector/location models require a final targeted review.
+
+The workflow retains versioned notebooks, source manifests, dated aggregate outputs, validation records and synthetic estimator tests. The original protocol remains unchanged; later specifications are labelled as sensitivity or exploratory analyses. National means and proficiency attainment have been benchmarked against published values, while remaining discrepancies, exact variance conventions and language mappings are retained in the validation register. The present results are working estimates rather than a fully certified statistical release.

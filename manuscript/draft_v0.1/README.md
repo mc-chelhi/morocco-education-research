@@ -4,3 +4,5 @@ Draft sections 1–3: introduction, literature/framework and research design. Ma
 Pass II: Section 4 historical background now drafted (1914 approximate words; 4350 across sections 1–4). Historical citation map accompanies this pass. Next draft Section 5 on BIOF, ASTRE and Education 2026 financing. No new empirical work or TeX compilation.
 
 Pass III: Section 5 drafted (approx. 1323 words including table source/labels, 5673 cumulative across sections 1–5). Includes Table T02 and diplomacy citation map. Next Section 6: data and statistical methods using executed notebooks and current validation register. No compilation or new empirical work.
+
+Pass IV: Section 6 drafted (approx. 1563 whitespace-counted words including mathematical/table material; 7236 cumulative). Sample table T03 and METHODS_TRACEABILITY_v0.1.csv added. Next Section 7 provisional results, using existing executed aggregates and validation boundaries. No compilation or new regression.
