@@ -29,3 +29,6 @@ Reopened documentary proposition assessment, nine historical mechanism records, 
 
 ## Pass VII — Complete working draft (3 December 2026)
 Added Section 9, provisional abstract, keywords and revision plan. Reopened Sections 1–8, original protocol, documentary proposition assessment and current empirical/measurement gate records. 69 bibliography entries, 64 distinct cited keys and all cross-reference labels resolve statically. No new data or sources, no empirical rerun, no compilation, no gate clearance. Full text now drafted; pending source audit, targeted robustness, reproducible figures, editorial revision and independent review.
+
+## First compilation
+XeLaTeX/Biber succeeded after font and line-breaking fixes. No unresolved citation or reference warnings in final log, no Biber warnings; this verifies typesetting and citation resolution, not bibliographic accuracy. See BUILD_AUDIT_v0.1.md.

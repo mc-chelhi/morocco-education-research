@@ -12,3 +12,5 @@ Pass V: Section 7 drafted (approx. 1650 whitespace-counted words including LaTeX
 Pass VI: Section 8 drafted (approx. 920 words; 9806 cumulative whitespace count). Includes DISCUSSION_TRACEABILITY_v0.1.csv, explicit interpretation boundaries and conditional policy-evaluation priorities. Next Section 9, provisional abstract and full-draft revision plan. No new regression or compilation.
 
 Pass VII: All nine sections drafted; provisional abstract and keywords added. Approximate body whitespace count 10385 (including table and equation material), abstract 224 words. See REVISION_AND_VALIDATION_PLAN_v0.1.md for the next sequence. Complete working text does not mean final validation or publication readiness. LaTeX build not yet performed.
+
+First complete build (R01): XeLaTeX/Biber via latexmk, 28 pages. Preamble font fallback, xurl and emergency stretch added; manuscript body unchanged. See BUILD_AUDIT_v0.1.md for build commands, warnings, checksum and remaining gates.

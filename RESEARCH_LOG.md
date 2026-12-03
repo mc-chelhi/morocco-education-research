@@ -172,5 +172,8 @@
 ## 2026-12-03 — Manuscript drafting pass VII: complete working text
 - Added Section 9 (579 approximate words), provisional abstract (224 words), keywords and seven-stage revision/validation plan. All nine sections drafted, 10385 cumulative approximate body words including LaTeX/table material. Reopened original protocol, Sections 1–8 and validation records. 69 bibliography entries, 64 cited keys and all cross-reference labels resolve statically. No new regressions, references, compilation or gate clearance. Original protocol, previous output files and main branch preserved. Next initial LaTeX build, source audit and targeted final validation; no public release.
 
+## 2026-12-03 — First complete manuscript PDF (R01)
+- Retrieved and hash-verified eleven pinned sources; direct network access unavailable, project Drive source snapshot used for transport. Built XeLaTeX/Biber PDF, 28 pages; font fallback, xurl and emergency stretch resolve initial error/overfull boxes. One minor underfull box; no unresolved citations or Biber warnings. Rendered and inspected layout. Recorded build and PDF checksum. No substantive text, data, empirical, or protocol changes; PDF delivered in chat only. Next R02 source/citation audit; remaining validation and review required.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

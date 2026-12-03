@@ -1,11 +1,13 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=28mm]{geometry}
 \usepackage{fontspec}
-\setmainfont{Latin Modern Roman}
+\IfFontExistsTF{Latin Modern Roman}{\setmainfont{Latin Modern Roman}}{\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]}
 \usepackage{microtype,amsmath,booktabs,graphicx}
 \usepackage[backend=biber,style=authoryear,sorting=nyt,maxcitenames=2]{biblatex}
 \addbibresource{references.bib}
+\usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
 \title{The Political Economy of Education in Morocco\\[4pt]\large Language Policy, Socioeconomic Inequality, and Educational Outcomes: A Historical-Institutional Analysis and Evidence from PISA 2018--2025}
 \author{Simo Chelhi}
 \date{Working manuscript v0.1 --- 3 December 2026}
