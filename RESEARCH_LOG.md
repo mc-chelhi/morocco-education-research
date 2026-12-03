@@ -19,5 +19,11 @@
 - All post-inspection analyses are exploratory; cycle-specific variance guidance, official benchmark source checks, language-administration documentation, and final reproducibility checks remain pending.
 - Next: construct a primary-source corpus and literature review for the institutional and diplomatic component, following the original protocol. Do not infer policy causation from assessment-language associations.
 
+## 2026-12-03 — Cross-literature consolidation
+- Completed six accessible foundational reviews (Segalla, Aron, Castagnos, Abou Haidar, Zakhir & O'Brien, Chakrani et al.); Taif full text pending.
+- Consolidated 154 evidence records with their original qualifications, nine candidate mechanism rows, and research-question readiness into `literature/synthesis/`.
+- Provisional contribution is corpus-specific; further novelty search, source triangulation and PISA validation required. H2 direction remains unspecified in v0.1; exploratory models remain exploratory.
+- Prior reading note identifies 2014 BIOF agreement and 2013–14 pilot; next phase is systematic primary-source coding. No new causal claims, statistical estimates or policy verification in this consolidation. Original protocol, bibliography, and main unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
