@@ -147,5 +147,9 @@
 - Visually verified OECD 2022 Technical Report revised May 2025 pp198 and226 formulas 10.9,11.11–12; implementation agrees. Other cycles and exact estimand SEs pending. 2025 database page lacks located rescaled text, not proof no resource exists.
 - Added integrated empirical synthesis and gate status matrix, preserving earlier outputs/protocol and noting H1 descriptive support, H2 restricted, H3 inconclusive. No new regressions or notebook; next targeted coding/validation and manuscript drafting, not indefinite model expansion.
 
+## 2026-12-03 — Targeted measurement verification
+- Reopened saved 2025 SPSS metadata and original 2022 SAS formats. Verified 2022 Darija/Amazigh/Hassani/other codes 897–900 and 2025 released Arabic/Moroccan Arabic/Tamazight/other labels; 687 labelled Judeo-Yemeni Arabic, national semantics unresolved. ST022Q01TA binary labels verified for both; 2018 catalog not decoded. Verified 2022 school sector/location format and 2025 school metadata/master questionnaire; actual support and 2018 exact recodes pending. No rare counts copied.
+- 2018 NCES guide corroborates 80 Fay .5 and ten PVs; 2025 official science threshold rounded410, exact cutoff/variance pending. PDF screenshots and official national questionnaire/codebook/recoding archive retrieval failed. Registered M01–16, official acquisition links and bounded final robustness decisions. No new regression, protocol change or final release; next acquire national questionnaires and prepare manuscript with remaining targeted validation.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
