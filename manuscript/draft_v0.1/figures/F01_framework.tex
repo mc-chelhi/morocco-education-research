@@ -1,0 +1,16 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\small, boxnode/.style={draw=black!65,rounded corners=2pt,align=center,text width=5.3cm,minimum height=1.05cm,inner sep=5pt}, arrow/.style={-{Stealth[length=2mm]},thick}]
+\node[boxnode,fill=blue!5] (hist) at (-3.1,2.7) {\textbf{Documentary inquiry}\\Institutional arrangements, domestic choices, cooperation};
+\node[boxnode,fill=teal!5] (survey) at (3.1,2.7) {\textbf{Survey inquiry}\\Socioeconomic background, language measures, achievement};
+\node[boxnode] (h) at (-3.1,0.9) {P1 and P2\\Legal provisions, finance and reported implementation};
+\node[boxnode] (s) at (3.1,0.9) {H1--H3\\Within-cycle associations and bounded comparisons};
+\draw[arrow] (hist)--(h);
+\draw[arrow] (survey)--(s);
+\node[draw=black!65,dashed,rounded corners=2pt,align=center,text width=10.9cm,inner sep=6pt] (bridge) at (0,-1.0) {\textbf{Interpretative integration}\\Possible mechanisms: access to linguistic competencies, scientific preparation and educational pathways.\\No identified historical-to-achievement causal effect.};
+\draw[dashed,thick] (h.south) -- ([xshift=-2cm]bridge.north);
+\draw[dashed,thick] (s.south) -- ([xshift=2cm]bridge.north);
+\end{tikzpicture}
+\caption{Integrated analytical framework (F01). Solid arrows indicate steps within each inquiry; dashed lines denote interpretative integration, not an identified causal mechanism.}
+\label{fig:framework}
+\end{figure}

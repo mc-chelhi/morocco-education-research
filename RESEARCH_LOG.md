@@ -199,5 +199,8 @@
 ## 2026-12-03 — R04 Notebook18 review
 - Reviewed six output files, 234 unique estimates, zero errors, all four Holm families complete. Recomputed stored variance/CI and Holm arithmetic; retained aggregate estimates only. Science curvature 3/3 and private2025 1/9 context contrasts reject; conditional interpretation and sparse support retained. Updated methods/results/discussion/limits and gates, no independent rerun or rebuild. Next R05 figures and table reconciliation.
 
+## 2026-12-03 — R05 display sources and reconciliation
+- Reopened saved NB12–16 and NB09–10 aggregate outputs; 142 T03–T08 values checked at printed precision, zero discrepancies. First combined commit exceeded tool-call limit; detailed comparison array not persisted. T01 source-type classification and F01–F04 native vector sources integrated with data/traceability. First figure-inclusive build and T02/supplements review pending. No new regressions.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

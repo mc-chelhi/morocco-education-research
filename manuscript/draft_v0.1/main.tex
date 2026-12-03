@@ -3,6 +3,9 @@
 \usepackage{fontspec}
 \IfFontExistsTF{Latin Modern Roman}{\setmainfont{Latin Modern Roman}}{\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]}
 \usepackage{microtype,amsmath,booktabs,graphicx}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta}
+\pgfplotsset{compat=1.18}
 \usepackage[backend=biber,style=authoryear,sorting=nyt,maxcitenames=2]{biblatex}
 \addbibresource{references.bib}
 \usepackage{xurl}

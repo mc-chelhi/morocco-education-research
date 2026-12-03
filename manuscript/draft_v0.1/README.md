@@ -30,3 +30,5 @@ R03 pass 1: 2018 master school questionnaire visually verified; Notebook17 prepa
 NB17 reviewed: 3 cycles, zero core errors, six local archive checks passed cumulatively. Marginal context support adequate; joint private/location sparse, 2018 catalogs unresolved. NB18 frozen R04 plan and notebook prepared, not executed. No new statistical estimates.
 
 R04 NB18 executed and reviewed (234 rows, zero errors, four complete Holm families). Updated Sections6–9 and aggregate traceability. Remaining validation gates not cleared; next R05 figures/table reconciliation. No PDF rebuild.
+
+R05: T01 and F01–F04 sources integrated; 142 T03–T08 numeric values checked at printed precision (coverage from prior audit). Native vector plots read full-precision CSV. Figure-inclusive build pending. See FIGURE_TRACEABILITY_v0.1.md.
