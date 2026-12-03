@@ -28,3 +28,5 @@ R02 bounded citation audit complete (65/65 attempted, 62 with some fresh evidenc
 R03 pass 1: 2018 master school questionnaire visually verified; Notebook17 prepared for observed-value/context/support audit, not executed. See measurement_register_v0.4.csv; no new gate clearance or PDF rebuild.
 
 NB17 reviewed: 3 cycles, zero core errors, six local archive checks passed cumulatively. Marginal context support adequate; joint private/location sparse, 2018 catalogs unresolved. NB18 frozen R04 plan and notebook prepared, not executed. No new statistical estimates.
+
+R04 NB18 executed and reviewed (234 rows, zero errors, four complete Holm families). Updated Sections6–9 and aggregate traceability. Remaining validation gates not cleared; next R05 figures/table reconciliation. No PDF rebuild.

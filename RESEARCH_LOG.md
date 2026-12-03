@@ -196,5 +196,8 @@
 ## 2026-12-03 — Notebook17 review and R04 handoff
 - Reviewed all nine NB17 saved outputs, 3 cycles zero core errors, 7z passes (6/6 local archive tests cumulatively). No additional 2025 ESCS sentinel exclusions; 2018 catalogs decode failed and documentation option disabled. Context common n6572/6753/6222; marginal support adequate, joint cells sparse. Frozen post-exploration R04 plan and NB18 additive context/nonlinear/trim/public/city sensitivities; explicit Holm families. Not executed, no new estimates or clearance.
 
+## 2026-12-03 — R04 Notebook18 review
+- Reviewed six output files, 234 unique estimates, zero errors, all four Holm families complete. Recomputed stored variance/CI and Holm arithmetic; retained aggregate estimates only. Science curvature 3/3 and private2025 1/9 context contrasts reject; conditional interpretation and sparse support retained. Updated methods/results/discussion/limits and gates, no independent rerun or rebuild. Next R05 figures and table reconciliation.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
