@@ -89,5 +89,9 @@
 - Located original 1934 CAM French plan and BO 345 (1919) curriculum/exam orders; targeted extracted text inspected, screenshots failed. Added DOC035–DOC039, EV064–EV070 and 14 bounded records, including catalog-only/contents-only leads and contemporary BESM review distinct from original Bilan. No uncertain OCR timetable values or graph-derived counts entered. CAM advocacy numbers not validated enrollment rates. Distinguish national agency, colonial differentiation, exam language and classroom practice.
 - Full 1920 Hardy article, DIP 1931 report and original 1945–50 Bilan pending. Arabic CAM edition and Spanish-zone sources not examined. Next: bounded original acquisition and independence transition; Notebook 12 remains pending unless outputs supplied. Contemporary synthesis unchanged, no protocol/bibliography/data/main changes.
 
+## 2026-12-03 — Historical primary-source investigation 03
+- Reopened DOC039, added DOC040–DOC047 and EV071–EV080, 16 bounded evidence records and 30 quantitative records. Original published 1959 gazette laws, contemporary press/chronicles and 1963 legal reproductions inspected as text; all screenshot attempts failed. 1957 conference report and Benhima original speech inaccessible. Preserved 1967 primary-language chronology conflict and recruitment arithmetic mismatch. Compulsory school law phased by region; no inference of uniform coverage.
+- Extended endpoint to 1967 to distinguish doctrine and reported implementation. Notebook 12 output folder absent on Drive check; no new statistical results. Next: bounded 1970s–1990s Arabization and higher-education transition; 1984 treaty acquisition if accessible, then historical synthesis. Protocol, bibliography, prior synthesis and main unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
