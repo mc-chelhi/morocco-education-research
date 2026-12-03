@@ -43,5 +43,9 @@
 - Targeted review of the 184-page INE Charter evaluation from Zotero; 16 evidence records and 92 quantitative rows, DOC010 and EV024–EV026. Table 24 visually checked; preserve synthetic on-time cohort estimates, distinct inequality metrics and PNEA coverage discrepancy. Report date per bibliography; PDF metadata April 2015. No exhaustive review or external statistical validation claimed.
 - Next: Strategic Vision 2015–2030; acquire original PNEA/IEA evidence and methodological sources. Original protocol, bibliography and main unchanged.
 
+## 2026-12-03 — Primary-source investigation 05
+- Targeted review of French Strategic Vision 2015–2030 from Zotero; DOC011, EV027, 16 evidence records and 12 targets/horizon records. Figures 4–6 visually checked. Source explicitly cites INE diagnosis, defines partial language alternation, and phases French/English modules while retaining Arabic principal medium. Calendar equivalents derived, not statutory deadlines or achieved targets.
+- Reviewed equity, public/private education, pedagogy and financing proposals; no causal or legal violation claims. Publisher URL not reopened, original Arabic edition and actual implementation unverified. Next: Law 51.17 (Arabic and official French edition) and implementing regulations. Protocol, bibliography and main unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
