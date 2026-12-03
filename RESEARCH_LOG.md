@@ -25,5 +25,10 @@
 - Provisional contribution is corpus-specific; further novelty search, source triangulation and PISA validation required. H2 direction remains unspecified in v0.1; exploratory models remain exploratory.
 - Prior reading note identifies 2014 BIOF agreement and 2013–14 pilot; next phase is systematic primary-source coding. No new causal claims, statistical estimates or policy verification in this consolidation. Original protocol, bibliography, and main unchanged.
 
+## 2026-12-03 — Primary-source investigation 01
+- Read full official French text of the 2014 BIOF agreement, coded eight article-level records; checked 2003 convention article 21 and 2016 Senate report section II.A; located 2017 framework and ASTRE annex for next review.
+- Registered DOC001–DOC004 and EV001–EV011; explicitly distinguished commitments, retrospective statements, reported implementation, and acquisition leads. No claim of unilateral imposition or measured learning effects. Moroccan edition, action plans, steering minutes and actual delivery remain unresolved.
+- Next: full 2017 agreement and ASTRE annex analysis. Protocol and bibliography unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
