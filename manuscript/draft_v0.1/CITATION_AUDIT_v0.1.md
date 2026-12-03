@@ -38,3 +38,6 @@ See CITATION_VERIFICATION_REGISTER_v0.2.csv and CITATION_VERIFICATION_PASS_01.md
 
 ## R02 pass 2
 13 targeted entries; 11 accessed at differing depth, two failed; 22 unique entries attempted cumulatively. Official 2026 gazette and ASTRE page images inspected. Updated links and BIOF title; no full citation clearance. See CITATION_VERIFICATION_REGISTER_v0.3.csv and CITATION_VERIFICATION_PASS_02.md.
+
+## R02 pass 3
+Recovered 1972 treaty text, rechecked World Bank reports and technical evidence; 2022 mean SEs match in all three domains. 29/65 cited keys attempted; 28 accessed at differing depth. Added OECD Volume I citation and updated T04 benchmark note. See pass03 and register v0.4; no new build or final clearance.

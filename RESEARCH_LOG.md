@@ -181,5 +181,8 @@
 ## 2026-12-03 — R02 primary-source verification pass 2
 - 13 targeted reference entries, 11 accessed at differing depth, two failed. Cumulative 22/64 attempted, 20 accessed. Visually verified BO7485 provisions and both ASTRE evaluation pages; recovered MEF/AFD and 2025 OECD evidence; CAM/World Bank extracted passages corroborated, screenshots failed. 1919 and 1972 archives inaccessible. Updated selected source links/title in draft bibliography; no regression or rebuild. R02 partial.
 
+## 2026-12-03 — R02 historical/technical verification pass 3
+- Recovered 1972 UN treaty arts24/46; rechecked WB1982/1991 and OECD2022 formula pages. All three published 2022 mean SEs match saved NB12 estimates at reported precision (6/9 cumulative); updated G03 partial status, benchmark CSV and T04 note, added OECD Volume I citation. 29/65 citations attempted, 28 accessed, 1919 unresolved, 36 pending. No new regression or PDF rebuild.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

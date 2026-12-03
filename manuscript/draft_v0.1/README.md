@@ -18,3 +18,5 @@ First complete build (R01): XeLaTeX/Biber via latexmk, 28 pages. Preamble font f
 R02 pass 1: all 64 cited entries inventoried; targeted source verification begun and two decree dates corrected. R02 remains partial. Existing PDF is pre-correction.
 
 R02 pass 2: primary legal/finance/2025 country-note evidence advanced; 22/64 unique references attempted. Prior PDF not rebuilt. See v0.3 register.
+
+R02 pass 3: 29/65 citations attempted, 2022 mean SE benchmark match in all three domains. G03 remains partial; see updated gate and benchmark files. Prior PDF not rebuilt.
