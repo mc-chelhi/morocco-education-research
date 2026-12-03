@@ -102,5 +102,9 @@
 - Added integrated synthesis and proposition assessment, nine mechanisms, revised discrepancy register (25 rows) and acquisition priorities (12 rows). Explicitly distinguished colonial French-zone evidence, domestic agency, partial 1984 treaty bridge, historical chronology conflicts, finance/implementation and PISA association boundaries. Updated prior acquisition/provenance statuses rather than overwriting historical snapshots. No original documents reopened, no new statistical calculations, no full systematic review or causal claims.
 - Next: manuscript architecture and targeted acquisition/novelty work in parallel with Notebook 12 output audit, benchmark Level 2/quartile replication, design/metadata and final analysis. No changes to original protocol, bibliography, prior empirical results or main branch.
 
+## 2026-12-03 — Manuscript architecture and empirical validation gates v0.1
+- Reopened protocol, manuscript skeleton, integrated propositions/mechanisms, preliminary findings and existing audit. Added 9-section 9000-word working architecture, 17 mapped claims (documentary evidence IDs checked), 16 proposed displays/appendices, and nine validation gates. No manuscript results or new estimates. Preserve original LaTeX skeleton and bibliography; word allocation and proposed Holm approach are post-exploration planning, not protocol amendments.
+- Read-only Drive outputs/audit listing returned no validation_12 folder (no pagination or warnings); execution elsewhere cannot be excluded. Notebook 12 output audit still pending; Level 2 and national quartile replication are separate required tasks. Next: obtain/run aggregate Notebook 12 outputs, targeted literature and source acquisitions, draft bounded historical/diplomatic sections. No main branch, raw data or protocol changes.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
