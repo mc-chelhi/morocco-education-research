@@ -30,5 +30,10 @@
 - Registered DOC001–DOC004 and EV001–EV011; explicitly distinguished commitments, retrospective statements, reported implementation, and acquisition leads. No claim of unilateral imposition or measured learning effects. Moroccan edition, action plans, steering minutes and actual delivery remain unresolved.
 - Next: full 2017 agreement and ASTRE annex analysis. Protocol and bibliography unchanged.
 
+## 2026-12-03 — Primary-source investigation 02
+- Read 2017 education framework agreement and full ASTRE annex, AFD project page and two-page Adelante evaluation summary dated 26 May 2023 (both page images inspected). Coded AST01–AST18, 20 finance/indicator observations; updated DOC004 and added DOC005–DOC006, EV012–EV018.
+- Distinguished original EUR 80.5m allocation from amended reported components totaling EUR 81.5m despite unchanged headline; no silent correction. Evaluation reports budget 100%, investment <5%, assistance 99% disbursement and limited sector contribution. Preserve grant non-objection vs loan indicators, domestic financing and implementation counterevidence.
+- Original signed finance contracts, amendment no.2, full matrix/evaluation, Moroccan gazette and actual closure remain pending. No causal effect or policy control claim. Next: 1999 Charter and 2011 Constitution; protocol and bibliography unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
