@@ -217,5 +217,8 @@
 ## 2026-12-03 — NB19 review and household mechanism audit handoff
 - Reviewed all eight NB19 outputs, zero errors; 1/4 conditional rank contrasts rejects Holm (2025–2018 D). Directional coverage sensitivity substantial; top age-cohort quarter threshold relatively stable under lower-score noncoverage assumption. Preserved five aggregate CSVs, updated synthesis and gates; no official trend or identified coverage effect. NB20 Phase A candidate household resource audit prepared; no outcome regressions or PDF rebuild.
 
+## 2026-12-03 — Notebook20 execution review and frozen Phase B
+- Reviewed all six saved NB20 outputs (run 20261203T164012452608Z), 3 cycles, 68 schema/106 availability/114 sentinel rows, zero errors. Verified saved 2018/22/25 student metadata labels; 2025 missing ranges for three component indices and no audited occurrences. Code2 raw observed occupational/home-possession means higher, education means lower; differential HISEI availability particularly 2025 (68.61/76.66%); no validated group inference or elite label. Joint complete-case support pending. Prepared NB21 frozen post-exploration model ladder with NB15 baseline reproduction, common-sample selection, linear/nonlinear ESCS vs component specifications and nine planned science paired contrasts (Holm); all PVs/replicates and secondary descriptive outcomes. Notebook21 not executed or independently tested; source metadata limitations and G06/G08/G09 retained. No raw records or rare category counts exported, protocol and main unchanged. Next run NB21 and review aggregates before integration.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
