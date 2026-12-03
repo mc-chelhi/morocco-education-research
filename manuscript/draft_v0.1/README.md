@@ -32,3 +32,5 @@ NB17 reviewed: 3 cycles, zero core errors, six local archive checks passed cumul
 R04 NB18 executed and reviewed (234 rows, zero errors, four complete Holm families). Updated Sections6–9 and aggregate traceability. Remaining validation gates not cleared; next R05 figures/table reconciliation. No PDF rebuild.
 
 R05: T01 and F01–F04 sources integrated; 142 T03–T08 numeric values checked at printed precision (coverage from prior audit). Native vector plots read full-precision CSV. Figure-inclusive build pending. See FIGURE_TRACEABILITY_v0.1.md.
+
+R05 figure-inclusive PDF compiled, 31 pages; four figures visually reviewed, zero overfull boxes after forest-width correction. T02/supplement and editorial audit outstanding. See R05_BUILD_AUDIT.md.

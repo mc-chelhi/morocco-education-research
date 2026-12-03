@@ -202,5 +202,8 @@
 ## 2026-12-03 — R05 display sources and reconciliation
 - Reopened saved NB12–16 and NB09–10 aggregate outputs; 142 T03–T08 values checked at printed precision, zero discrepancies. First combined commit exceeded tool-call limit; detailed comparison array not persisted. T01 source-type classification and F01–F04 native vector sources integrated with data/traceability. First figure-inclusive build and T02/supplements review pending. No new regressions.
 
+## 2026-12-03 — R05 figure-inclusive manuscript build
+- Verified 18 pinned source hashes; compiled 31-page PDF; visually reviewed four figure layouts and corrected F04 width. Final zero overfull boxes, one minor underfull warning. Saved build audit/checksum; PDF delivered in chat, not committed. Next editorial revision, supplementary and remaining traceability checks, independent specialist review.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
