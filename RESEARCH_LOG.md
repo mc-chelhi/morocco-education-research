@@ -193,5 +193,8 @@
 ## 2026-12-03 — R03 measurement validation pass 1
 - Verified 2018 master school questionnaire pp3–4 visually; five location categories vs later six, governance classification. Added NB17 targeted processed-code/context audit, optional catalog decode, 7-Zip and documentation acquisition. Updated measurement register and gates without clearance. Local dependencies unavailable; notebook not executed. Review saved aggregates before R04. No regressions or rebuild.
 
+## 2026-12-03 — Notebook17 review and R04 handoff
+- Reviewed all nine NB17 saved outputs, 3 cycles zero core errors, 7z passes (6/6 local archive tests cumulatively). No additional 2025 ESCS sentinel exclusions; 2018 catalogs decode failed and documentation option disabled. Context common n6572/6753/6222; marginal support adequate, joint cells sparse. Frozen post-exploration R04 plan and NB18 additive context/nonlinear/trim/public/city sensitivities; explicit Holm families. Not executed, no new estimates or clearance.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
