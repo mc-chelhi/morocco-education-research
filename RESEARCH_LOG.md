@@ -47,5 +47,9 @@
 - Targeted review of French Strategic Vision 2015–2030 from Zotero; DOC011, EV027, 16 evidence records and 12 targets/horizon records. Figures 4–6 visually checked. Source explicitly cites INE diagnosis, defines partial language alternation, and phases French/English modules while retaining Arabic principal medium. Calendar equivalents derived, not statutory deadlines or achieved targets.
 - Reviewed equity, public/private education, pedagogy and financing proposals; no causal or legal violation claims. Publisher URL not reopened, original Arabic edition and actual implementation unverified. Next: Law 51.17 (Arabic and official French edition) and implementing regulations. Protocol, bibliography and main unchanged.
 
+## 2026-12-03 — Primary-source investigation 06
+- Extracted both Law 51.17 editions from Zotero, visually read key Arabic gazette pages and checked official French text. Added DOC012–DOC015, EV028–EV031, 16 evidence records and 8 statutory-target rows. Distinguish whole-subject/module authorization, Arabic principal medium, multilingual staff, free public education, and Articles 31/58/59 timing. No assertion of an exact implementation deadline or legal violation.
+- Located Council opinions on draft language-engineering decree; full PDFs and final regulatory status pending; indexed summaries are not enacted text. Next: examine opinions and implementing regulations, then Roadmap. Protocol, bibliography and main unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
