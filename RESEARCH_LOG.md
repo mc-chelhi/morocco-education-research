@@ -56,5 +56,9 @@
 - Registered DOC016–DOC017, updated DOC014–DOC015, EV032–EV037 and 11 bounded evidence records. Verified 2026 Law 59.21 articles 74–75 on original gazette page; no causal link to earlier PISA. Law 59.24 located in same BO; substantive review pending.
 - Next: targeted 2026 legislation analysis, then Roadmap and 2024 funding. Original protocol, bibliography and main unchanged.
 
+## 2026-12-03 — Primary-source investigation 08
+- Targeted review of official Ministry of Justice and education ministry PDF extracts for laws 59.21/59.24; coded NEW01–NEW20, updated DOC017, added DOC018 and EV038–EV039. Gazette direct reopening and screenshots failed; extracted official text used, no new visual verification claimed.
+- Distinguished language experimentation, sector and treaty-school arrangements, higher education oversight, research structures and separate transitional clocks. Both laws postdate PISA 2025. No confirmed 2.21.448 regulation or actual implementation claimed. Next: Roadmap 2022–2026, then March 2024 AFD financing. Original protocol, bibliography and main unchanged.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
