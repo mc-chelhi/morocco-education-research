@@ -39,3 +39,17 @@ Ministry statistics on BIOF sections and pupils by year and region (2013–14 to
 
 ## Out of scope
 General francophonie, Algeria/Tunisia except as comparison already in Grandguillaume, attitudes studies without policy content, post-2026 developments.
+
+## Update 2026-12-16 (v0.5 literature phase)
+
+Priority order: Grandguillaume 1983 and Errihani 2023 first, then Errihani 2006/2008 and Ennaji 2005; Marley 2004 and Chakrani 2013 after.
+
+| Source | Status | Target passages | Function in Paper A |
+|---|---|---|---|
+| Grandguillaume, G. (1983). *Arabisation et politique linguistique au Maghreb*. Maisonneuve et Larose. | Cited in v0.4 for general thesis only; book not read | pp. 33–36, 69–76, 81–84, 135–139, 145–148 (from a table of contents relayed by the second assistant, **not verified**) | 2.1/2.2; 4.3; 6.3 competing explanation (legitimation, elite strategy) |
+| Errihani, M. (2023). *Language, Power, and the Economics of Education in Morocco*. Springer, Language Policy vol. 35, xix+140 pp., ISBN 978-3-031-51593-4. | **Verified to exist** (library record, publisher listing) | Chapters on Arabization and education; education and language reforms; social justice and language; attitudes to official Berber (page ranges 9–26, 47–66, 67–79, 113–129 relayed, **not verified**) | 4.3, 4.5, 6.3 (independent of IRCAM); 2.3 |
+| Errihani (2006), JNAS 11(2):143–154 | Relayed, not verified | whole article | 4.5 early Amazigh implementation |
+| Errihani (2008), JNAS 13(4):411–428 | Relayed, not verified | survey (n=531) design | 4.5 attitudes; don't treat 2008 vs 2018–19 surveys as longitudinal without checking sampling |
+| Ennaji, M. (2005). *Multilingualism, Cultural Identity, and Education in Morocco*. Springer. | Chapter order verified (ch. 5 Berber, ch. 10 Language Use and Attitudes, ch. 11 Language Policy, Literacy, and Education) | ch. 11 and ch. 5 first; page ranges relayed, not verified | 2.2, 2.3, 4.5 |
+
+Deliverable: an evidence matrix per source (argument, evidence, method limits, pages, relation to Paper A), then targeted edits to Sections 2, 4, 6 without lengthening the paper.

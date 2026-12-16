@@ -270,5 +270,10 @@
 - Abstract 227 words. texcount sum ≈8,300 (v0.3 was 7,628; my earlier 6,500 figure was stale). Build: 24 pp, 0 warnings.
 - Open: obtain Grandguillaume/Ennaji/Errihani; verify target-journal word limits; journal choice (reviewer suggests Current Issues in Language Planning).
 
+## 2026-12-16 — Paper A v0.4.1 and literature phase plan
+
+- Second-assistant follow-up on v0.4. Two edits applied: 6.3 distributional statement recast explicitly as a hypothesis; abstract BIOF wording separates linguistic competence from preparation for French-medium teaching (avoided "many without training", which would generalise from Lahlou's one-city study).
+- Literature: Errihani 2023 (Springer, Language Policy vol. 35) verified to exist; Ennaji 2005 chapter order verified; page ranges for Grandguillaume, Errihani 2023 and Ennaji are relayed and unverified. LITERATURE_TARGETS.md updated. Agreed: do not submit before a v0.5 literature-integration pass.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
