@@ -253,5 +253,8 @@
 ## 2026-12-16 — Paper A §6.4 refined (sector access) and BIOF data request drafted
 - Applied author-reviewer points: "pilot-based" not "staged"; selection reduces the immediate capacity burden without creating capacity; private-sector access stated as sector-level over-representation. Verified denominators in the ministry's Recueil statistique 2023-2024 (table 5): 2017-18 upper-secondary 917,492 public, 96,739 private (reviewer notes gave 919,472 / 90,166, corrected). Recomputed: BIOF participation ≈42.9% private vs 6.3% public (≈6.8×); private 9.5% of enrolment, 41.8% of BIOF. Labelled as author's calculation across two publications. Not verified, excluded pending documents: Conseil de la concurrence income-quintile figures; MEN Bilan 2017-2021 Vol.1 p.33 (site unreachable from workspace). Drafted (not sent) MEN request for aggregate BIOF data (offer, admission, profile, teachers). Build 22 pp, zero warnings.
 
+## 2026-12-16 — Competition Council evidence added; MEN request strengthened
+- Verified Conseil de la concurrence Avis A/1/21 (1 July 2021), s.3.1 p.47 (reviewer notes said p.46): nearly half of private pupils in top income quintile vs 15.2% public; 3.1% vs 17.4% bottom quintile; INE-CSEFRS household survey 2017–18, 3,000 households. Added to §6.4 as sector-wide context, not BIOF composition (DOC062; corpus 62). MEN Bilan 2017–2021 Vol.1 still unreachable from workspace (third attempt); its p.33 figures remain excluded until the PDF is inspected. MEN request item 2 expanded (eligible, applicants, admitted, enrolled; thresholds and weights; aggregated marks for admitted and non-admitted).
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

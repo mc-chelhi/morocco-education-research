@@ -12,7 +12,7 @@ Madame, Monsieur,
 Dans le cadre d'une recherche académique sur la mise en œuvre des politiques linguistiques dans l'enseignement au Maroc, je sollicite, si possible, la communication des données agrégées et anonymisées suivantes, pour chaque année scolaire de 2013-2014 à 2024-2025 :
 
 1. Offre et effectifs : nombre d'établissements, de classes et d'élèves inscrits en BIOF (et dans les options anglaise et espagnole), par cycle (collégial, qualifiant), niveau, secteur (public, privé), académie régionale et milieu (urbain, rural) ;
-2. Admission : critères et procédures d'admission en vigueur chaque année (notamment les notes circulaires, dont la note n° 133/14 du 26 septembre 2014), nombre de candidatures et d'admissions par secteur et académie, et, si disponibles, la distribution des moyennes de français des admis ;
+2. Admission : critères, seuils et pondérations d'admission en vigueur chaque année (notamment les notes circulaires, dont la note n° 133/14 du 26 septembre 2014) ; nombre d'élèves éligibles, de candidats, d'admis et d'inscrits effectifs, par secteur et académie ; et, si disponibles sous forme agrégée, la distribution des notes de français et des scores d'admission des candidats admis et non admis ;
 3. Profil des élèves : répartition des élèves BIOF et non BIOF selon le sexe, le milieu de résidence, le statut de boursier ou tout autre indicateur socio-économique disponible ;
 4. Enseignants : nombre d'enseignants des disciplines non linguistiques affectés aux sections BIOF, formations suivies (renforcement linguistique, formation spécifique DNL) et, le cas échéant, niveaux de certification en français.
 
