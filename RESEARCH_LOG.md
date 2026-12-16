@@ -275,5 +275,12 @@
 - Second-assistant follow-up on v0.4. Two edits applied: 6.3 distributional statement recast explicitly as a hypothesis; abstract BIOF wording separates linguistic competence from preparation for French-medium teaching (avoided "many without training", which would generalise from Lahlou's one-city study).
 - Literature: Errihani 2023 (Springer, Language Policy vol. 35) verified to exist; Ennaji 2005 chapter order verified; page ranges for Grandguillaume, Errihani 2023 and Ennaji are relayed and unverified. LITERATURE_TARGETS.md updated. Agreed: do not submit before a v0.5 literature-integration pass.
 
+## 2026-12-16 — v0.5 working agreement
+
+- Baseline v0.4.1. Architecture preserved; targeted literature additions only.
+- Reading order: Grandguillaume 1983 + Errihani 2023; Errihani 2006, 2008; Ennaji 2005.
+- One evidence matrix per source (argument, evidence, limitations, verified pages, relevance) in `manuscript/paper_A/literature/`.
+- Rules: no invented page references; no abstract-based claims where the full argument is needed; no generalisation from geographically limited studies.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
