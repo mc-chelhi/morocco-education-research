@@ -262,5 +262,13 @@
 ## 2026-12-16 — MEN Bilan 2017–2021 verified in browser; BIOF massification phase added
 - Opened MEN Bilan d'activité 2017–2021 Vol.1 in the built-in browser (web fetcher blocked by robots.txt); PDF p.36/66 inspected visually. DNL French reinforcement 3,831 (2018–19), 10,508 (2019–20) confirmed (English reinforcement 298 / 1,991). New: international lycée tracks (Fr, Eng, Spa from 2018–19; both sectors) 54,647 / 99,651 / 131,730 / 314,253 / 467,002 pupils (2016–17 to 2020–21), 1,870 lycées in 2020–21; collège 1,119,787 pupils, 3,690 collèges (2020–21). 2017–18 total 99,651 vs Le Matin BIOF 99,258 (difference 393 ≈ English sections): corroborates interview counts. Against Recueil totals, international tracks ≈9.8% of lycée pupils 2017–18 → ≈40.0% 2020–21. Added to §6.4: selective phase followed by massification from 2019 (coincident with Law 51.17), selection no longer substitutes for capacity; case rejoins general pattern. Competition Council 90,166 (Graphique 16, p.48) could not be rendered in browser; included in a footnote as read by the author. 89.52% pass rate excluded. Corpus 63.
 
+## 2026-12-16 — Paper A v0.4 after external review
+
+- External review of v0.3 relayed by author; each point verified against source (see `manuscript/paper_A/REVIEW_v0.3_external_2026-12-16.md`).
+- Corrected: abstract attributed all-options international-track growth (467,002 in 2020–21) to BIOF; Sec. 6.3 claimed a capacity gap "in each" episode — capacity cause is documented only for Arabization and Amazigh 2003; wrong "2026" Amazigh deadline (BO 26 Sept 2019 → 10-yr deadline 2029); corpus wording; stale BIOF limitations.
+- Added: Amazigh episodes flagged as one trajectory; implementation gap vs capacity-attributed gap distinguished in 3.4/6.3/table; Grandguillaume (1983) as competing political explanation (general thesis only, page reading pending); intro bridge between historical and cooperation strands; conclusion reframed on three dimensions of negotiated continuity.
+- Abstract 227 words. texcount sum ≈8,300 (v0.3 was 7,628; my earlier 6,500 figure was stale). Build: 24 pp, 0 warnings.
+- Open: obtain Grandguillaume/Ennaji/Errihani; verify target-journal word limits; journal choice (reviewer suggests Current Issues in Language Planning).
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
