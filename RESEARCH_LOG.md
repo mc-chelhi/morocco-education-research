@@ -256,5 +256,8 @@
 ## 2026-12-16 — Competition Council evidence added; MEN request strengthened
 - Verified Conseil de la concurrence Avis A/1/21 (1 July 2021), s.3.1 p.47 (reviewer notes said p.46): nearly half of private pupils in top income quintile vs 15.2% public; 3.1% vs 17.4% bottom quintile; INE-CSEFRS household survey 2017–18, 3,000 households. Added to §6.4 as sector-wide context, not BIOF composition (DOC062; corpus 62). MEN Bilan 2017–2021 Vol.1 still unreachable from workspace (third attempt); its p.33 figures remain excluded until the PDF is inspected. MEN request item 2 expanded (eligible, applicants, admitted, enrolled; thresholds and weights; aggregated marks for admitted and non-admitted).
 
+## 2026-12-16 — Reviewer replacement §6.4: partial integration
+- Checked reviewer's proposed §6.4 rewrite. Applied: limitations sentence (sector-wide SES figures, indicative participation rates, no individual data); "indicative and sensitive to the enrolment series" qualifier; MEN request asks for sector/academy denominators and definitions. Not applied pending documents: MEN Bilan 2017–2021 Vol.1 p.33 DNL figures (enssup.gov.ma refuses automated access, fourth attempt, including the direct PDF URL); Competition Council 90,166 private upper-secondary 2017–18 (in Graphique 16, p.48, chart not machine-readable). Page for quintile figures confirmed as 47 from page footer (reviewer: 46). 89.52% international-track pass rate deliberately excluded, as reviewer advised.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
