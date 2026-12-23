@@ -30,6 +30,6 @@ The French presidency’s account of the October 2024 joint declaration highligh
 
 ## 5.3 Assessment
 
-External partners participate through agreed programme objectives, approval procedures and performance-linked financing. The Charter preceded BIOF and ASTRE, while the Roadmap preceded the 2023 credit agreement. Both had already articulated related domestic policy priorities before the BIOF agreement and the 2023 credit, respectively. The 2023 agreement cannot explain the adoption of Framework Law 51.17 in 2019.
+External partners participate through agreed programme objectives, approval procedures and performance-linked financing. The Charter addressed language coordination before BIOF and ASTRE, while the Roadmap identified weaknesses in foundational learning before the 2023 credit agreement. The 2023 agreement cannot explain the adoption of Framework Law 51.17 in 2019.
 
 Morocco’s request for BIOF assistance, its domestic financing of ASTRE infrastructure and the declaration’s reciprocal commitments weigh against unilateral control. Formal reciprocity does not establish equal bargaining power. Without a counterfactual, the documents cannot establish whether Morocco would have adopted the same measures at the same scale or pace without external participation.

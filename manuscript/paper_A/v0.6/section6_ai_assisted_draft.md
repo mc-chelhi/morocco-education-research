@@ -42,7 +42,7 @@ I hypothesise that, where commitments exceed available capacity, early implement
 
 ## 6.4 BIOF and selective expansion
 
-BIOF entered the analysis after the five episodes had been coded. Its limited initial pilot distinguishes it from the broader commitments considered above. The sequence of pilot and expansion does not establish that expansion was conditional on demonstrated local capacity.
+BIOF’s limited initial pilot distinguishes it from the broader commitments considered above. The sequence of pilot and expansion does not establish that expansion was conditional on demonstrated local capacity.
 
 According to the ministry’s Director of Curricula, public provision grew from six schools and 408 pupils in 2013–14 to 673 schools and 57,769 pupils in 2017–18. The director explained that planners initially envisaged humanities but chose science because only science teachers could teach in both languages. The programme initially targeted pupils already strong in French, and political and parental pressure accelerated expansion (Mokhliss, 2018).
 

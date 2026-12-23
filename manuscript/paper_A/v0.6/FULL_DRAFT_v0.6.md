@@ -18,7 +18,7 @@ At independence in 1956, Morocco faced the challenge of building a national educ
 
 Framing Morocco’s language debate as a choice between Arabic and French overlooks the languages children speak at home. The distinction between Moroccan Arabic spoken at home and Standard Arabic used in schooling illustrates diglossia (Ferguson, 1959), a concept Boukous (2007) extends to Amazigh speakers. According to the 2024 census, as reported by Domínguez and Mesa (2026, p. 7), 24.8% of the population used Amazigh daily. The 2011 Constitution recognised Amazigh as an official language alongside Arabic (Kingdom of Morocco, 2011). Language policy also raises questions about identity, teacher preparation, access to university, whose linguistic competence is recognised and who bears the cost of learning another language.
 
-The Strategic Vision 2015–2030 envisaged a multilingual education system (CSEFRS, 2015). In 2019, Framework Law 51.17 permitted selected subjects to be taught in foreign languages, while Organic Law 26-16 established the right to Amazigh teaching and deadlines for its introduction (Kingdom of Morocco, 2019a, 2019b). International sections and programme financing illustrate how domestic educational priorities interact with external support for teaching, staff training, educational resources and certification.
+The Strategic Vision 2015–2030 envisaged a multilingual education system (Conseil supérieur de l’éducation, de la formation et de la recherche scientifique [CSEFRS], 2015). In 2019, Framework Law 51.17 permitted selected subjects to be taught in foreign languages, while Organic Law 26-16 established the right to Amazigh teaching and deadlines for its introduction (Kingdom of Morocco, 2019a, 2019b). International sections and programme financing illustrate how domestic educational priorities interact with external support for teaching, staff training, educational resources and certification.
 
 This study asks the following question. How have colonial institutional inheritance, domestic political priorities and international educational cooperation shaped language-in-education policy in Morocco, and what does the record of implementation reveal about the relationship between them? It examines selected episodes from 1912 to 2026, covering the French Protectorate zone, the post-independence Moroccan state and contemporary international cooperation.
 
@@ -138,13 +138,13 @@ The National Charter of Education and Training addressed the linguistic disconti
 
 The same evaluation recorded a decline in the proportion of children aged eight to sixteen outside school from 33.6% in 2001 to 12% in 2012. On-time progression remained well below the Charter’s targets, and assessments revealed persistent learning difficulties (Instance nationale d’évaluation, 2014, pp. 85–86, 108–112). These indicators concern different populations and measures. National institutions had thus documented these problems before the subsequent Strategic Vision and framework law.
 
-The 2011 Constitution recognised Arabic and Amazigh as official languages (Kingdom of Morocco, 2011). The French-option international baccalaureate (BIOF) entered its pilot phase in 2013–2014, followed by a bilateral cooperation agreement in February 2014 (Kingdom of Morocco & French Republic, 2014). BIOF sections operated within Moroccan public education, separately from foreign-managed schools. The Strategic Vision 2015–2030 retained Arabic as the principal language of instruction while envisaging the progressive introduction of French and English in selected modules (Conseil supérieur de l’éducation, de la formation et de la recherche scientifique [CSEFRS], 2015, lever 13 and annex 2).
+The 2011 Constitution recognised Amazigh as an official language alongside Arabic (Kingdom of Morocco, 2011). The French-option international baccalaureate (BIOF) entered its pilot phase in 2013–2014, followed by a bilateral cooperation agreement in February 2014 (Kingdom of Morocco & French Republic, 2014). BIOF sections operated within Moroccan public education, separately from foreign-managed schools. The Strategic Vision 2015–2030 retained Arabic as the principal language of instruction while envisaging the progressive introduction of French and English in selected modules (CSEFRS, 2015, lever 13 and annex 2).
 
 Framework Law 51.17, promulgated on 9 August 2019, provided for progressive linguistic diversification. Articles 2 and 31 permit selected subjects, particularly scientific and technical subjects, or parts of their content to be taught in one or more foreign languages. Arabic remains the principal language of instruction, with provision for strengthening Amazigh. Level-specific applications are left to regulation. Article 32 provides for language diversification and preparation across education and training institutions (Kingdom of Morocco, 2019a, arts. 2, 31–32). The law’s scope therefore extends beyond teaching science in French.
 
 ## 4.5 Amazigh institutionalisation and implementation, 2001–2025
 
-Article 115 of the Charter allowed regional education authorities to use Amazigh or any local dialect to facilitate the learning of Arabic in preschool and early primary education. (Commission Spéciale Éducation Formation, 1999, art. 115). The dahir of 17 October 2001 established the Institut royal de la culture amazighe (IRCAM), whose responsibilities included working with the government on policies for introducing Amazigh into education, developing teaching materials and contributing to teacher preparation (Kingdom of Morocco, 2001, arts. 2–3).
+Article 115 of the Charter allowed regional education authorities to use Amazigh or any local dialect to facilitate the learning of Arabic in preschool and early primary education (Commission Spéciale Éducation Formation, 1999, art. 115). The dahir of 17 October 2001 established the Institut royal de la culture amazighe (IRCAM), whose responsibilities included working with the government on policies for introducing Amazigh into education, developing teaching materials and contributing to teacher preparation (Kingdom of Morocco, 2001, arts. 2–3).
 
 In September 2003, Amazigh became a compulsory subject in participating public primary schools. According to IRCAM’s rector, the programme began in 354 schools, with three hours of weekly instruction in the first primary year. Annual expansion of 20% was planned, with teaching expected to reach the baccalaureate by 2008 (Boukous, 2005, p. 38). Other accounts concern primary education alone (Errihani, 2006, p. 146), date generalisation to 2011 (Errihani, 2023, pp. 52, 115) or report an initial 317 schools (El Aissati et al., 2011, p. 216).
 
@@ -156,7 +156,7 @@ Following constitutional recognition in 2011, Organic Law 26-16 was promulgated 
 
 ## 4.6 Educational quality and the 2026 legislation
 
-The education council’s 2023 annual report records consultations in 2023 on a draft decree applying linguistic engineering under Framework Law 51.17 that identified gaps in responsibilities, timing, equity safeguards and reference standards (CSEFRS, 2024, pp. 7669–7675). These findings concern the advisory process and do not establish subsequent implementation.
+According to the Council’s 2023 annual report, consultations on a draft decree applying linguistic engineering under Framework Law 51.17 identified gaps in responsibilities, timing, equity safeguards and reference standards (CSEFRS, 2024, pp. 7669–7675). These findings concern the advisory process and do not establish subsequent implementation.
 
 The Roadmap 2022–2026 identified weaknesses in foundational learning (Ministère de l’Éducation nationale, du Préscolaire et des Sports [MENPS], 2022, p. 7). Pioneer Schools combine remediation, structured instruction, assessment and teacher support (MENPS, n.d.).
 
@@ -194,7 +194,7 @@ The French presidency’s account of the October 2024 joint declaration highligh
 
 ## 5.3 Assessment
 
-External partners participate through agreed programme objectives, approval procedures and performance-linked financing. The Charter preceded BIOF and ASTRE, while the Roadmap preceded the 2023 credit agreement. Both had already articulated related domestic policy priorities before the BIOF agreement and the 2023 credit, respectively. The 2023 agreement cannot explain the adoption of Framework Law 51.17 in 2019.
+External partners participate through agreed programme objectives, approval procedures and performance-linked financing. The Charter addressed language coordination before BIOF and ASTRE, while the Roadmap identified weaknesses in foundational learning before the 2023 credit agreement. The 2023 agreement cannot explain the adoption of Framework Law 51.17 in 2019.
 
 Morocco’s request for BIOF assistance, its domestic financing of ASTRE infrastructure and the declaration’s reciprocal commitments weigh against unilateral control. Formal reciprocity does not establish equal bargaining power. Without a counterfactual, the documents cannot establish whether Morocco would have adopted the same measures at the same scale or pace without external participation.
 
@@ -242,7 +242,7 @@ I hypothesise that, where commitments exceed available capacity, early implement
 
 ## 6.4 BIOF and selective expansion
 
-BIOF entered the analysis after the five episodes had been coded. Its limited initial pilot distinguishes it from the broader commitments considered above. The sequence of pilot and expansion does not establish that expansion was conditional on demonstrated local capacity.
+BIOF’s limited initial pilot distinguishes it from the broader commitments considered above. The sequence of pilot and expansion does not establish that expansion was conditional on demonstrated local capacity.
 
 According to the ministry’s Director of Curricula, public provision grew from six schools and 408 pupils in 2013–14 to 673 schools and 57,769 pupils in 2017–18. The director explained that planners initially envisaged humanities but chose science because only science teachers could teach in both languages. The programme initially targeted pupils already strong in French, and political and parental pressure accelerated expansion (Mokhliss, 2018).
 

@@ -370,5 +370,9 @@ At the author's request, applied two Section 5 fixes (pilot extension; 4.4 cross
 
 All sections and the abstract drafted. Open: 4.4 implies Arabic became official in 2011; abstract omits retention; CSEFRS abbreviated before it is defined; stray period in 4.5; repeated wording in 4.6, 5.3 and 6.4. Added the missing Section 4 heading. References not yet checked against the bibliography entry by entry.
 
+## 2026-12-23 — Paper A v0.6: author's consistency patch applied
+
+Applied the author's patch (CSEFRS expansion order, 2011 officialisation wording, 4.5 punctuation, 4.6 and 5.3 trims, repetition removed from 6.4). Result matches the revised full draft. Open: "retained" in the abstract; the year of the 4.6 consultations; reference check.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
