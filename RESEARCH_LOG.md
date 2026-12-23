@@ -320,5 +320,10 @@
 - Disclosure: tool, version, how and why. Author should also check the tool's terms (IP, confidentiality, security).
 - Consequence: v0.6 prose is to be written by the author; earlier AI drafting is still disclosed.
 
+## 2026-12-23 — Paper A v0.6 cut map
+
+- `manuscript/paper_A/CUT_MAP_v0.6.md`: author writes v0.6; main-text target 6,150 (texcount), figures and two tables to supplement. Total about 8,860 is an estimate; journal limit unverified.
+- Found: conclusion overstates the five-episode result relative to 6.3; Le Matin footnote lacks a citation. Both listed for the rewrite.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
