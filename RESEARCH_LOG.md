@@ -374,5 +374,9 @@ All sections and the abstract drafted. Open: 4.4 implies Arabic became official 
 
 Applied the author's patch (CSEFRS expansion order, 2011 officialisation wording, 4.5 punctuation, 4.6 and 5.3 trims, repetition removed from 6.4). Result matches the revised full draft. Open: "retained" in the abstract; the year of the 4.6 consultations; reference check.
 
+## 2026-12-23 — Paper A v0.6: reference list
+
+Added "retained" (abstract) and "2023" (4.6 draft decree). Built v0.6/references_apa.md from references.bib metadata and appended it to the full draft. Metadata not re-checked against sources. Open: Recueil issuing body and original; group-author forms; Abou Haidar year; organic law URL missing.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
