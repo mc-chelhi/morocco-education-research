@@ -366,5 +366,9 @@ Relayed review checked. Applied the final 7.1 wording. Named the draft decree in
 
 At the author's request, applied two Section 5 fixes (pilot extension; 4.4 cross-reference) and three Section 6 wording edits. Open for the author: in 5.3, say why the Charter and Roadmap dates matter.
 
+## 2026-12-23 — Paper A v0.6: first whole-draft check
+
+All sections and the abstract drafted. Open: 4.4 implies Arabic became official in 2011; abstract omits retention; CSEFRS abbreviated before it is defined; stray period in 4.5; repeated wording in 4.6, 5.3 and 6.4. Added the missing Section 4 heading. References not yet checked against the bibliography entry by entry.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

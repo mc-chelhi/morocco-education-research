@@ -1,3 +1,5 @@
+# 4. Historical background
+
 ## 4.1 Colonial period, 1912–1956
 
 Schooling under the French Protectorate did not follow a single curriculum for the whole population. Educational provision was differentiated and was assigned political purposes (Segalla, 2009). The evidence examined here mainly concerns the French zone and cannot support a comparable account of the Spanish zone or Tangier.
