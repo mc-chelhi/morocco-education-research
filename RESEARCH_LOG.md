@@ -313,5 +313,12 @@
 - Taylor & Francis AI policy (publisher page, stored copy): disclosure of any generative AI use (tool, version, how, why); no AI authorship; no text generation without rigorous revision; some journals allow language improvement only. CILP's own rule unverified.
 - AI drafted substantial parts of the manuscript. An author-written v0.6 does not remove the need to disclose this.
 
+## 2026-12-23 — Taylor & Francis AI policy text supplied by the author
+
+- Publisher-wide page, not the CILP Instructions for Authors (still unread).
+- Content must be "created by the author". Supported uses listed: ideas, copyediting/language/translation, literature classification, coding assistance. Drafting is not listed.
+- Disclosure: tool, version, how and why. Author should also check the tool's terms (IP, confidentiality, security).
+- Consequence: v0.6 prose is to be written by the author; earlier AI drafting is still disclosed.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
