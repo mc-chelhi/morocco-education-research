@@ -390,5 +390,9 @@ A report from another assistant (links tagged chatgpt.com) says HCP figures matc
 
 Confirmed by web retrieval: Grandguillaume ch. II title and pages; 2023 Council report Arabic title. Arithmetic re-run on the four reported shares: consistent. Relayed, not verified by Claude: HCP figures, organic law URL, Abou Haidar issue dating. HCP attributes its education figures to the ministry, so it is corroboration by republication, not an independent source.
 
+## 2026-12-23 — Paper A v0.6: supplement built
+
+manuscript/paper_A/supplement: framework figure, timeline, corpus summary, financing table, 63-entry inventory. Framework label changed from commitment-capacity gap to commitment-implementation gap. Open: framework figure omits the five-way distinction in 2.4; timeline omits 1956 and 2011; financing table and timeline not cited in text.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

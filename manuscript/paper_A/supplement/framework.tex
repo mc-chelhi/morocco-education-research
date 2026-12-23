@@ -1,0 +1,14 @@
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\small, boxnode/.style={draw=black!65,rounded corners=2pt,align=center,text width=4.2cm,minimum height=1.05cm,inner sep=5pt}, arrow/.style={-{Stealth[length=2mm]},thick}]
+\node[boxnode,fill=blue!5] (inh) at (-4.9,2.4) {\textbf{Institutional inheritance}\\Differentiated schooling, examinations, staffing};
+\node[boxnode,fill=blue!5] (dom) at (0,2.4) {\textbf{Domestic choices}\\Arabization, Charter, Amazigh, 2019 laws};
+\node[boxnode,fill=teal!5] (coop) at (4.9,2.4) {\textbf{Cooperation instruments}\\Conventions, BIOF, ASTRE, Education 2026};
+\node[draw=black!65,rounded corners=2pt,align=center,text width=12.6cm,inner sep=6pt] (impl) at (0,0.2) {\textbf{Implementation capacity}\\Teachers, materials, progression between levels, finance and monitoring};
+\node[draw=black!65,dashed,rounded corners=2pt,align=center,text width=12.6cm,inner sep=6pt] (out) at (0,-1.8) {\textbf{Assessed propositions}\\P1: negotiated continuity\\P2: participation without demonstrated determination\\Cross-episode comparison: commitment--implementation gap};
+\draw[arrow] (inh)--(impl); \draw[arrow] (dom)--(impl); \draw[arrow] (coop)--(impl);
+\draw[dashed,thick] (impl)--(out);
+\end{tikzpicture}
+\caption{Analytical framework. Solid arrows indicate the documentary relationships examined; the dashed line denotes the interpretive assessment of the propositions, not an identified causal mechanism.}
+\label{fig:framework}
+\end{figure}

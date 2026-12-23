@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{fontspec,microtype,booktabs,longtable,array,pdflscape,float,tikz,xurl}
+\usetikzlibrary{arrows.meta}
+\usepackage[hidelinks]{hyperref}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf]
+\newfontfamily\arabicfont{Alyamama.ttf}[Script=Arabic,Scale=0.95]
+\TeXXeTstate=1
+\newcommand{\ar}[1]{{\arabicfont\beginR #1\endR}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\parindent}{0pt}
+\begin{document}
+{\Large\bfseries Supplementary material}\par\medskip
+Negotiated Continuity: Language-in-Education Policy, International Cooperation and National Agency in Morocco, 1912--2026
+\input{framework}
+\input{timeline}
+\begin{table}[H]
+\centering\small
+\caption{Registered documentary corpus by primary source type}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Source classification & Document/edition entries \\
+\midrule
+\csname @@input\endcsname summary_rows.tex 
+\midrule
+Total & 63 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\footnotesize Entries include multiple editions and summaries of the same instruments and are not independent observations.}
+\end{table}
+\begin{table}[H]
+\centering\small
+\caption{Reported financing commitments and amended allocations (nominal EUR million)}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Instrument & Budget loan & Investment loan & Grant & Total \\
+\midrule
+ASTRE, original & 72 & 8 & 0.5 & 80.5 \\
+ASTRE, amended (reported) & 74 & 6 & 1.5 & 81.5\textsuperscript{a} \\
+Education 2026 & 130 & --- & 4.7 & 134.7 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize
+Sources: Kingdom of Morocco \& French Republic (2017); Agence française de développement (n.d.-a); Adelante (2023); Kingdom of Morocco (2024); Ministère de l’Économie et des Finances (2024).
+\textsuperscript{a}Sum of reported components; the evaluation prints a total of 80.5 and also mentions an additional EUR 1 million grant without stating whether either figure includes it. The dash means no separate investment loan was identified in the sources inspected. Amounts are commitments or reported allocations, not audited disbursements, and are not exclusively for language policy.
+\end{minipage}
+\end{table}
+\begin{landscape}
+\footnotesize
+\begin{longtable}{@{}r L{96mm} L{62mm} L{26mm} L{22mm} l@{}}
+\caption{Documentary inventory (63 registered document or edition entries)}\\
+\toprule No. & Title & Issuing body or author & Date & Language & Source \\ \midrule \endfirsthead
+\toprule No. & Title & Issuing body or author & Date & Language & Source \\ \midrule \endhead
+\csname @@input\endcsname inventory_rows.tex 
+\bottomrule
+\end{longtable}
+\end{landscape}
+\end{document}
