@@ -325,5 +325,10 @@
 - `manuscript/paper_A/CUT_MAP_v0.6.md`: author writes v0.6; main-text target 6,150 (texcount), figures and two tables to supplement. Total about 8,860 is an estimate; journal limit unverified.
 - Found: conclusion overstates the five-episode result relative to 6.3; Le Matin footnote lacks a citation. Both listed for the rewrite.
 
+## 2026-12-23 — AI comparison draft of Section 4.1 (v0.6)
+
+- At the author's request, Claude drafted 4.1 in chat for comparison with the author's version.
+- If any of that wording enters v0.6, the AI-use declaration must reflect it.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
