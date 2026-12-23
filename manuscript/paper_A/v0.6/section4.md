@@ -52,7 +52,7 @@ Following constitutional recognition in 2011, Organic Law 26-16 was promulgated 
 
 ## 4.6 Educational quality and the 2026 legislation
 
-The education council’s 2023 annual report records consultations on linguistic engineering that identified gaps in responsibilities, timing, equity safeguards and reference standards (CSEFRS, 2024, pp. 7669–7675). These findings concern the advisory process and do not establish subsequent implementation.
+The education council’s 2023 annual report records consultations in 2023 on a draft decree applying linguistic engineering under Framework Law 51.17 that identified gaps in responsibilities, timing, equity safeguards and reference standards (CSEFRS, 2024, pp. 7669–7675). These findings concern the advisory process and do not establish subsequent implementation.
 
 The Roadmap 2022–2026 identified weaknesses in foundational learning (Ministère de l’Éducation nationale, du Préscolaire et des Sports [MENPS], 2022, p. 7). Pioneer Schools combine remediation, structured instruction, assessment and teacher support (MENPS, n.d.).
 

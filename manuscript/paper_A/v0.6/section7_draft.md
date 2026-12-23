@@ -2,7 +2,7 @@
 
 ## 7.1 Limitations
 
-This study uses documentary analysis to examine selected episodes, supplemented by a purposive literature review. Its historical coverage is strongest for the French Protectorate zone. The evidence permits neither a comparable account of the Spanish zone and Tangier nor a comprehensive reconstruction of earlier educational institutions.
+This study uses documentary analysis, supplemented by a purposive literature review, to examine selected episodes. Its historical coverage is strongest for the French Protectorate zone. The evidence permits neither a comparable account of the Spanish zone and Tangier nor a comprehensive reconstruction of earlier educational institutions.
 
 Several historical documents were consulted through extracted text without verification against page images. The original 1984 convention and important curriculum directives could not be recovered, limiting the reconstruction of institutional arrangements. I cite only Chapter II of Grandguillaume, which restricts the scope of the political interpretation.
 

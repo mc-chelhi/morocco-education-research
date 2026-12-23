@@ -358,5 +358,9 @@ Saved unchanged as `manuscript/paper_A/v0.6/section7_draft.md`. Open points: sep
 
 Updated `v0.6/section7_draft.md`; review points resolved. Remaining: Sections 1-3, abstract, table and supplement, references, declarations, final check.
 
+## 2026-12-23 — Paper A v0.6: cross-section check
+
+Relayed review checked. Applied the final 7.1 wording. Named the draft decree in 4.6 after rechecking BO 7351 (opinion 16/2023, tied to Framework Law 51.17). Still open: two or three Section 5 fixes (pilot extension, 4.4 cross-reference, why the 5.3 dates matter) and three Section 6 wording points. Branch not merged into main.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
