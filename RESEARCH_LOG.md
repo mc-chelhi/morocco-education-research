@@ -394,5 +394,9 @@ Confirmed by web retrieval: Grandguillaume ch. II title and pages; 2023 Council 
 
 manuscript/paper_A/supplement: framework figure, timeline, corpus summary, financing table, 63-entry inventory. Framework label changed from commitment-capacity gap to commitment-implementation gap. Open: framework figure omits the five-way distinction in 2.4; timeline omits 1956 and 2011; financing table and timeline not cited in text.
 
+## 2026-12-23 — Paper A v0.6: declarations
+
+Author states no funding and no competing interests. Saved funding, disclosure and data availability statements. AI statement pending from the author.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
