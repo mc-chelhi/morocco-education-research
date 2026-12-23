@@ -338,5 +338,9 @@
 - Légifrance BIOF text could not be reopened today; that point rests on the 3 December source notes.
 - Next: author's corrected Section 5, then Section 6.
 
+## 2026-12-23 — Paper A v0.6: Section 6 draft reviewed
+
+Saved unchanged as `manuscript/paper_A/v0.6/section6_ai_assisted_draft.md` (1,217 words excluding table and footnote; ceiling 1,400). Not yet an accepted author draft. Open points: restore the table's evidence column; correct the Charter and Law 51.17 rows; narrow the 6.1 gateway and precedent claims; limit the 6.4 mechanism to the selective phase; complete the Errihani attribution; correct the 2021 ministry author name.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
