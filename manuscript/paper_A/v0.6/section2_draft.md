@@ -16,10 +16,20 @@ P1. Institutional arrangements associated with language and educational opportun
 
 How can foreign involvement in educational reform be examined without assuming foreign control? Dolowitz and Marsh (2000) provide a framework for identifying who participates in policy transfer, what is transferred, through which instruments and how much discretion recipient governments retain. Their approach also helps distinguish policy adoption from implementation.
 
-Aron (1972) examines cooperating teachers in Morocco and Castagnos (1973) the socioeconomic dimensions of French cultural cooperation, although their overlapping evidence limits independent corroboration. Taïf (2024), consulted through the abstract alone, links the continued role of French between 1960 and 1990 to teacher cooperation and institutional capacity. Chakrani et al. (2025), consulted in full, argue that linguistic alternation reproduces privileges associated with French. These accounts invite examination of how cooperation affects institutional capacity and the distribution of linguistic advantages.
+Aron (1972) examines cooperating teachers in Morocco and Castagnos (1973) the socioeconomic dimensions of French cultural cooperation, although their overlapping evidence limits independent corroboration. Taïf (2024), consulted through the abstract alone, links the continued role of French between 1960 and 1990 to teacher cooperation and institutional capacity. Chakrani et al. (2025) argue that linguistic alternation reproduces privileges associated with French and relate its introduction to French political influence. This study assesses legal and practical arrangements separately from claims about political intentions.
 
-The second proposition follows.
+The distinction between participation and control informs the second proposition.
 
 P2. International cooperation shapes the instruments and implementation of language-in-education reform alongside domestic political and administrative objectives.
 
 Establishing that a foreign preference was decisive would require evidence of the alternatives considered, the positions taken by participating actors and how competing preferences were resolved.
+
+## 2.3 Language and educational opportunity
+
+Bourdieu’s (1991) concept of linguistic capital helps explain why competence in a particular language acquires value when institutions reward it through examinations, qualifications or access to higher education. The diglossia introduced in Section 1 also complicates assumptions about linguistic accessibility. Boukous (2007) warns that standardised Amazigh may itself create a further gap for speakers of regional varieties.
+
+Earlier research connects these institutional arrangements to social advantage. Grandguillaume (1983, ch. II) argues that dominant groups could shield their children from the consequences of Arabization. Nissabouri (2005, paras. 3, 22) suggests that Arabization reproduced mechanisms that sustained the value of French. Errihani (2023, pp. 16, 24, 72–75) connects instructional language to social stratification, although his predominantly university-based ethnographic evidence limits generalisation to earlier educational levels.
+
+Pupils’ perceptions and classroom practices further complicate the relationship between language policy and opportunity. Abou Haidar (2023) reports favourable perceptions of French among 127 pupils in two Marrakech secondary schools. These attitudes cannot establish actual proficiency or subsequent educational success. Zakhir and O’Brien (2017) examine attitudes towards Standard Arabic in science education and report discrepancies between official policy and classroom practice.
+
+Lucas’s (2001) account of effectively maintained inequality suggests that educational expansion can coexist with unequal access to differentiated pathways. Applied to Morocco, this perspective motivates examining who enters particular language tracks as provision expands and whether existing linguistic competence shapes admission.
