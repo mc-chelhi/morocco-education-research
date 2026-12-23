@@ -386,5 +386,9 @@ Changes: Abou Haidar dated 2012; full group-author names; HCP 2020 and 2022 year
 
 A report from another assistant (links tagged chatgpt.com) says HCP figures match. Claude: recomputed the four shares (match); the 2017-18 denominators sum to the Recueil total used earlier (1,014,231). Council report cover title matches the transliteration. Still unopened by Claude: HCP pages, organic law gazette, Abou Haidar journal page.
 
+## 2026-12-23 — Paper A v0.6: reference checks
+
+Confirmed by web retrieval: Grandguillaume ch. II title and pages; 2023 Council report Arabic title. Arithmetic re-run on the four reported shares: consistent. Relayed, not verified by Claude: HCP figures, organic law URL, Abou Haidar issue dating. HCP attributes its education figures to the ministry, so it is corroboration by republication, not an independent source.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
