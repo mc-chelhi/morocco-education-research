@@ -4,7 +4,7 @@
 
 This study examines selected episodes between 1912 and 2026. The period defines an analytical boundary without implying complete archival coverage. The French Protectorate zone and subsequent Moroccan state are better documented than the Spanish zone, Tangier and pre-Protectorate institutions.
 
-The corpus was assembled purposively from legislation, national strategies, bilateral agreements, financing documents, contemporary accounts, evaluations and scholarship. The documentary inventory contains 63 registered document or edition entries (see supplementary material). These entries do not represent independent observations. The literature review is bounded and narrative rather than systematic.
+The corpus was assembled purposively from legislation, national strategies, bilateral agreements, financing documents, contemporary accounts, evaluations and scholarship. The documentary inventory contains 63 registered document or edition entries (see supplementary material). These entries do not represent independent observations. Additional statistical sources, including the national enrolment yearbook, were consulted outside the registered inventory. The literature review is bounded and narrative rather than systematic.
 
 ## 3.2 Reading the evidence
 
@@ -22,7 +22,7 @@ Fourth, discrepancies remain explicit where the available evidence cannot resolv
 
 Historical episodes were selected to trace changes in educational authority, staffing, science curricula and language arrangements, particularly at the transition from secondary to higher education. Continuity was assessed by examining how national institution-building and changing domestic priorities altered inherited arrangements. The persistence of French alone was insufficient to establish institutional continuity. Amazigh teaching was included as the principal post-independence extension of the range of school languages.
 
-The five episodes selected for comparison concern language-of-schooling commitments associated with dated instruments or announcements. These include the Arabization programme attributed to Mohammed El Fassi in contemporary press coverage in 1956. The corpus was not searched for commitments implemented as planned. The two Amazigh episodes concern distinct commitments made in 2003 and 2019 but represent successive stages of one reform trajectory.
+The five episodes selected for comparison concern language-of-schooling commitments associated with dated instruments or announcements. They comprise the Arabization programme attributed to Mohammed El Fassi in contemporary press coverage in 1956, the provisions of Article 114 of the National Charter, the 2003 Amazigh expansion plan, Organic Law 26-16 and Framework Law 51.17. The corpus was not searched for commitments implemented as planned. The two Amazigh episodes concern distinct commitments but represent successive stages of one reform trajectory.
 
 Three cooperation cases were selected because each links international participation to language or science provision through identifiable instruments. The French-option international baccalaureate (BIOF) illustrates bilateral support for teaching, training and certification. ASTRE connects technical assistance to teacher preparation for science instruction in French. Education 2026 incorporates language objectives into a broader programme of performance-linked financing. Section 5 examines the arrangements and financial commitments associated with these cases.
 
