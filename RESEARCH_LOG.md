@@ -354,5 +354,9 @@ Third version saved (`v0.6/section6_ai_assisted_draft.md`, 1,221 words excluding
 
 Saved unchanged as `manuscript/paper_A/v0.6/section7_draft.md`. Open points: separate the documentary method from the literature review; name colonial inheritance in the conclusion; remove the repeated cooperation sentence; say what the three dimensions belong to.
 
+## 2026-12-23 — Paper A v0.6: Section 7 review closed
+
+Updated `v0.6/section7_draft.md`; review points resolved. Remaining: Sections 1-3, abstract, table and supplement, references, declarations, final check.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
