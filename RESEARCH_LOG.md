@@ -342,5 +342,9 @@
 
 Saved unchanged as `manuscript/paper_A/v0.6/section6_ai_assisted_draft.md` (1,217 words excluding table and footnote; ceiling 1,400). Not yet an accepted author draft. Open points: restore the table's evidence column; correct the Charter and Law 51.17 rows; narrow the 6.1 gateway and precedent claims; limit the 6.4 mechanism to the selective phase; complete the Errihani attribution; correct the 2021 ministry author name.
 
+## 2026-12-23 — Paper A v0.6: Section 6, second version
+
+Updated `v0.6/section6_ai_assisted_draft.md`. Remaining: table benchmarks and Article 114 wording; uncited calculated shares; Sénat (2016) scope — the delegation visited lycée Moulay Youssef, but the teacher and textbook difficulties are attributed to the new track, not shown to be specific to that school (checked on senat.fr).
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
