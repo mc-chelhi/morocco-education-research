@@ -350,5 +350,9 @@ Updated `v0.6/section6_ai_assisted_draft.md`. Remaining: table benchmarks and Ar
 
 Third version saved (`v0.6/section6_ai_assisted_draft.md`, 1,221 words excluding table, note and footnote). Three minor wording points left with the author. Shares checked against Recueil 2023-2024, table 5 (Médias24-hosted copy): 99,651 / 1,014,231 = 9.8% (2017-18); 467,002 / 1,168,360 = 40.0% (2020-21). Next: Section 7 notes.
 
+## 2026-12-23 — Paper A v0.6: Section 7 draft reviewed
+
+Saved unchanged as `manuscript/paper_A/v0.6/section7_draft.md`. Open points: separate the documentary method from the literature review; name colonial inheritance in the conclusion; remove the repeated cooperation sentence; say what the three dimensions belong to.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
