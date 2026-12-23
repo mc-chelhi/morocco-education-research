@@ -305,5 +305,13 @@
 - Theory: political vs institutional continuity (Errihani 2023 pp. 62–64) in 6.1; agency ≠ non-reproduction in 6.2.
 - Abstract 245 words; texcount ≈9,060; 25 pp; 0 warnings. Journal requirements still to confirm.
 
+## 2026-12-23 — Paper A v0.5.1 frozen; journal condensation checks
+
+- Tag `paperA-v0.5.1` marks the comprehensive research version.
+- Proposed v0.6 budget (relayed review): main text 6,300 words, total about 8,800-9,000. texcount on v0.5.1: 9,059 including abstract (about 8,770 in the numbered sections), so section targets must be measured on one basis.
+- Current Issues in Language Planning: Instructions for Authors NOT read (site refuses automated fetching). A 9,000-word inclusive limit was seen only on a third-party site; unverified here.
+- Taylor & Francis AI policy (publisher page, stored copy): disclosure of any generative AI use (tool, version, how, why); no AI authorship; no text generation without rigorous revision; some journals allow language improvement only. CILP's own rule unverified.
+- AI drafted substantial parts of the manuscript. An author-written v0.6 does not remove the need to disclose this.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
