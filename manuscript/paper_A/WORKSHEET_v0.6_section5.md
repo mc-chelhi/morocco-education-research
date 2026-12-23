@@ -10,13 +10,13 @@ Paragraph targets sum to 730; the rest is for headings and qualifications. Notes
 
 **B (75).** BIOF agreement, 18 February 2014 (`morocco_france_biof_2014`, arts 1–4)
 - pilot decided by Morocco, six schools, 2013–14 (already in 4.4: refer back)
-- French assistance at Morocco's request: teachers, resources, partnerships, certification
+- French assistance at Morocco's request: technical support for teaching and staff training, resources, partnerships, certification (not a supply of teachers)
 - joint steering committee: plans, results, resources
 - not stipulated: nationwide French curriculum, earmarked sum, unilateral decision right
 
 **C (40).** French Senate, 2016 (`senat_jeunesse_2016`, sec. II.A): 200 French, 2 Spanish, 2 English *sections*; French parliamentary view. Selection and shortage detail belongs in 6.4.
 
-**D (75).** ASTRE agreement, signed 16 November 2017, in force 5 April 2019 (`morocco_france_astre_2017`, arts 2–4; annex 1.2, 2.1–2.2)
+**D (75).** Bilateral framework agreement (annex covers ASTRE technical assistance), signed 16 November 2017, in force 5 April 2019 (`morocco_france_astre_2017`, arts 2–4; annex 1.2, 2.1–2.2)
 - includes trainers for maths, science, technology in French
 - annual plans and logical framework need AFD non-objection; ministry approves outputs, requests payment
 - technical assistance only, not legislation
@@ -33,7 +33,7 @@ Paragraph targets sum to 730; the rest is for headings and qualifications. Notes
 
 **G (85).** Targets (`agence_francaise_de_developpement_soutien_nodate`)
 - French taught, and teaching through French, lower secondary; also retention, pedagogy, transport, meals
-- teachers: 4,000+ at C1, 18,000+ at B2 (categories may overlap); 80% of pioneer-school pupils at A2
+- lower-secondary teachers: 4,000+ at C1, 18,000+ at B2 in French (categories may overlap); 80% of pupils in pioneer lower-secondary schools at A2 in French
 - duration: ministry says five years, AFD December 2023–December 2027
 
 **H (90).** Performance link (same source)
@@ -41,7 +41,7 @@ Paragraph targets sum to 730; the rest is for headings and qualifications. Notes
 - unknown: triggering indicators, weights, waivers, any withheld payment
 - so: not all EUR 130 m is French-language spending; no proven contractual duty to use French
 
-**I (55).** October 2024 declaration: French presidency stresses French (`elysee_morocco_decisions_2024`, item 4); Moroccan ministry adds Arabic in France, academy partnerships (`morocco_cooperation_ceremony_2024`, item 14). One declaration. 9 June 2026 notice on joint work (`men_pioneer_cooperation_2026`); evaluation not obtained.
+**I (55).** October 2024 declaration: French presidency stresses French (`elysee_morocco_decisions_2024`, item 4); Morocco's Ministry of Investment, Convergence and Evaluation of Public Policies (not MENPS) adds Arabic in France, academy partnerships (`morocco_cooperation_ceremony_2024`, item 14). One declaration. 9 June 2026 notice on joint work (`men_pioneer_cooperation_2026`); evaluation not obtained.
 
 ## 5.3 Assessment
 

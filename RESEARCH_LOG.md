@@ -330,5 +330,13 @@
 - At the author's request, Claude drafted 4.1 in chat for comparison with the author's version.
 - If any of that wording enters v0.6, the AI-use declaration must reflect it.
 
+## 2026-12-23 — Paper A v0.6: author drafts of Sections 4 and 5
+
+- `v0.6/section4.md` saved (1,749 words with headings, by wc).
+- `v0.6/section5.md` saved as pasted, before fixes (696 words; target 800).
+- Review of Section 5 found errors; four came from Claude's worksheet wording (BIOF "teachers", "ASTRE agreement", target scope, unnamed Moroccan ministry). Worksheet corrected.
+- Légifrance BIOF text could not be reopened today; that point rests on the 3 December source notes.
+- Next: author's corrected Section 5, then Section 6.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
