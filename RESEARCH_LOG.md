@@ -294,5 +294,16 @@
 - Paper B lead: Errihani 2023 pp.59–60 reproduces INE-CSEFRS ENME 2018 first household language (Darija 79.1%, Tashelhit 11.4%, Tamazight 4.2%, Tarifit 3.0%, Hassania 1.3%, French 0.9%, Arabic 0.1%). Obtain the original as an external benchmark for PISA ST022/LANGN shares.
 - Build: 25 pp, 0 warnings; texcount ≈8,600.
 
+## 2026-12-23 — Paper A v0.5.1: review corrections
+
+- Second-assistant review of v0.5 verified point by point.
+- El Aissati 2011 p.221: corrected misreading (59% of grade-2 teachers used grade-2 materials; 32% grade-1; 9% both → "41% using first-grade materials wholly or in part"); Tifinagh literacy now marked as self-assessed.
+- Organic Law 26-16 checked against BO 7000 French edition (pp. 1021, 1023; art. 35 p. 1024): art. 4 para 2 (progressive teaching at every level) = 5 years; para 3 (generalisation in lower/upper secondary) = 10 years. The 5-year deadline is not a full-coverage obligation → 26-16 reclassified "incomplete coverage, compliance not established". Episodes now: 3 documented shortfalls; 1 incomplete coverage; 1 pre-implementation only. Footnote: press (Le Matin) dates deadlines from 2021 (2026/2031). Limitation on secondary reproductions removed.
+- BIOF: "concentrated" → "strongly over-represented" (≈42% of enrolment); "without creating capacity" → capacity creation unmeasured (2018–20 DNL reinforcement = investment, not sufficiency; note it post-dates the 2013–18 selective phase); "selection can no longer carry the burden" → persistence of selection unknown.
+- Grandguillaume: now cited from ch. II (pp. 29–44) via author's web reproduction (no pagination; book not accessed). Read directly: legitimacy for the monarchy in Morocco; slowing/sabotage; dominant strata concede Arabization knowing their children escape it. 6.3 wording keeps "politically shaped, not single-actor design".
+- Nissabouri 2005 (OpenEdition, paras): added as explicit precedent (intro, 6.1), corroboration of 1957 failure and 1966 Benhima review (4.3), and reproduction point (6.2).
+- Theory: political vs institutional continuity (Errihani 2023 pp. 62–64) in 6.1; agency ≠ non-reproduction in 6.2.
+- Abstract 245 words; texcount ≈9,060; 25 pp; 0 warnings. Journal requirements still to confirm.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
