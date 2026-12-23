@@ -382,5 +382,9 @@ Added "retained" (abstract) and "2023" (4.6 draft decree). Built v0.6/references
 
 Changes: Abou Haidar dated 2012; full group-author names; HCP 2020 and 2022 yearbooks added for national enrolment totals; organic law URL; transliterated Arabic titles. NOT verified by Claude: HCP figures and pages (site did not load), organic law URL (robots.txt unreachable), Arabic titles.
 
+## 2026-12-23 — Paper A v0.6: external verification report relayed by author
+
+A report from another assistant (links tagged chatgpt.com) says HCP figures match. Claude: recomputed the four shares (match); the 2017-18 denominators sum to the Recueil total used earlier (1,014,231). Council report cover title matches the transliteration. Still unopened by Claude: HCP pages, organic law gazette, Abou Haidar journal page.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
