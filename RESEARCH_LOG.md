@@ -362,5 +362,9 @@ Updated `v0.6/section7_draft.md`; review points resolved. Remaining: Sections 1-
 
 Relayed review checked. Applied the final 7.1 wording. Named the draft decree in 4.6 after rechecking BO 7351 (opinion 16/2023, tied to Framework Law 51.17). Still open: two or three Section 5 fixes (pilot extension, 4.4 cross-reference, why the 5.3 dates matter) and three Section 6 wording points. Branch not merged into main.
 
+## 2026-12-23 — Paper A v0.6: approved wording edits applied
+
+At the author's request, applied two Section 5 fixes (pilot extension; 4.4 cross-reference) and three Section 6 wording edits. Open for the author: in 5.3, say why the Charter and Roadmap dates matter.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

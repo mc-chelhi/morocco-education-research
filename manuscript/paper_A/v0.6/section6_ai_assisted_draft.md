@@ -30,7 +30,7 @@ Three episodes show provision proceeding more slowly, more narrowly or later tha
 
 *Note.* Documentary sources and qualifications are presented in Section 4.
 
-Incomplete coverage under Law 26-16 neither establishes nor excludes compliance with its timetable. The Council’s findings concern a draft decree and cannot establish subsequent implementation. International tracks were already expanding before the 2023 review (Section 6.4). The two Amazigh episodes trace one trajectory against successive benchmarks. These selected episodes provide no basis for estimating how frequently reforms fall short.
+Incomplete coverage under Law 26-16 neither establishes nor excludes compliance with its timetable. The Council’s findings concern a draft decree and cannot establish subsequent implementation of Law 51.17. International tracks were already expanding before the Council’s 2023 consultations (Section 6.4). The two Amazigh episodes trace one trajectory against successive benchmarks. These selected episodes provide no basis for estimating how frequently reforms fall short.
 
 Capacity constraints are documented for Arabization and Amazigh. Where practical obstacles to language choice are reported, they concern teacher availability and coordination between educational levels. The Charter documents examined here establish no cause for non-implementation.
 
@@ -56,7 +56,7 @@ Across both sectors, enrolment in all international lycée options rose from 54,
 
 Using national enrolment totals (MENPS, 2024), I calculate that international options grew from approximately one-tenth of lycée enrolment in 2017–18 to two-fifths in 2020–21, spanning the adoption of Law 51.17. The aggregate series cannot establish that BIOF itself became mass provision. Whether teacher preparation kept pace or selection persisted remains unknown.
 
-For the selective phase through 2017–18, I propose that existing language competence helped schools respond to the pressures described by the director. Recruiting available teachers willing to teach in French and admitting proficient pupils could facilitate expansion without a corresponding increase in capacity to prepare less proficient pupils. Provision could therefore expand faster than the capacity to accommodate a wider intake.
+For the selective phase through 2017–18, I propose that existing language competence helped schools respond to the pressures described by the director. Recruiting available teachers willing to teach in French and admitting proficient pupils could facilitate expansion without a corresponding increase in capacity to prepare less proficient pupils.
 
 This mechanism does not explain the subsequent growth of international tracks. Selective and mass provision need not represent successive phases of one programme. Testing individual social reproduction would require linked application, admission and enrolment records by social background, region and selection criteria.
 

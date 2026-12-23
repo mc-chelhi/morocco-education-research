@@ -4,7 +4,7 @@
 
 Earlier cooperation relied heavily on the supply of teachers. Contemporary arrangements involve external partners through institutional partnerships, technical assistance and programme financing.
 
-As discussed in Section 4.4, Morocco decided to pilot BIOF in six schools in 2013–14. The bilateral agreement of 18 February 2014 envisaged nationwide extension from September 2014. At Morocco’s request, it provided for French technical support for teaching and staff training, educational resources, institutional partnerships and certification. A joint steering committee was to review plans, results and resources. The agreement stipulated no nationwide French curriculum, earmarked sum or unilateral decision-making right (Kingdom of Morocco & French Republic, 2014, arts. 1–4).
+Morocco decided to pilot BIOF (Section 4.4) in six schools in 2013–14. The bilateral agreement of 18 February 2014 envisaged extending the pilot nationwide from September 2014. At Morocco’s request, it provided for French technical support for teaching and staff training, educational resources, institutional partnerships and certification. A joint steering committee was to review plans, results and resources. The agreement stipulated no nationwide French curriculum, earmarked sum or unilateral decision-making right (Kingdom of Morocco & French Republic, 2014, arts. 1–4).
 
 In 2016, the French Senate reported 200 French-language sections, two Spanish-language sections and two English-language sections (Sénat français, 2016, sec. II.A). These figures describe the distribution of sections, not schools or pupils.
 
