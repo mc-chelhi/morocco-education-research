@@ -53,3 +53,8 @@ Priority order: Grandguillaume 1983 and Errihani 2023 first, then Errihani 2006/
 | Ennaji, M. (2005). *Multilingualism, Cultural Identity, and Education in Morocco*. Springer. | Chapter order verified (ch. 5 Berber, ch. 10 Language Use and Attitudes, ch. 11 Language Policy, Literacy, and Education) | ch. 11 and ch. 5 first; page ranges relayed, not verified | 2.2, 2.3, 4.5 |
 
 Deliverable: an evidence matrix per source (argument, evidence, method limits, pages, relation to Paper A), then targeted edits to Sections 2, 4, 6 without lengthening the paper.
+
+## Status 2026-12-23
+- Read, matrices in `literature/`: Errihani 2023 (chs 1, 2, 4, 5, 8, 9), Errihani 2006, Errihani 2008, El Aissati et al. 2011 (new), Loutfi & Noamane 2020 (not cited).
+- Grandguillaume 1983: **still missing** — the upload was Allouche's review again.
+- Still to obtain: Grandguillaume 1983; Ennaji 2005 (chs 5, 11); Marley 2004; Chakrani 2013. For Paper B: INE-CSEFRS ENME 2018 report (household languages), via Errihani 2023 pp. 59–60.

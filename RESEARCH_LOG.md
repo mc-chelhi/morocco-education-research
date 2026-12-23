@@ -282,5 +282,17 @@
 - One evidence matrix per source (argument, evidence, limitations, verified pages, relevance) in `manuscript/paper_A/literature/`.
 - Rules: no invented page references; no abstract-based claims where the full argument is needed; no generalisation from geographically limited studies.
 
+## 2026-12-23 — Paper A v0.5: first literature integration
+
+- Six uploads read in full or by chapter; evidence matrices in `manuscript/paper_A/literature/`. Grandguillaume upload was Allouche's 1989 review again; book still missing, citation stays at "general thesis".
+- Errihani 2023: page offset changes inside the book (PDF−16 to ch. 5, PDF−13 in ch. 8); all page numbers taken from printed headers.
+- Integrated (targeted, no restructuring):
+  - 4.5: Amazigh target dated/scoped differently across sources (bac by 2008, Boukous 2005; primary by 2008–09 grade 1, ministry table in Errihani 2006 p.146; primary+secondary by 2011, Errihani 2023 pp.52, 115); launch 317 vs 354 schools (El Aissati 2011 p.216). Independent capacity evidence: 2 weeks / 3 days training (Errihani 2006 p.149); 132-teacher survey (El Aissati 2011 pp.219–222); 15% coverage 2009–10 vs plan (pp.216, 224). Non-capacity causes reported (Errihani 2023 p.115).
+  - 6.3 + table: political explanations added for Arabization (p.16), Charter art. 114 (pp.54–56), Amazigh (p.115) and officialisation (p.123); capacity and political explanations often coexist within one episode. Charter row now "cause contested".
+  - 2.3: one sentence on Errihani's language-stratification argument. Limitations updated.
+- Not used: Errihani 2008 survey (531 university students, not population-representative); Loutfi & Noamane 2020 (position paper). Errihani 2023 survey (180 students) not comparable with 2008.
+- Paper B lead: Errihani 2023 pp.59–60 reproduces INE-CSEFRS ENME 2018 first household language (Darija 79.1%, Tashelhit 11.4%, Tamazight 4.2%, Tarifit 3.0%, Hassania 1.3%, French 0.9%, Arabic 0.1%). Obtain the original as an external benchmark for PISA ST022/LANGN shares.
+- Build: 25 pp, 0 warnings; texcount ≈8,600.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.
