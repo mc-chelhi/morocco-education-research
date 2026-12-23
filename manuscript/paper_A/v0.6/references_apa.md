@@ -1,6 +1,6 @@
 # References
 
-Abou Haidar, L. (2023). Statut du français au Maroc. Représentations et usages chez des lycéens marocains. *Cahiers du Celec*, (4). https://doi.org/10.35562/celec.87
+Abou Haidar, L. (2012). Statut du français au Maroc. Représentations et usages chez des lycéens marocains. *Cahiers du Celec*, (4). https://doi.org/10.35562/celec.87
 
 Adam, A. (1978). Maroc : chronique sociale et culturelle. *Annuaire de l’Afrique du Nord*, 559–560. https://cinumedpub.mmsh.fr/aan/Pdf/AAN-1978-17_42.pdf
 
@@ -40,7 +40,7 @@ Conseil de la concurrence. (2021). *Avis A/1/21 relatif à l’état de la concu
 
 Conseil supérieur de l’éducation, de la formation et de la recherche scientifique. (2015). *Pour une école de l’équité, de la qualité et de la promotion. Vision stratégique de la réforme 2015–2030*. https://csefrs.ma/wp-content/uploads/2017/09/Vision_VF_Fr.pdf
 
-Conseil supérieur de l’éducation, de la formation et de la recherche scientifique. (2024). *Annual report for 2023* [Report in Arabic; Bulletin officiel 7351, pp. 7669–7675]. https://documentationjuridiquemarocaine.gov.ma/bo-en-ligne/view/17832#page=101
+Conseil supérieur de l’éducation, de la formation et de la recherche scientifique. (2024). *Al-taqrīr al-sanawī ʿan ḥaṣīlat wa-āfāq ʿamal al-majlis 2023* [Annual report on the Council’s work and prospects, 2023]. Bulletin officiel 7351 (cited passage, pp. 7669–7675). https://documentationjuridiquemarocaine.gov.ma/bo-en-ligne/view/17832#page=101
 
 Dolowitz, D. P., & Marsh, D. (2000). Learning from abroad: The role of policy transfer in contemporary policy-making. *Governance, 13*(1), 5–23. https://doi.org/10.1111/0952-1895.00121
 
@@ -58,7 +58,11 @@ French Government. (2007). *Projet de loi n° 300 autorisant l’approbation de 
 
 Girod de l’Ain, B. (1958, September 29). L’accent sera mis plus sur la qualité des études que sur le nombre des scolarisés. *Le Monde*. https://www.lemonde.fr/archives/article/1958/09/29/l-accent-sera-mis-plus-sur-la-qualite-des-etudes-que-sur-le-nombre-des-scolarises_2312510_1819218.html
 
-Grandguillaume, G. (1983). *Arabisation et politique linguistique au Maghreb*. Maisonneuve et Larose. (Chapter II consulted at https://www.ggrandguillaume.fr/titre.php?recordID=5)
+Grandguillaume, G. (1983). *Arabisation et politique linguistique au Maghreb*. Maisonneuve et Larose. (Chapter II, “Les problèmes de l’arabisation”, pp. 29–44, consulted at https://www.ggrandguillaume.fr/titre.php?recordID=5)
+
+Haut-Commissariat au Plan. (2020). *Le Maroc en chiffres 2020* [Morocco in figures 2020]. https://www.hcp.ma/file/230841/#page=28
+
+Haut-Commissariat au Plan. (2022). *Le Maroc en chiffres 2022* [Morocco in figures 2022]. https://m.hcp.ma/file/234943/#page=30
 
 Instance nationale d’évaluation du système de l’éducation, de la formation et de la recherche scientifique. (2014). *La mise en œuvre de la Charte nationale d’éducation et de formation 2000–2013. Acquis, déficits et défis*. https://csefrs.ma/wp-content/uploads/2017/10/Rapport-analytique.pdf
 
@@ -68,13 +72,13 @@ Kingdom of Morocco. (2011). *Constitution du Royaume du Maroc*. Bulletin officie
 
 Kingdom of Morocco. (2019a). *Loi-cadre n° 51-17 relative au système d’éducation, de formation et de recherche scientifique*. https://www.men.gov.ma/sites/default/files/2026-02/loi%20cadre.pdf
 
-Kingdom of Morocco. (2019b). *Loi organique n° 26-16 fixant le processus de mise en œuvre du caractère officiel de l’amazighe, ainsi que les modalités de son intégration dans l’enseignement et dans les domaines prioritaires de la vie publique*. Bulletin officiel 7000 (translation), 1020–1023.
+Kingdom of Morocco. (2019b). *Loi organique n° 26-16 fixant le processus de mise en œuvre du caractère officiel de l’amazighe, ainsi que les modalités de son intégration dans l’enseignement et dans les domaines prioritaires de la vie publique*. Bulletin officiel 7000 (translation), 1020–1023. https://www.sgg.gov.ma/Portals/0/BO/2021/BO_7000_Fr.pdf?ver=2021-07-16-140932-390#page=8
 
 Kingdom of Morocco. (2024). *Décret n° 2-24-21 approuvant la convention de crédit CMA 1250 01 D*. Bulletin officiel 7274, 804. https://www.sgg.gov.ma/BO/FR/2873/2024/BO_7274_Fr.pdf
 
-Kingdom of Morocco. (2026a). *Law 59.21 on school education* [In Arabic]. Bulletin officiel 7485. https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7485_Ar.pdf
+Kingdom of Morocco. (2026a). *Qānūn raqm 59.21 al-mutaʿalliq bi-al-taʿlīm al-madrasī* [Law 59.21 on school education]. Bulletin officiel 7485. https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7485_Ar.pdf
 
-Kingdom of Morocco. (2026b). *Law 59.24 on higher education and scientific research* [In Arabic]. Bulletin officiel 7485. https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7485_Ar.pdf
+Kingdom of Morocco. (2026b). *Qānūn raqm 59.24 al-mutaʿalliq bi-al-taʿlīm al-ʿālī wa-al-baḥth al-ʿilmī* [Law 59.24 on higher education and scientific research]. Bulletin officiel 7485. https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7485_Ar.pdf
 
 Kingdom of Morocco & French Republic. (1957). *Convention culturelle et deux protocoles annexes*. https://archive.gazettes.africa/archive/ma/1959/ma-bulletin-officiel-dated-1959-10-16-no-2451.pdf
 

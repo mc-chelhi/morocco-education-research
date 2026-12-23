@@ -58,7 +58,7 @@ Bourdieu’s (1991) concept of linguistic capital helps explain why competence i
 
 Research on Morocco connects these institutional arrangements to social advantage. Grandguillaume (1983, ch. II) argues that dominant groups could shield their children from the consequences of Arabization. Nissabouri (2005, paras. 3, 22) argued that Arabization reproduced mechanisms that sustained the value of French. Errihani (2023, pp. 16, 24, 72–75) connects instructional language to social stratification, although his predominantly university-based ethnographic evidence limits generalisation to earlier educational levels.
 
-Pupils’ perceptions and classroom practices further complicate the relationship between language policy and opportunity. Abou Haidar (2023) reports favourable perceptions of French among 127 pupils in two Marrakech secondary schools. These attitudes cannot establish actual proficiency or subsequent educational success. Zakhir and O’Brien (2017) surveyed 136 final-year Life and Earth Sciences pupils, alongside science and Arabic teachers. Their findings identify discrepancies between official policy and reported classroom practice within the surveyed population.
+Pupils’ perceptions and classroom practices further complicate the relationship between language policy and opportunity. Abou Haidar (2012) reports favourable perceptions of French among 127 pupils in two Marrakech secondary schools. These attitudes cannot establish actual proficiency or subsequent educational success. Zakhir and O’Brien (2017) surveyed 136 final-year Life and Earth Sciences pupils, alongside science and Arabic teachers. Their findings identify discrepancies between official policy and reported classroom practice within the surveyed population.
 
 Lucas’s (2001) account of effectively maintained inequality suggests that educational expansion can coexist with unequal access to differentiated pathways. Applied to Morocco, this perspective motivates examining who enters particular language tracks as provision expands and whether existing linguistic competence shapes admission.
 
@@ -134,9 +134,9 @@ The 1984 Franco-Moroccan convention replaced that of 1972. A subsequent developm
 
 ## 4.4 National diagnosis and language reform, 1999–2019
 
-The National Charter of Education and Training addressed the linguistic discontinuity between secondary and higher education in 1999. Article 114 proposed optional Arabic-medium university programmes and greater coordination between the languages of specialised baccalaureate pathways and higher education (Commission Spéciale Éducation Formation, 1999, art. 114). A national evaluation reported that neither provision had been implemented during the period it assessed, 2000–2013 (Instance nationale d’évaluation, 2014, pp. 149–150).
+The National Charter of Education and Training addressed the linguistic discontinuity between secondary and higher education in 1999. Article 114 proposed optional Arabic-medium university programmes and greater coordination between the languages of specialised baccalaureate pathways and higher education (Commission Spéciale Éducation Formation, 1999, art. 114). A national evaluation reported that neither provision had been implemented during the period it assessed, 2000–2013 (Instance nationale d’évaluation du système de l’éducation, de la formation et de la recherche scientifique, 2014, pp. 149–150).
 
-The same evaluation recorded a decline in the proportion of children aged eight to sixteen outside school from 33.6% in 2001 to 12% in 2012. On-time progression remained well below the Charter’s targets, and assessments revealed persistent learning difficulties (Instance nationale d’évaluation, 2014, pp. 85–86, 108–112). These indicators concern different populations and measures. National institutions had thus documented these problems before the subsequent Strategic Vision and framework law.
+The same evaluation recorded a decline in the proportion of children aged eight to sixteen outside school from 33.6% in 2001 to 12% in 2012. On-time progression remained well below the Charter’s targets, and assessments revealed persistent learning difficulties (Instance nationale d’évaluation du système de l’éducation, de la formation et de la recherche scientifique, 2014, pp. 85–86, 108–112). These indicators concern different populations and measures. National institutions had thus documented these problems before the subsequent Strategic Vision and framework law.
 
 The 2011 Constitution recognised Amazigh as an official language alongside Arabic (Kingdom of Morocco, 2011). The French-option international baccalaureate (BIOF) entered its pilot phase in 2013–2014, followed by a bilateral cooperation agreement in February 2014 (Kingdom of Morocco & French Republic, 2014). BIOF sections operated within Moroccan public education, separately from foreign-managed schools. The Strategic Vision 2015–2030 retained Arabic as the principal language of instruction while envisaging the progressive introduction of French and English in selected modules (CSEFRS, 2015, lever 13 and annex 2).
 
@@ -190,7 +190,7 @@ Education 2026 supports both the teaching of French and instruction through Fren
 
 Disbursements are tied to a matrix of disbursement indicators specifying annual targets. At two steering committee meetings each year, Moroccan representatives and AFD review progress against the indicators and decide on the release of funds (AFD, n.d.-b). The available documents do not identify which indicators trigger payments, how they are weighted, what waivers apply or whether any payment has been withheld. They provide no basis for counting the entire €130 million as French-language expenditure or inferring a contractual obligation to teach through French.
 
-The French presidency’s account of the October 2024 joint declaration highlighted French-language provision (Présidence de la République française, 2024, item 4). The account by Morocco’s Ministry of Investment, Convergence and Evaluation of Public Policies (2024, item 14) also includes Arabic teaching in France and partnerships between education academies. A notice dated 9 June 2026 reported joint work on pioneer lower-secondary schools (MENPS, 2026). An evaluation mentioned in the notice was unavailable for examination.
+The French presidency’s account of the October 2024 joint declaration highlighted French-language provision (Présidence de la République française, 2024, item 4). The account published by the Ministère de l’Investissement, de la Convergence et de l’Évaluation des Politiques Publiques (2024, item 14) also includes Arabic teaching in France and partnerships between education academies. A notice dated 9 June 2026 reported joint work on pioneer lower-secondary schools (MENPS, 2026). An evaluation mentioned in the notice was unavailable for examination.
 
 ## 5.3 Assessment
 
@@ -248,13 +248,13 @@ According to the ministry’s Director of Curricula, public provision grew from 
 
 Belghazi (2014) describes selection by application file. In the Marrakech lycées studied by Lahlou (2019, pp. 146–151), French accounted for half the admission average. Volunteer teachers from the Arabic-medium track reported receiving no training for teaching in French. A French Senate delegation visited lycée Moulay Youssef in Rabat, where pupils were selected. Its report also identified shortages of French-speaking teachers and French textbooks as difficulties facing the new track (Sénat français, 2016, sec. II.A). The school-level observations cannot establish national admissions or staffing practices.
 
-In 2017–18, BIOF enrolled 41,489 private and 57,769 public pupils (Mokhliss, 2018). Upper-secondary enrolment in the same year totalled 96,739 and 917,492 respectively (MENPS, 2024). My calculations give indicative participation rates of 42.9% in private schools and 6.3% in public schools. Private schools accounted for under a tenth of upper-secondary enrolment but over two-fifths of BIOF pupils. These estimates combine two publications whose definitions may differ.¹
+In 2017–18, BIOF enrolled 41,489 private and 57,769 public pupils (Mokhliss, 2018). Upper-secondary enrolment in the same year totalled 96,739 and 917,492 respectively (Haut-Commissariat au Plan, 2020; MENPS, 2024). My calculations give indicative participation rates of 42.9% in private schools and 6.3% in public schools. Private schools accounted for under a tenth of upper-secondary enrolment but over two-fifths of BIOF pupils. The BIOF counts and national enrolment totals come from different publications whose definitions may differ.¹
 
 A survey of 3,000 households in 2017–18 places this disparity in context. The highest income quintile accounted for nearly half of private enrolment and 15.2% of public enrolment. The lowest quintile accounted for 3.1% and 17.4% respectively (Conseil de la concurrence, 2021, p. 47). These figures describe the two sectors. They cannot identify the income distribution of BIOF pupils.
 
 Across both sectors, enrolment in all international lycée options rose from 54,647 in 2016–17 to 99,651 in 2017–18 and 467,002 in 2020–21. The number of teachers of non-linguistic subjects receiving additional French-language instruction rose from 3,831 in 2018–19 to 10,508 in 2019–20 (Ministère de l’Éducation nationale, de la Formation professionnelle, de l’Enseignement supérieur et de la Recherche scientifique, 2021, PDF p. 36).
 
-Using national enrolment totals (MENPS, 2024), I calculate that international options grew from approximately one-tenth of lycée enrolment in 2017–18 to two-fifths in 2020–21, spanning the adoption of Law 51.17. The aggregate series cannot establish that BIOF itself became mass provision. Whether teacher preparation kept pace or selection persisted remains unknown.
+Using national enrolment totals (Haut-Commissariat au Plan, 2020, 2022; MENPS, 2024), I calculate that international options grew from approximately one-tenth of lycée enrolment in 2017–18 to two-fifths in 2020–21, spanning the adoption of Law 51.17. The aggregate series cannot establish that BIOF itself became mass provision. Whether teacher preparation kept pace or selection persisted remains unknown.
 
 For the selective phase through 2017–18, I propose that existing language competence helped schools respond to the pressures described by the director. Recruiting available teachers willing to teach in French and admitting proficient pupils could facilitate expansion without a corresponding increase in capacity to prepare less proficient pupils.
 
@@ -296,7 +296,7 @@ Understanding language reform therefore requires examining the distance between 
 
 # References
 
-Abou Haidar, L. (2023). Statut du français au Maroc. Représentations et usages chez des lycéens marocains. *Cahiers du Celec*, (4). https://doi.org/10.35562/celec.87
+Abou Haidar, L. (2012). Statut du français au Maroc. Représentations et usages chez des lycéens marocains. *Cahiers du Celec*, (4). https://doi.org/10.35562/celec.87
 
 Adam, A. (1978). Maroc : chronique sociale et culturelle. *Annuaire de l’Afrique du Nord*, 559–560. https://cinumedpub.mmsh.fr/aan/Pdf/AAN-1978-17_42.pdf
 
@@ -336,7 +336,7 @@ Conseil de la concurrence. (2021). *Avis A/1/21 relatif à l’état de la concu
 
 Conseil supérieur de l’éducation, de la formation et de la recherche scientifique. (2015). *Pour une école de l’équité, de la qualité et de la promotion. Vision stratégique de la réforme 2015–2030*. https://csefrs.ma/wp-content/uploads/2017/09/Vision_VF_Fr.pdf
 
-Conseil supérieur de l’éducation, de la formation et de la recherche scientifique. (2024). *Annual report for 2023* [Report in Arabic; Bulletin officiel 7351, pp. 7669–7675]. https://documentationjuridiquemarocaine.gov.ma/bo-en-ligne/view/17832#page=101
+Conseil supérieur de l’éducation, de la formation et de la recherche scientifique. (2024). *Al-taqrīr al-sanawī ʿan ḥaṣīlat wa-āfāq ʿamal al-majlis 2023* [Annual report on the Council’s work and prospects, 2023]. Bulletin officiel 7351 (cited passage, pp. 7669–7675). https://documentationjuridiquemarocaine.gov.ma/bo-en-ligne/view/17832#page=101
 
 Dolowitz, D. P., & Marsh, D. (2000). Learning from abroad: The role of policy transfer in contemporary policy-making. *Governance, 13*(1), 5–23. https://doi.org/10.1111/0952-1895.00121
 
@@ -354,7 +354,11 @@ French Government. (2007). *Projet de loi n° 300 autorisant l’approbation de 
 
 Girod de l’Ain, B. (1958, September 29). L’accent sera mis plus sur la qualité des études que sur le nombre des scolarisés. *Le Monde*. https://www.lemonde.fr/archives/article/1958/09/29/l-accent-sera-mis-plus-sur-la-qualite-des-etudes-que-sur-le-nombre-des-scolarises_2312510_1819218.html
 
-Grandguillaume, G. (1983). *Arabisation et politique linguistique au Maghreb*. Maisonneuve et Larose. (Chapter II consulted at https://www.ggrandguillaume.fr/titre.php?recordID=5)
+Grandguillaume, G. (1983). *Arabisation et politique linguistique au Maghreb*. Maisonneuve et Larose. (Chapter II, “Les problèmes de l’arabisation”, pp. 29–44, consulted at https://www.ggrandguillaume.fr/titre.php?recordID=5)
+
+Haut-Commissariat au Plan. (2020). *Le Maroc en chiffres 2020* [Morocco in figures 2020]. https://www.hcp.ma/file/230841/#page=28
+
+Haut-Commissariat au Plan. (2022). *Le Maroc en chiffres 2022* [Morocco in figures 2022]. https://m.hcp.ma/file/234943/#page=30
 
 Instance nationale d’évaluation du système de l’éducation, de la formation et de la recherche scientifique. (2014). *La mise en œuvre de la Charte nationale d’éducation et de formation 2000–2013. Acquis, déficits et défis*. https://csefrs.ma/wp-content/uploads/2017/10/Rapport-analytique.pdf
 
@@ -364,13 +368,13 @@ Kingdom of Morocco. (2011). *Constitution du Royaume du Maroc*. Bulletin officie
 
 Kingdom of Morocco. (2019a). *Loi-cadre n° 51-17 relative au système d’éducation, de formation et de recherche scientifique*. https://www.men.gov.ma/sites/default/files/2026-02/loi%20cadre.pdf
 
-Kingdom of Morocco. (2019b). *Loi organique n° 26-16 fixant le processus de mise en œuvre du caractère officiel de l’amazighe, ainsi que les modalités de son intégration dans l’enseignement et dans les domaines prioritaires de la vie publique*. Bulletin officiel 7000 (translation), 1020–1023.
+Kingdom of Morocco. (2019b). *Loi organique n° 26-16 fixant le processus de mise en œuvre du caractère officiel de l’amazighe, ainsi que les modalités de son intégration dans l’enseignement et dans les domaines prioritaires de la vie publique*. Bulletin officiel 7000 (translation), 1020–1023. https://www.sgg.gov.ma/Portals/0/BO/2021/BO_7000_Fr.pdf?ver=2021-07-16-140932-390#page=8
 
 Kingdom of Morocco. (2024). *Décret n° 2-24-21 approuvant la convention de crédit CMA 1250 01 D*. Bulletin officiel 7274, 804. https://www.sgg.gov.ma/BO/FR/2873/2024/BO_7274_Fr.pdf
 
-Kingdom of Morocco. (2026a). *Law 59.21 on school education* [In Arabic]. Bulletin officiel 7485. https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7485_Ar.pdf
+Kingdom of Morocco. (2026a). *Qānūn raqm 59.21 al-mutaʿalliq bi-al-taʿlīm al-madrasī* [Law 59.21 on school education]. Bulletin officiel 7485. https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7485_Ar.pdf
 
-Kingdom of Morocco. (2026b). *Law 59.24 on higher education and scientific research* [In Arabic]. Bulletin officiel 7485. https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7485_Ar.pdf
+Kingdom of Morocco. (2026b). *Qānūn raqm 59.24 al-mutaʿalliq bi-al-taʿlīm al-ʿālī wa-al-baḥth al-ʿilmī* [Law 59.24 on higher education and scientific research]. Bulletin officiel 7485. https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7485_Ar.pdf
 
 Kingdom of Morocco & French Republic. (1957). *Convention culturelle et deux protocoles annexes*. https://archive.gazettes.africa/archive/ma/1959/ma-bulletin-officiel-dated-1959-10-16-no-2451.pdf
 

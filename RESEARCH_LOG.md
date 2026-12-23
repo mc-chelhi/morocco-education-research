@@ -378,5 +378,9 @@ Applied the author's patch (CSEFRS expansion order, 2011 officialisation wording
 
 Added "retained" (abstract) and "2023" (4.6 draft decree). Built v0.6/references_apa.md from references.bib metadata and appended it to the full draft. Metadata not re-checked against sources. Open: Recueil issuing body and original; group-author forms; Abou Haidar year; organic law URL missing.
 
+## 2026-12-23 — Paper A v0.6: author's checked version saved
+
+Changes: Abou Haidar dated 2012; full group-author names; HCP 2020 and 2022 yearbooks added for national enrolment totals; organic law URL; transliterated Arabic titles. NOT verified by Claude: HCP figures and pages (site did not load), organic law URL (robots.txt unreachable), Arabic titles.
+
 ## Entry template
 Date | decision or activity | rationale | sources / commit | limitations | next action.

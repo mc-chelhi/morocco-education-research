@@ -26,7 +26,7 @@ Education 2026 supports both the teaching of French and instruction through Fren
 
 Disbursements are tied to a matrix of disbursement indicators specifying annual targets. At two steering committee meetings each year, Moroccan representatives and AFD review progress against the indicators and decide on the release of funds (AFD, n.d.-b). The available documents do not identify which indicators trigger payments, how they are weighted, what waivers apply or whether any payment has been withheld. They provide no basis for counting the entire €130 million as French-language expenditure or inferring a contractual obligation to teach through French.
 
-The French presidency’s account of the October 2024 joint declaration highlighted French-language provision (Présidence de la République française, 2024, item 4). The account by Morocco’s Ministry of Investment, Convergence and Evaluation of Public Policies (2024, item 14) also includes Arabic teaching in France and partnerships between education academies. A notice dated 9 June 2026 reported joint work on pioneer lower-secondary schools (MENPS, 2026). An evaluation mentioned in the notice was unavailable for examination.
+The French presidency’s account of the October 2024 joint declaration highlighted French-language provision (Présidence de la République française, 2024, item 4). The account published by the Ministère de l’Investissement, de la Convergence et de l’Évaluation des Politiques Publiques (2024, item 14) also includes Arabic teaching in France and partnerships between education academies. A notice dated 9 June 2026 reported joint work on pioneer lower-secondary schools (MENPS, 2026). An evaluation mentioned in the notice was unavailable for examination.
 
 ## 5.3 Assessment
 
